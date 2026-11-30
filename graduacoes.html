@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Graduações</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@800;900&amp;family=Noto+Serif+JP:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#101010;color:#F5F5F5;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.88;margin:0}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.22em;text-transform:uppercase;margin:0}
+.ol{color:transparent;-webkit-text-stroke:1.5px #A7A9AC}
+.ol-d{color:transparent;-webkit-text-stroke:1.5px #2D365B}
+.ph{position:relative;overflow:hidden;background:#1b1e25 repeating-linear-gradient(135deg,rgba(167,169,172,.08) 0 1px,transparent 1px 16px);display:flex;align-items:flex-end}
+.ph-cap{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:14px 16px;color:#A7A9AC}
+.paper{background:#EDEBE5 radial-gradient(rgba(36,38,43,.05) 1px,transparent 1.2px) 0 0/7px 7px}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 26px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-p{background:#FFDF00;color:#101010}
+.btn-p:hover{color:#101010;transform:translateY(-2px);box-shadow:0 10px 0 -4px #2D365B}
+.btn-g{border:1.5px solid #A7A9AC;color:#F5F5F5}
+.btn-g:hover{background:#F5F5F5;color:#101010}
+a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+.nav a{text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#F5F5F5;padding:10px 2px;border-bottom:1.5px solid transparent}
+.nav a:hover{color:#F5F5F5;border-bottom-color:#A7A9AC}
+.nav a.on{border-bottom-color:#FFDF00}
+.bb{cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;display:flex;flex-direction:column;gap:12px;min-height:44px}
+.gb{cursor:pointer;width:52px;height:52px;border:1.5px solid #A7A9AC;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+html{scroll-padding-top:70px}
+.site-h{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;transition:background .35s,box-shadow .35s,border-color .35s}
+.site-h nav{transition:padding .35s;gap:clamp(18px,2.2vw,36px)!important;flex-wrap:nowrap!important}
+.site-h nav>div{gap:clamp(14px,1.9vw,28px)!important;flex-wrap:nowrap!important}
+.site-h .btn{white-space:nowrap}
+.site-h svg{transition:width .35s,height .35s}
+.scrolled .site-h{background:#101010;border-bottom-color:#2b2d31;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.scrolled .site-h nav{padding-top:8px!important;padding-bottom:8px!important}
+.scrolled .site-h a[aria-label^="Sankaku"] svg{width:72px;height:43px}
+</style>
+</head>
+<body>
+<template id="tpl">
+
+
+<div style="width:100%;background:#101010;overflow:hidden">
+
+<!-- ============ ABERTURA ============ -->
+<section aria-label="Graduações" style="position:relative;background:#0d0f16;overflow:hidden">
+  <div aria-hidden="true" style="height:109px"></div>
+  <header class="site-h">
+    <nav aria-label="Principal" class="nav" style="max-width:1440px;margin:0 auto;padding:26px 56px;display:flex;align-items:center;gap:36px;flex-wrap:wrap">
+      <a href="index.html" aria-label="Sankaku — início" style="display:flex;align-items:center;border:0;padding:0">
+        <svg width="96" height="57" viewBox="0 0 340 202" aria-hidden="true">
+          <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+          <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+          <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+        </svg>
+      </a>
+      <div style="display:flex;gap:28px;flex-wrap:wrap;margin-left:auto;align-items:center">
+        <a href="index.html">Início</a>
+        <a href="a-sankaku.html">A Sankaku ▾</a>
+        <a href="a-arte.html">A Arte</a>
+        <a href="jiu-jitsu.html">Jiu-Jitsu</a>
+        <a href="graduacoes.html" class="on" aria-current="page">Graduações</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="contato.html">Contato</a>
+      </div>
+      <a href="jiu-jitsu.html" class="btn btn-p" style="min-height:46px;padding:0 20px;font-size:15px;color:#101010">Comece sua jornada</a>
+    </nav>
+  </header>
+  <div style="position:relative;z-index:2;max-width:1440px;margin:0 auto;padding:90px 56px 0">
+    <nav aria-label="Trilha" class="lbl" style="font-size:12px;color:#A7A9AC;display:flex;gap:12px"><a href="index.html" style="color:#A7A9AC;text-decoration:none">Início</a><span aria-hidden="true">/</span><span style="color:#F5F5F5">Graduações</span></nav>
+    <h1 class="d" style="font-size:clamp(84px,11.4vw,176px);margin-top:50px"><span style="display:block">A faixa muda.</span><span class="ol" style="display:block">A essência</span><span style="display:block">permanece.</span></h1>
+    <p style="margin:40px 0 0;max-width:520px;font-size:19px;line-height:1.65;color:#D4D5D7">A graduação representa uma etapa. A evolução não tem fim.</p>
+  </div>
+  <!-- cinco faixas empilhadas -->
+  <div aria-hidden="true" style="position:relative;margin-top:90px;height:300px">
+    <div style="position:absolute;left:-40px;right:30%;top:0;height:44px;background:#EDEBE5;transform:rotate(-3deg)"></div>
+    <div style="position:absolute;left:-40px;right:24%;top:56px;height:44px;background:#1F4FA8;transform:rotate(-2.4deg)"></div>
+    <div style="position:absolute;left:-40px;right:18%;top:112px;height:44px;background:#5B2A86;transform:rotate(-1.8deg)"></div>
+    <div style="position:absolute;left:-40px;right:12%;top:168px;height:44px;background:#6B3F22;transform:rotate(-1.2deg)"></div>
+    <div style="position:absolute;left:-40px;right:6%;top:224px;height:44px;background:#17171a;outline:1px solid #3a3d44;transform:rotate(-.6deg)"><span style="position:absolute;right:0;top:0;width:150px;height:44px;background:#B3261E"></span></div>
+  </div>
+</section>
+
+<!-- ============ JORNADA INTERATIVA ============ -->
+<section aria-label="A jornada das faixas" style="background:{{belt.bg}};transition:background .8s;position:relative;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;left:50%;top:160px;transform:translateX(-50%);width:1100px;height:700px;background:radial-gradient(closest-side,{{belt.glow}},transparent)"></div>
+  <div style="position:relative;max-width:1440px;margin:0 auto;padding:140px 56px 140px">
+    <div style="display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:flex-end">
+      <div>
+        <p class="lbl" style="color:#A7A9AC">01 — A jornada · {{belt.num}} / 05</p>
+        <h2 class="d" style="font-size:clamp(56px,6.6vw,100px);margin-top:30px">Cada faixa carrega<br>uma história.</h2>
+      </div>
+      <div role="group" aria-label="Selecionar faixa" style="display:flex;gap:16px;flex:0 1 620px">
+        <sc-for list="{{belts}}" as="b" hint-placeholder-count="5">
+          <button class="bb" onClick="{{b.pick}}" aria-pressed="{{b.pressed}}" style="flex:1">
+            <span style="display:block;width:100%;height:{{b.h}};background:{{b.color}};outline:1px solid rgba(245,245,245,.25);transition:height .3s"></span>
+            <span class="lbl" style="font-size:12px;color:{{b.labelColor}}">{{b.short}}</span>
+          </button>
+        </sc-for>
+      </div>
+    </div>
+
+    <div style="margin-top:50px;display:flex;flex-wrap:wrap;gap:50px;align-items:center">
+      <svg viewBox="0 0 1180 460" role="img" aria-label="{{belt.name}} com {{grau}} graus" style="flex:2 1 640px;width:100%;height:auto">
+        <defs><linearGradient id="gShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"></stop><stop offset=".5" stop-color="#fff" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".35"></stop></linearGradient></defs>
+        <ellipse cx="600" cy="420" rx="460" ry="22" fill="#000" opacity=".45"></ellipse>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.color}}" stroke-width="62" style="transition:stroke .8s"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.stitch}}" stroke-width="50"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.color}}" stroke-width="48" style="transition:stroke .8s"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.stitch}}" stroke-width="34"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.color}}" stroke-width="32" style="transition:stroke .8s"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="url(#gShade)" stroke-width="62"></path>
+        <g transform="rotate(4 1015 228)">
+          <rect x="930" y="198" width="150" height="60" fill="{{belt.tip}}"></rect>
+          <sc-for list="{{stripes}}" as="s" hint-placeholder-count="0">
+            <rect x="{{s.x}}" y="198" width="10" height="60" fill="#F5F5F5"></rect>
+          </sc-for>
+        </g>
+      </svg>
+      <div style="flex:1 1 340px;display:flex;flex-direction:column;gap:22px">
+        <p class="lbl" style="color:{{belt.accent}}">{{belt.name}}</p>
+        <p class="d" style="font-size:clamp(42px,4.2vw,64px)">{{belt.phrase}}</p>
+        <p style="margin:0;font-size:16px;line-height:1.7;color:#D4D5D7">{{belt.text}}</p>
+        <div>
+          <p class="lbl" style="font-size:12px;color:#A7A9AC">Graus na ponteira · {{grau}}</p>
+          <div role="group" aria-label="Simular graus" style="display:flex;gap:8px;margin-top:12px">
+            <sc-for list="{{graus}}" as="g" hint-placeholder-count="5">
+              <button class="gb" onClick="{{g.pick}}" aria-pressed="{{g.pressed}}" aria-label="{{g.n}} graus" style="background:{{g.bg}};color:{{g.fg}}">{{g.n}}</button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="margin:60px 0 0;font-size:13px;color:#A7A9AC;max-width:720px">As frases de cada faixa são uma narrativa inspiradora da Sankaku, não definições oficiais das graduações.</p>
+  </div>
+</section>
+
+<!-- ============ GRAUS & CRITÉRIOS ============ -->
+<section aria-label="Graus e critérios" class="paper" style="color:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px;display:flex;flex-wrap:wrap;gap:80px">
+    <div style="flex:1 1 400px;max-width:500px">
+      <p class="lbl" style="color:#2D365B">02 — Graus e critérios</p>
+      <h2 class="d" style="font-size:clamp(56px,6vw,92px);margin-top:30px">Cada grau,<br><span class="ol-d">um degrau.</span></h2>
+      <p style="margin:30px 0 0;font-size:17px;line-height:1.7;color:#24262B">Entre uma faixa e outra, os graus marcam a evolução na ponteira. Na faixa-preta, os graus registram anos de dedicação e de ensino — o professor Ginkles é faixa-preta 4º grau.</p>
+    </div>
+    <div style="flex:1 1 520px;display:flex;flex-direction:column;gap:0;border-top:2px solid #101010">
+      <div style="display:flex;gap:26px;padding:28px 0;border-bottom:1px solid #A7A9AC"><span class="d" style="font-size:20px;color:#2D365B;width:36px">01</span><div><p class="d" style="font-size:32px">Técnica</p><p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#24262B">O professor acompanha a evolução técnica de cada aluno durante os treinos.</p></div></div>
+      <div style="display:flex;gap:26px;padding:28px 0;border-bottom:1px solid #A7A9AC"><span class="d" style="font-size:20px;color:#2D365B;width:36px">02</span><div><p class="d" style="font-size:32px">Frequência</p><p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#24262B">A regularidade nos treinos conta para receber um grau ou uma nova faixa.</p></div></div>
+      <div style="display:flex;gap:26px;padding:28px 0;border-bottom:1px solid #A7A9AC"><span class="d" style="font-size:20px;color:#2D365B;width:36px">03</span><div><p class="d" style="font-size:32px">Respeito</p><p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#24262B">O professor também considera o respeito aos colegas no tatame.</p></div></div>
+      <p style="margin:24px 0 0;font-size:13px;color:#24262B">A decisão de graduar é sempre do professor responsável.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REGISTRO DAS CERIMÔNIAS ============ -->
+<section aria-label="Registro das cerimônias" style="background:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px 160px">
+    <div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:flex-end">
+      <div>
+        <p class="lbl" style="color:#A7A9AC">03 — Registro das cerimônias</p>
+        <h2 class="d" style="font-size:clamp(56px,6.6vw,100px);margin-top:30px">Cada faixa<br><span class="ol">representa uma conquista.</span></h2>
+      </div>
+    </div>
+    <article style="margin-top:90px;display:flex;flex-wrap:wrap;background:#0b0c10;border:1px solid #2b2d31">
+      <div style="flex:none;width:260px;padding:44px;border-right:1px solid #2b2d31;display:flex;flex-direction:column;justify-content:space-between;gap:30px">
+        <p class="lbl" style="font-size:12px;color:#FFDF00">Cerimônia</p>
+        <div><p class="d" style="font-size:150px">28</p><p class="d" style="font-size:32px;color:#A7A9AC;margin-top:8px">Nov 2026</p></div>
+      </div>
+      <div style="flex:1 1 440px;padding:44px;display:flex;flex-direction:column;gap:22px">
+        <h3 class="d" style="font-size:72px">Graduação 2026</h3>
+        <p style="margin:0;font-size:17px;line-height:1.7;color:#C9CBCE">Não é apenas uma nova faixa. É um novo capítulo.</p>
+        <dl style="margin:0;display:flex;gap:50px;border-top:1px solid #2b2d31;padding-top:22px">
+          <div><dt class="lbl" style="font-size:12px;color:#A7A9AC">Graduados</dt><dd class="d" style="margin:8px 0 0;font-size:64px;color:#FFDF00">10</dd></div>
+          <div><dt class="lbl" style="font-size:12px;color:#A7A9AC">Local</dt><dd class="d" style="margin:8px 0 0;font-size:34px">One Athletics</dd></div>
+        </dl>
+        <a href="graduacao-2026.html" class="btn btn-p" style="align-self:flex-start;margin-top:10px">Memorial da Graduação 2026 <span aria-hidden="true">→</span></a>
+      </div>
+      <div style="flex:1 1 360px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px">
+        <div style="height:200px;overflow:hidden"><img src="img/graduacao-2026/turma-certificados-t.jpg" width="640" height="360" alt="Alunos graduados ajoelhados no tatame, segurando os diplomas" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 60%"></div>
+        <div style="height:200px;overflow:hidden"><img src="img/graduacao-2026/entrega-05-t.jpg" width="360" height="640" alt="Professor e aluno graduado mostrando o diploma" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 38%"></div>
+        <div style="grid-column:span 2;height:220px;overflow:hidden"><img src="img/graduacao-2026/turma-certificados.jpg" width="1280" height="720" alt="Graduados com seus certificados ao lado do professor" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 65%"></div>
+      </div>
+    </article>
+    <div style="margin-top:24px;border:1.5px dashed #3a3d44;padding:34px 44px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center">
+      <p class="d" style="font-size:34px;color:#A7A9AC">Próxima cerimônia · a definir</p>
+      <a href="https://www.instagram.com/ginkles_lucas/" class="btn btn-g">Acompanhe @ginkles_lucas <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section aria-label="Comece sua jornada" style="background:#06070a">
+  <div style="max-width:1440px;margin:0 auto;padding:140px 56px 120px;display:flex;flex-wrap:wrap;gap:60px;align-items:flex-end;justify-content:space-between">
+    <h2 class="d" style="font-size:clamp(60px,7.6vw,120px)">A primeira faixa<br><span class="ol">é a branca.</span></h2>
+    <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+      <p style="margin:0;max-width:380px;font-size:16px;line-height:1.7;color:#D4D5D7">Comece a sua jornada no Jiu-Jitsu da Sankaku, na One Athletics em Águas Claras.</p>
+      <a href="jiu-jitsu.html" class="btn btn-p">Agende uma aula experimental <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer id="contato" style="background:#101010;border-top:1px solid #24262B">
+  <div style="max-width:1440px;margin:0 auto;padding:40px 56px;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:center;font-size:14px;color:#A7A9AC">
+    <p class="d" style="font-size:26px;color:#F5F5F5">Respeite a origem. Confie no caminho. Nunca pare de evoluir.</p>
+    <p style="margin:0">One Athletics · R. 4 Norte, 3 — Águas Claras, DF · <a href="https://www.instagram.com/ginkles_lucas/" style="color:#A7A9AC">@ginkles_lucas</a> · © 2026 Sankaku</p>
+  </div>
+</footer>
+
+</div>
+</template>
+<div id="app"></div>
+
+<script>
+class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(s){Object.assign(this.state,s);__render()}forceUpdate(){__render()}}
+function __get(c,p){p=p.trim();if(p==='true')return true;if(p==='false')return false;if(/^-?\d+(\.\d+)?$/.test(p))return +p;return p.split('.').reduce((o,k)=>o==null?undefined:o[k],c)}
+function __str(s,c){return s.replace(/\{\{([^}]+)\}\}/g,(_,p)=>{const v=__get(c,p);return v==null?'':v})}
+function __raw(s,c){const m=s.match(/^\s*\{\{([^}]+)\}\}\s*$/);return m?{v:__get(c,m[1])}:null}
+function __build(n,c,out){
+  if(n.nodeType===3){out.appendChild(document.createTextNode(__str(n.nodeValue,c)));return}
+  if(n.nodeType!==1)return;
+  const t=n.localName;
+  if(t==='sc-for'){const l=__get(c,(n.getAttribute('list')||'').replace(/[{}]/g,''))||[];const as=n.getAttribute('as')||'item';
+    l.forEach((it,i)=>{const cc=Object.create(c);cc[as]=it;cc.$index=i;n.childNodes.forEach(ch=>__build(ch,cc,out))});return}
+  if(t==='sc-if'){const v=__get(c,(n.getAttribute('value')||'').replace(/[{}]/g,''));if(v)n.childNodes.forEach(ch=>__build(ch,c,out));return}
+  const el=n.namespaceURI==='http://www.w3.org/2000/svg'?document.createElementNS(n.namespaceURI,n.tagName):document.createElement(t);
+  for(const a of n.attributes){
+    if(a.name.startsWith('hint-'))continue;
+    const r=__raw(a.value,c);
+    if(/^on[a-z]+$/i.test(a.name)){if(r&&typeof r.v==='function'){const ty=a.name.slice(2).toLowerCase();(el._ev=el._ev||{})[ty]=r.v;el.addEventListener(ty,r.v)}continue}
+    el.setAttribute(a.name,r?String(r.v??''):__str(a.value,c));
+  }
+  (n.content||n).childNodes.forEach(ch=>__build(ch,c,el.content||el));
+  out.appendChild(el);
+}
+function __kids(o,n){
+  const oc=[...o.childNodes],nc=[...n.childNodes];
+  nc.forEach((c,i)=>{const x=oc[i];if(!x){o.appendChild(c);return}__morph(x,c)});
+  oc.slice(nc.length).forEach(c=>c.remove());
+}
+function __morph(o,n){
+  if(o.nodeType!==n.nodeType||o.nodeName!==n.nodeName){o.replaceWith(n);return}
+  if(n.nodeType===3){if(o.nodeValue!==n.nodeValue)o.nodeValue=n.nodeValue;return}
+  for(const a of [...o.attributes])if(!n.hasAttribute(a.name))o.removeAttribute(a.name);
+  for(const a of n.attributes)if(o.getAttribute(a.name)!==a.value)o.setAttribute(a.name,a.value);
+  if(o._ev)for(const k in o._ev)o.removeEventListener(k,o._ev[k]);
+  o._ev=n._ev;if(n._ev)for(const k in n._ev)o.addEventListener(k,n._ev[k]);
+  __kids(o,n);
+}
+function __render(){const app=document.getElementById('app');const tmp=document.createElement('div');
+  document.getElementById('tpl').content.childNodes.forEach(n=>__build(n,__comp.renderVals(),tmp));
+  __kids(app,tmp)}
+</script>
+<script>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { belt: 1, grau: 2 }; }
+  renderVals() {
+    const B = [
+      { name: 'Faixa branca', short: 'Branca', phrase: 'A humildade de começar.', text: 'O primeiro passo: aprender a cair, a respirar e a respeitar o tatame.', color: '#EDEBE5', stitch: '#bdb9ae', tip: '#101010', bg: '#121316', glow: 'rgba(237,235,229,.16)', accent: '#EDEBE5' },
+      { name: 'Faixa azul', short: 'Azul', phrase: 'A descoberta do caminho.', text: 'Os fundamentos ganham forma e o jogo começa a ter identidade.', color: '#1F4FA8', stitch: '#163a7d', tip: '#101010', bg: '#0c1328', glow: 'rgba(31,79,168,.45)', accent: '#8FB2F0' },
+      { name: 'Faixa roxa', short: 'Roxa', phrase: 'A construção da identidade.', text: 'A técnica se aprofunda e cada praticante encontra o próprio estilo.', color: '#5B2A86', stitch: '#421e62', tip: '#101010', bg: '#140c1e', glow: 'rgba(91,42,134,.5)', accent: '#C6A3E8' },
+      { name: 'Faixa marrom', short: 'Marrom', phrase: 'O refinamento da técnica.', text: 'Detalhes, precisão e a preparação para a responsabilidade que vem.', color: '#6B3F22', stitch: '#4d2d18', tip: '#101010', bg: '#170f0a', glow: 'rgba(107,63,34,.5)', accent: '#E0B48F' },
+      { name: 'Faixa preta', short: 'Preta', phrase: 'A responsabilidade de compartilhar.', text: 'Não é o fim do caminho: é o começo de ensinar e de seguir aprendendo.', color: '#17171a', stitch: '#2c2c31', tip: '#B3261E', bg: '#08080a', glow: 'rgba(167,169,172,.16)', accent: '#A7A9AC' }
+    ];
+    const i = this.state.belt, g = this.state.grau;
+    const belt = Object.assign({ num: '0' + (i + 1) }, B[i]);
+    const belts = B.map((b, k) => ({ short: b.short, color: b.color, h: k === i ? '24px' : '10px', pressed: k === i ? 'true' : 'false', labelColor: k === i ? '#F5F5F5' : '#A7A9AC', pick: () => this.setState({ belt: k }) }));
+    const stripes = [];
+    for (let s = 0; s < g; s++) stripes.push({ x: 1060 - s * 22 });
+    const graus = [0,1,2,3,4].map(n => ({ n: n, pressed: n === g ? 'true' : 'false', bg: n === g ? '#F5F5F5' : 'transparent', fg: n === g ? '#101010' : '#F5F5F5', pick: () => this.setState({ grau: n }) }));
+    return { belt, belts, stripes, graus, grau: g };
+  }
+}
+
+const __comp=new Component({});__render();</script>
+<script>(function(){var R=document.documentElement;function f(){R.classList.toggle('scrolled',scrollY>80)}addEventListener('scroll',f,{passive:true});f()})();</script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Contato</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@800;900&amp;family=Noto+Serif+JP:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#101010;color:#F5F5F5;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.88;margin:0}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.22em;text-transform:uppercase;margin:0}
+.ol{color:transparent;-webkit-text-stroke:1.5px #A7A9AC}
+.ol-d{color:transparent;-webkit-text-stroke:1.5px #2D365B}
+.ph{position:relative;overflow:hidden;background:#1b1e25 repeating-linear-gradient(135deg,rgba(167,169,172,.08) 0 1px,transparent 1px 16px);display:flex;align-items:flex-end}
+.ph-cap{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:14px 16px;color:#A7A9AC}
+.paper{background:#EDEBE5 radial-gradient(rgba(36,38,43,.05) 1px,transparent 1.2px) 0 0/7px 7px}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 26px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-p{background:#FFDF00;color:#101010}
+.btn-p:hover{color:#101010;transform:translateY(-2px);box-shadow:0 10px 0 -4px #2D365B}
+.btn-g{border:1.5px solid #A7A9AC;color:#F5F5F5}
+.btn-g:hover{background:#F5F5F5;color:#101010}
+a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+.nav a{text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#F5F5F5;padding:10px 2px;border-bottom:1.5px solid transparent}
+.nav a:hover{color:#F5F5F5;border-bottom-color:#A7A9AC}
+.nav a.on{border-bottom-color:#FFDF00}
+.bb{cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;display:flex;flex-direction:column;gap:12px;min-height:44px}
+.gb{cursor:pointer;width:52px;height:52px;border:1.5px solid #A7A9AC;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+
+.paper-l{background:#EDEBE5 radial-gradient(rgba(36,38,43,.05) 1px,transparent 1.2px) 0 0/7px 7px}
+.chip{cursor:pointer;min-height:44px;padding:0 18px;background:none;border:1px solid #3a3d44;color:#F5F5F5;font:700 15px 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.chip:hover{border-color:#A7A9AC}
+.chip[aria-pressed="true"]{border-color:#FFDF00;color:#FFDF00}
+.chip:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
+.alb{display:block;position:relative;overflow:hidden;text-decoration:none;color:#F5F5F5;background:#0b0c10;border:1px solid #2b2d31}
+.alb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+@media (hover:hover){.alb:hover img{transform:scale(1.04)}}
+.alb:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+.card-link{text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:15px;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.tag{display:inline-block;font:600 12px 'Barlow Condensed',sans-serif;letter-spacing:.18em;text-transform:uppercase;border:1px solid #FFDF00;color:#FFDF00;padding:6px 10px}
+html{scroll-padding-top:70px}
+.site-h{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;transition:background .35s,box-shadow .35s,border-color .35s}
+.site-h nav{transition:padding .35s;gap:clamp(18px,2.2vw,36px)!important;flex-wrap:nowrap!important}
+.site-h nav>div{gap:clamp(14px,1.9vw,28px)!important;flex-wrap:nowrap!important}
+.site-h .btn{white-space:nowrap}
+.site-h svg{transition:width .35s,height .35s}
+.scrolled .site-h{background:#101010;border-bottom-color:#2b2d31;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.scrolled .site-h nav{padding-top:8px!important;padding-bottom:8px!important}
+.scrolled .site-h a[aria-label^="Sankaku"] svg{width:72px;height:43px}
+.fld{display:flex;flex-direction:column;gap:8px}
+.fld label{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C9CBCE}
+.fld input,.fld select{height:52px;background:transparent;border:0;border-bottom:1.5px solid #6d7075;color:#F5F5F5;font:16px 'Inter',sans-serif;padding:0 2px}
+.fld select option{color:#101010}
+
+.fld textarea{background:transparent;border:0;border-bottom:1.5px solid #6d7075;color:#F5F5F5;font:16px 'Inter',sans-serif;padding:8px 2px;resize:vertical;min-height:84px}
+.fld input[aria-invalid="true"],.fld select[aria-invalid="true"]{border-bottom-color:#FF6B6B}
+.fld input:focus-visible,.fld select:focus-visible,.fld textarea:focus-visible,.chk input:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+.err{margin:0;font-size:13px;line-height:1.4;color:#FF9A9A}
+.chk{display:flex;gap:14px;align-items:flex-start;font-size:14px;line-height:1.55;color:#C9CBCE}
+.chk input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:#FFDF00}
+.cinfo dt{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#A7A9AC}
+.cinfo dd{margin:8px 0 0;font-size:17px;line-height:1.6;color:#F5F5F5}
+.cinfo dd a{color:#F5F5F5}
+.cinfo>div{padding:22px 0;border-top:1px solid #2b2d31}
+.stat{border:1.5px solid #FFDF00;padding:18px 20px;font-size:14px;line-height:1.6;color:#F5F5F5}
+.stat a{color:#FFDF00;font-weight:600}
+</style>
+</head>
+<body>
+<div style="width:100%;background:#101010;overflow:hidden">
+<section aria-label="Contato" style="position:relative;background:#0d0f16;overflow:hidden">
+  <div aria-hidden="true" style="height:109px"></div>
+  <header class="site-h">
+    <nav aria-label="Principal" class="nav" style="max-width:1440px;margin:0 auto;padding:26px 56px;display:flex;align-items:center;gap:36px;flex-wrap:wrap">
+      <a href="index.html" aria-label="Sankaku — início" style="display:flex;align-items:center;border:0;padding:0">
+        <svg width="96" height="57" viewBox="0 0 340 202" aria-hidden="true">
+          <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+          <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+          <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+        </svg>
+      </a>
+      <div style="display:flex;gap:28px;flex-wrap:wrap;margin-left:auto;align-items:center">
+        <a href="index.html">Início</a>
+        <a href="a-sankaku.html">A Sankaku ▾</a>
+        <a href="a-arte.html">A Arte</a>
+        <a href="jiu-jitsu.html">Jiu-Jitsu</a>
+        <a href="graduacoes.html">Graduações</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="contato.html" class="on" aria-current="page">Contato</a>
+      </div>
+      <a href="jiu-jitsu.html#experimental" class="btn btn-p" style="min-height:46px;padding:0 20px;font-size:15px;color:#101010">Comece sua jornada</a>
+    </nav>
+  </header>
+  <div style="position:relative;z-index:2;max-width:1440px;margin:0 auto;padding:60px 56px 110px">
+    <nav aria-label="Trilha" class="lbl" style="font-size:12px;color:#A7A9AC;display:flex;gap:12px;flex-wrap:wrap"><a href="index.html" style="color:#A7A9AC;text-decoration:none">Início</a><span aria-hidden="true">/</span><span style="color:#F5F5F5">Contato</span></nav>
+    <p class="lbl" style="margin-top:50px;color:#FFDF00">Contato</p>
+    <h1 class="d" style="font-size:clamp(70px,9.4vw,150px);margin-top:20px">O primeiro passo<br><span class="ol">começa aqui.</span></h1>
+  </div>
+</section>
+<section aria-label="Solicitar aula experimental" style="background:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:100px 56px 130px;display:flex;flex-wrap:wrap;gap:80px;align-items:flex-start">
+    <div style="flex:1 1 380px;max-width:520px">
+      <p class="lbl" style="color:#A7A9AC">01 — Fale com a gente</p>
+      <h2 class="d" style="font-size:clamp(46px,4.6vw,72px);margin-top:22px">Agende a sua<br><span class="ol">aula experimental.</span></h2>
+      <p style="margin:26px 0 0;font-size:17px;line-height:1.7;color:#D4D5D7">Preencha o formulário e a sua mensagem chega direto no WhatsApp do professor. Você não precisa levar kimono e não precisa ter experiência.</p>
+      <a href="https://wa.me/5561981277542?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20aula%20experimental%20de%20jiu-jitsu%20na%20Sankaku." class="btn btn-g" style="margin-top:30px">Falar direto no WhatsApp <span aria-hidden="true">↗</span></a>
+      <dl class="cinfo" style="margin:46px 0 0">
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5561981277542">+55 (61) 98127-7542</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ginkles_lucas/">@ginkles_lucas</a></dd></div>
+        <div><dt>Onde</dt><dd>Academia One Athletics<br>R. 4 Norte, 3 — Águas Claras<br>Brasília — DF, 71907-540</dd></div>
+        <div style="border-bottom:1px solid #2b2d31"><dt>Horários · Jiu-Jitsu</dt><dd>Seg e qua · 8h–9h30 e 20h–21h30<br>Sáb · 10h30–12h<br>A partir de 12 anos</dd></div>
+      </dl>
+    </div>
+    <div style="flex:1 1 520px;background:#0b0c10;border:1px solid #2b2d31;padding:44px">
+      <form id="contato-form" novalidate aria-label="Solicitar aula experimental" style="display:flex;flex-direction:column;gap:28px">
+      <div class="fld"><label for="c-nome">Nome completo</label><input id="c-nome" name="nome" required autocomplete="name" placeholder="Seu nome" aria-describedby="e-nome" maxlength="80"><p class="err" id="e-nome" role="alert" hidden></p></div>
+      <div class="fld"><label for="c-tel">Telefone com WhatsApp</label><input id="c-tel" name="tel" required type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(61) 90000-0000" aria-describedby="e-tel" maxlength="16"><p class="err" id="e-tel" role="alert" hidden></p></div>
+      <div class="fld"><label for="c-idade">Idade</label><input id="c-idade" name="idade" required type="number" inputmode="numeric" min="12" max="99" placeholder="A partir de 12 anos" aria-describedby="e-idade"><p class="err" id="e-idade" role="alert" hidden></p></div>
+      <div class="fld"><label for="c-horario">Melhor horário</label><select id="c-horario" name="horario"><option>Seg ou qua · 8h</option><option>Seg ou qua · 20h</option><option>Sáb · 10h30</option></select></div>
+      <div class="fld"><label for="c-exp">Experiência</label><select id="c-exp" name="exp"><option>Nunca treinei</option><option>Já treinei — faixa branca</option><option>Já treinei — outra faixa</option></select></div>
+      <div class="fld"><label for="c-msg">Mensagem (opcional)</label><textarea id="c-msg" name="msg" maxlength="300" placeholder="Alguma dúvida ou observação?"></textarea></div>
+      <div><label class="chk"><input type="checkbox" id="c-ok" name="ok" required aria-describedby="e-ok"><span>Concordo em enviar estes dados ao professor pelo WhatsApp para agendar a aula experimental. <a href="privacidade.html" style="color:#F5F5F5">Política de privacidade</a></span></label><p class="err" id="e-ok" role="alert" hidden style="margin-top:8px"></p></div>
+      <button type="submit" class="btn btn-p" style="justify-content:center;border:0;cursor:pointer">Enviar pelo WhatsApp <span aria-hidden="true">→</span></button>
+      <div id="c-status" class="stat" role="status" aria-live="polite" hidden></div>
+    </form>
+    </div>
+  </div>
+</section>
+<footer id="contato" style="background:#101010;border-top:1px solid #24262B">
+  <div style="max-width:1440px;margin:0 auto;padding:40px 56px;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:center;font-size:14px;color:#A7A9AC">
+    <p class="d" style="font-size:26px;color:#F5F5F5">Respeite a origem. Confie no caminho. Nunca pare de evoluir.</p>
+    <p style="margin:0">One Athletics · R. 4 Norte, 3 — Águas Claras, DF · <a href="https://www.instagram.com/ginkles_lucas/" style="color:#A7A9AC">@ginkles_lucas</a> · <a href="privacidade.html" style="color:#A7A9AC">Privacidade</a> · © 2026 Sankaku</p>
+  </div>
+</footer>
+</div>
+
+<script>(function(){var R=document.documentElement;function f(){R.classList.toggle('scrolled',scrollY>80)}addEventListener('scroll',f,{passive:true});f()})();</script>
+<script>
+(function () {
+  // Número do professor: DDI + DDD + número, só dígitos. É o mesmo usado nos formulários de jiu-jitsu.html e jiu-jitsu-mobile.html.
+  var WHATSAPP = '5561981277542';
+  var f = document.getElementById('contato-form'); if (!f) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var status = $('c-status');
+  function digits(v) { return String(v).replace(/\D/g, ''); }
+  function clean(v, max) { return String(v).replace(/\s+/g, ' ').trim().slice(0, max); }
+  var tel = $('c-tel');
+  tel.addEventListener('input', function () {
+    var d = digits(tel.value).slice(0, 11), o = d;
+    if (d.length > 10) o = '(' + d.slice(0, 2) + ') ' + d.slice(2, 7) + '-' + d.slice(7);
+    else if (d.length > 6) o = '(' + d.slice(0, 2) + ') ' + d.slice(2, 6) + '-' + d.slice(6);
+    else if (d.length > 2) o = '(' + d.slice(0, 2) + ') ' + d.slice(2);
+    else if (d.length > 0) o = '(' + d;
+    tel.value = o;
+  });
+  var rules = [
+    ['nome', function () { return clean($('c-nome').value, 80).length >= 3 ? '' : 'Informe seu nome completo.'; }],
+    ['tel', function () { var n = digits(tel.value).length; return (n === 10 || n === 11) ? '' : 'Informe o telefone com DDD, por exemplo (61) 98127-7542.'; }],
+    ['idade', function () { var n = parseInt($('c-idade').value, 10); return (n >= 12 && n <= 99) ? '' : 'A idade mínima para a aula experimental é 12 anos.'; }],
+    ['ok', function () { return $('c-ok').checked ? '' : 'Marque a caixa para concordar com o envio.'; }]
+  ];
+  function show(id, msg) {
+    var e = $('e-' + id), i = $(id === 'ok' ? 'c-ok' : 'c-' + id);
+    e.textContent = msg; e.hidden = !msg;
+    if (msg) i.setAttribute('aria-invalid', 'true'); else i.removeAttribute('aria-invalid');
+  }
+  rules.forEach(function (r) { var i = $(r[0] === 'ok' ? 'c-ok' : 'c-' + r[0]); i.addEventListener('blur', function () { show(r[0], r[1]()); }); });
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var first = null;
+    rules.forEach(function (r) { var m = r[1](); show(r[0], m); if (m && !first) first = $(r[0] === 'ok' ? 'c-ok' : 'c-' + r[0]); });
+    if (first) { first.focus(); status.hidden = true; return; }
+    var lines = ['Olá! Gostaria de agendar uma aula experimental de jiu-jitsu na Sankaku.',
+      'Nome: ' + clean($('c-nome').value, 80),
+      'Telefone: ' + clean(tel.value, 16),
+      'Idade: ' + parseInt($('c-idade').value, 10),
+      'Melhor horário: ' + $('c-horario').value,
+      'Experiência: ' + $('c-exp').value];
+    var msg = clean($('c-msg').value, 300); if (msg) lines.push('Mensagem: ' + msg);
+    var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(lines.join('\n'));
+    var w = window.open(url, '_blank', 'noopener');
+    status.hidden = false;
+    status.innerHTML = '';
+    var p = document.createElement('span');
+    p.textContent = w ? 'Abrindo o WhatsApp com a sua mensagem pronta. Se não abrir, ' : 'Seu navegador bloqueou a abertura automática. ';
+    var a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'toque aqui para abrir o WhatsApp';
+    status.appendChild(p); status.appendChild(a); status.appendChild(document.createTextNode('.'));
+  });
+})();
+</script>
+</body>
+</html>

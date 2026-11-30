@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Jiu-Jitsu mobile</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#101010}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.88;margin:0}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin:0}
+.ol-d{color:transparent;-webkit-text-stroke:1.2px #2D365B}
+.ph{position:relative;overflow:hidden;background:#1b1e25 repeating-linear-gradient(135deg,rgba(167,169,172,.08) 0 1px,transparent 1px 14px);display:flex;align-items:flex-end}
+.cap{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:12px;color:#A7A9AC}
+.paper{background:#EDEBE5 radial-gradient(rgba(36,38,43,.05) 1px,transparent 1.2px) 0 0/7px 7px}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 20px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;padding:18px 0;min-height:44px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;text-transform:uppercase;line-height:1.05}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#2D365B}
+.faq details[open] summary::after{content:"–"}
+.faq details{border-bottom:1px solid #A7A9AC}
+.faq p{margin:0 0 18px;font-size:14px;line-height:1.6;color:#24262B}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#C9CBCE}
+.fld input,.fld select{height:50px;background:transparent;border:0;border-bottom:1.5px solid #6d7075;color:#F5F5F5;font:16px 'Inter',sans-serif}
+.fld select option{color:#101010}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
+</style>
+</head>
+<body>
+
+
+<div style="width:100%;max-width:480px;margin:0 auto;overflow:hidden;background:#101010;color:#F5F5F5;font-family:'Inter',sans-serif">
+
+<section style="position:relative;background:#2D365B;overflow:hidden">
+  <header style="display:flex;justify-content:space-between;align-items:center;padding:18px 20px">
+    <a href="home-mobile.html" aria-label="Sankaku — início" style="display:block">
+      <svg width="74" height="44" viewBox="0 0 340 202" aria-hidden="true">
+        <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+        <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+        <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+        <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+        <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+        <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+        <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+      </svg>
+    </a>
+    <a href="menu-mobile.html" aria-label="Abrir menu" style="width:48px;height:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:7px;border:1px solid rgba(245,245,245,.5);padding:0 12px"><span style="width:22px;height:2px;background:#F5F5F5"></span><span style="width:14px;height:2px;background:#FFDF00"></span></a>
+  </header>
+  <div class="ph" style="overflow:hidden;margin:20px 0 0 80px;height:340px;background-color:rgba(16,16,16,.35);clip-path:polygon(24% 0,100% 0,100% 100%,0 100%,0 20%)"><img src="img/editorial/treino.jpg" alt="Dois praticantes de kimono em treino" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%"></div>
+  <div style="padding:0 20px 40px;margin-top:-90px;position:relative">
+    <p class="d" style="font-size:18px;color:#FFDF00">Com kimono · A partir de 12 anos</p>
+    <h1 class="d" style="font-size:96px;margin-top:10px">Jiu-Jitsu</h1>
+    <p style="margin:18px 0 0;font-size:15px;line-height:1.6;color:#E3E5EC">Tradição, técnica, estratégia e evolução por meio do treinamento com kimono.</p>
+    <a href="#exp" class="btn" style="background:#FFDF00;color:#101010;margin-top:24px">Aula experimental →</a>
+  </div>
+  <dl style="margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#101010">
+    <div style="padding:18px 20px;border-right:1px solid #2b2d31;border-bottom:1px solid #2b2d31"><dt class="lbl" style="color:#A7A9AC">Dias</dt><dd class="d" style="margin:6px 0 0;font-size:24px">Seg · Qua · Sáb</dd></div>
+    <div style="padding:18px 20px;border-bottom:1px solid #2b2d31"><dt class="lbl" style="color:#A7A9AC">Duração</dt><dd class="d" style="margin:6px 0 0;font-size:24px">1h30</dd></div>
+  </dl>
+</section>
+
+<section class="paper" style="color:#101010;padding:70px 20px">
+  <p class="lbl" style="color:#2D365B">01 — Para quem é</p>
+  <h2 class="d" style="font-size:48px;margin-top:20px">Todo faixa-preta <span class="ol-d">já foi um</span> faixa-branca.</h2>
+  <ul style="list-style:none;margin:30px 0 0;padding:0;border-top:2px solid #101010">
+    <li style="padding:18px 0;border-bottom:1px solid #A7A9AC"><p class="d" style="font-size:26px">Iniciantes</p><p style="margin:6px 0 0;font-size:14px;color:#24262B">Nunca treinou jiu-jitsu? Você pode começar pela aula experimental. Na primeira aula, o professor apresenta as regras do tatame e orienta você nos movimentos básicos, respeitando seu ritmo. A idade mínima é 12 anos e não é preciso levar kimono para experimentar.</p></li>
+    <li style="padding:18px 0;border-bottom:1px solid #A7A9AC"><p class="d" style="font-size:26px">Quem já treina</p><p style="margin:6px 0 0;font-size:14px;color:#24262B">Para refinar a técnica e seguir evoluindo.</p></li>
+    <li style="padding:18px 0;border-bottom:1px solid #A7A9AC"><p class="d" style="font-size:26px">A partir de 12 anos</p><p style="margin:6px 0 0;font-size:14px;color:#24262B">A idade mínima para participar das aulas é 12 anos.</p></li>
+  </ul>
+</section>
+
+<section style="padding:70px 20px">
+  <p class="lbl" style="color:#A7A9AC">02 — O que o tatame desenvolve</p>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;margin-top:30px">
+    <div><svg width="36" height="32" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="none" stroke="#A7A9AC" stroke-width="3"></polygon></svg><p class="d" style="font-size:26px;margin-top:10px">Condiciona-<br>mento</p></div>
+    <div><svg width="36" height="32" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="#2D365B" stroke="#A7A9AC" stroke-width="3"></polygon></svg><p class="d" style="font-size:26px;margin-top:10px">Autoconfiança</p></div>
+    <div><svg width="36" height="32" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="#A7A9AC"></polygon></svg><p class="d" style="font-size:26px;margin-top:10px">Disciplina</p></div>
+    <div><svg width="36" height="32" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="#FFDF00"></polygon></svg><p class="d" style="font-size:26px;margin-top:10px">Pertencimento</p></div>
+  </div>
+</section>
+
+<section style="background:#111827;padding:70px 20px">
+  <p class="lbl" style="color:#A7A9AC">03 — Professor</p>
+  <div style="display:flex;gap:16px;align-items:center;margin-top:24px">
+    <img src="img/ginkles.png" alt="Professor Ginkles Lucas da Silva" style="width:120px;height:160px;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.15);flex:none">
+    <div><p class="d" style="font-size:32px">Ginkles Lucas da Silva</p><p class="lbl" style="margin-top:10px;color:#FFDF00">Faixa-preta 4º grau</p></div>
+  </div>
+</section>
+
+<section style="background:#F5F5F5;color:#101010;padding:70px 20px">
+  <p class="lbl" style="color:#2D365B">04 — Horários</p>
+  <h2 class="d" style="font-size:48px;margin-top:20px">A semana <span class="ol-d">no tatame.</span></h2>
+  <ul style="list-style:none;margin:30px 0 0;padding:0;display:flex;flex-direction:column;gap:10px">
+    <li style="display:flex;align-items:stretch"><span class="d" style="width:76px;font-size:30px;padding-top:14px">Seg</span><span style="flex:1;display:flex;gap:6px"><span class="d" style="flex:1;background:#2D365B;color:#F5F5F5;padding:14px;font-size:20px">8h–9h30</span><span class="d" style="flex:1;background:#101010;color:#F5F5F5;padding:14px;font-size:20px">20h–21h30</span></span></li>
+    <li style="display:flex;align-items:stretch"><span class="d" style="width:76px;font-size:30px;padding-top:14px">Qua</span><span style="flex:1;display:flex;gap:6px"><span class="d" style="flex:1;background:#2D365B;color:#F5F5F5;padding:14px;font-size:20px">8h–9h30</span><span class="d" style="flex:1;background:#101010;color:#F5F5F5;padding:14px;font-size:20px">20h–21h30</span></span></li>
+    <li style="display:flex;align-items:stretch"><span class="d" style="width:76px;font-size:30px;padding-top:14px">Sáb</span><span class="d" style="flex:1;background:#FFDF00;color:#101010;padding:14px;font-size:20px">10h30–12h</span></li>
+  </ul>
+  <p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#24262B">One Athletics · R. 4 Norte, 3 — Águas Claras, DF</p>
+</section>
+
+<section class="paper faq" style="color:#101010;padding:70px 20px">
+  <p class="lbl" style="color:#2D365B">05 — Perguntas frequentes</p>
+  <div style="margin-top:24px;border-top:2px solid #101010">
+    <details open><summary>Preciso ter experiência?</summary><p>Não. Você pode começar pela aula experimental, com orientação do professor desde os primeiros movimentos.</p></details>
+    <details><summary>Preciso de kimono na aula experimental?</summary><p>Para a aula experimental, não é preciso levar kimono.</p></details>
+    <details><summary>Qual é a idade mínima?</summary><p>A idade mínima é 12 anos.</p></details>
+    <details><summary>Como agendo?</summary><p>Pelo WhatsApp usando o formulário, pelo Instagram @ginkles_lucas ou pelo telefone da academia, <a href="tel:+5561981277542" style="color:inherit">+55 (61) 98127-7542</a>.</p></details>
+  </div>
+</section>
+
+<section id="exp" style="background:#06070a;padding:70px 20px 50px">
+  <p class="lbl" style="color:#A7A9AC">06 — Aula experimental</p>
+  <h2 class="d" style="font-size:52px;margin-top:20px">O seu primeiro passo <span style="color:#FFDF00">começa aqui.</span></h2>
+  <form id="aula-experimental" aria-label="Agendar aula experimental" style="margin-top:30px;display:flex;flex-direction:column;gap:22px">
+    <div class="fld"><label for="mn">Nome</label><input id="mn" required autocomplete="name" placeholder="Seu nome completo"></div>
+    <div class="fld"><label for="mt">Telefone</label><input id="mt" required type="tel" autocomplete="tel" placeholder="(61) 00000-0000"></div>
+    <div class="fld"><label for="mh">Melhor horário</label><select id="mh"><option>Seg ou qua · 8h</option><option>Seg ou qua · 20h</option><option>Sáb · 10h30</option></select></div>
+    <div class="fld"><label for="me">Experiência</label><select id="me"><option>Nunca treinei</option><option>Já treinei — faixa branca</option><option>Já treinei — outra faixa</option></select></div>
+    <button type="submit" class="btn" style="background:#FFDF00;color:#101010">Agendar pelo WhatsApp →</button>
+  <p style="margin:0;font-size:13px;color:#A7A9AC">As informações serão incluídas na mensagem do WhatsApp. <a href="privacidade-mobile.html" style="color:inherit">Política de privacidade</a></p></form>
+<script>
+  document.getElementById('aula-experimental').addEventListener('submit', function (event) {
+    event.preventDefault();
+    const [name, phone] = this.querySelectorAll('input');
+    const [time, experience] = this.querySelectorAll('select');
+    const lines = [
+      'Olá! Gostaria de agendar uma aula experimental de jiu-jitsu na Sankaku.',
+      'Nome: ' + name.value.trim(),
+      'Telefone: ' + phone.value.trim(),
+      'Melhor horário: ' + time.value
+    ];
+    if (experience) lines.push('Experiência: ' + experience.value);
+    window.location.href = 'https://wa.me/5561981277542?text=' + encodeURIComponent(lines.join('\n'));
+  });
+</script>
+  <p style="margin:40px 0 0;font-size:12px;color:#A7A9AC">© 2026 Sankaku · @ginkles_lucas</p>
+</section>
+</div>
+
+</body>
+</html>

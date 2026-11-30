@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Home mobile</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@800;900&amp;family=Noto+Serif+JP:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#101010}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.88;margin:0}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin:0}
+.ol{color:transparent;-webkit-text-stroke:1.2px #A7A9AC}
+.ph{position:relative;overflow:hidden;background:#1b1e25 repeating-linear-gradient(135deg,rgba(167,169,172,.08) 0 1px,transparent 1px 14px);display:flex;align-items:flex-end}
+.ph-l{position:relative;overflow:hidden;background:#d9d6cf repeating-linear-gradient(135deg,rgba(16,16,16,.08) 0 1px,transparent 1px 14px);display:flex;align-items:flex-end}
+.cap{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:12px;color:#A7A9AC}
+.ph-l .cap{color:#24262B}
+.paper{background:#EDEBE5 radial-gradient(rgba(36,38,43,.05) 1px,transparent 1.2px) 0 0/7px 7px}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 20px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.btn-p{background:#FFDF00;color:#101010}
+.btn-g{border:1.5px solid #A7A9AC;color:#F5F5F5}
+.btn-od{border:1.5px solid #101010;color:#101010}
+a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
+.mflt{animation:mflt 7s ease-in-out infinite}
+@keyframes mflt{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+#jornada-faixas button[aria-pressed="true"]{outline:2px solid #F5F5F5;outline-offset:3px}
+</style>
+</head>
+<body>
+
+
+<div style="width:100%;max-width:480px;margin:0 auto;overflow:hidden;background:#101010;color:#F5F5F5;font-family:'Inter',sans-serif">
+
+<!-- HERO -->
+<section style="position:relative;height:844px;background:#0d0f16;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;left:-60%;right:-60%;bottom:-120px;height:360px;transform:perspective(500px) rotateX(62deg);transform-origin:50% 100%;background:#1a2140 repeating-linear-gradient(90deg,rgba(0,0,0,.55) 0 2px,transparent 2px 90px),repeating-linear-gradient(0deg,rgba(0,0,0,.55) 0 2px,transparent 2px 45px)"></div>
+  <header style="position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px 20px">
+    <svg width="74" height="44" viewBox="0 0 340 202" role="img" aria-label="Sankaku">
+      <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+      <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+      <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+      <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+      <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+      <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+      <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+    </svg>
+    <a href="menu-mobile.html" aria-label="Abrir menu" style="width:48px;height:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:7px;border:1px solid rgba(167,169,172,.5);padding:0 12px">
+      <span style="width:22px;height:2px;background:#F5F5F5"></span><span style="width:14px;height:2px;background:#FFDF00"></span>
+    </a>
+  </header>
+  <div class="ph" style="overflow:hidden;position:absolute;right:-30px;top:110px;width:270px;height:340px;background-color:#20252f;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%,0 26%);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)"><img src="img/editorial/treino.jpg" alt="Dois praticantes de kimono em treino" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%"></div>
+  <svg class="mflt" aria-hidden="true" viewBox="0 0 520 480" style="position:absolute;left:24px;top:150px;width:150px;filter:drop-shadow(0 26px 22px rgba(0,0,0,.6))">
+    <defs><linearGradient id="mhM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F5F5"></stop><stop offset=".5" stop-color="#4a4d53"></stop><stop offset="1" stop-color="#C9CBCE"></stop></linearGradient></defs>
+    <polygon points="260,40 500,450 20,450" fill="#08090c" transform="translate(14,18)"></polygon>
+    <polygon points="20,450 260,40 260,180 140,385" fill="url(#mhM)"></polygon><polygon points="260,40 500,450 380,385 260,180" fill="#7d8086"></polygon><polygon points="20,450 140,385 380,385 500,450" fill="#3a3d44"></polygon><polygon points="260,180 380,385 140,385" fill="#2D365B"></polygon><polygon points="215,362 260,284 305,362" fill="#C9CBCE"></polygon>
+  </svg>
+  <div style="position:absolute;left:20px;right:20px;top:420px;z-index:4">
+    <h1 class="d" style="font-size:74px"><span class="ol" style="display:block">Raízes fortes.</span><span style="display:block">Evolução<span aria-hidden="true" style="display:inline-block;width:20px;height:18px;margin-left:6px;background:#FFDF00;clip-path:polygon(50% 0,100% 100%,0 100%)"></span></span><span style="display:block;color:#A7A9AC">Constante.</span></h1>
+    <p style="margin:22px 0 22px;font-size:15px;line-height:1.55;color:#D4D5D7">Mais do que uma arte marcial. Um caminho de disciplina, respeito, superação e transformação.</p>
+    <a href="jiu-jitsu-mobile.html#exp" class="btn btn-p">Comece sua jornada →</a>
+    <a href="a-sankaku-mobile.html" class="btn btn-g" style="margin-top:10px">Conheça nossa história</a>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="paper" style="color:#101010;padding:80px 20px 70px">
+  <p class="lbl" style="color:#2D365B">02 — Manifesto</p>
+  <h2 class="d" style="font-size:58px;margin-top:22px">O respeito é a primeira <span style="color:#2D365B">técnica.</span></h2>
+  <div class="ph-l" style="overflow:hidden;height:300px;margin:34px -20px 0 60px;filter:grayscale(1)"><img src="img/editorial/faixa.jpg" alt="Mãos amarrando uma faixa branca de jiu-jitsu" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 58%"></div>
+  <div style="margin-top:30px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:23px;line-height:1.25;text-transform:uppercase">
+    <p style="margin:0">Antes da força, a técnica.</p><p style="margin:0">Antes da vitória, o respeito.</p><p style="margin:0;color:#2D365B">Antes da evolução, a humildade para aprender.</p>
+  </div>
+  <p style="margin:18px 0 0;font-size:15px;line-height:1.65;color:#24262B">O Jiu-Jitsu nos ensina que a verdadeira transformação acontece quando aprendemos a superar nossos próprios limites.</p>
+</section>
+
+<!-- PILARES -->
+<section style="background:#111827;padding:80px 20px">
+  <p class="lbl" style="color:#A7A9AC">03 — O triângulo da evolução</p>
+  <svg viewBox="0 0 600 600" role="img" aria-label="Três peças formando o triângulo" style="width:100%;margin-top:30px">
+    <defs><linearGradient id="mpM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F5F5"></stop><stop offset=".5" stop-color="#4a4d53"></stop><stop offset="1" stop-color="#B8BABD"></stop></linearGradient></defs>
+    <polygon points="300,10 393,170 207,170" fill="url(#mpM)"></polygon>
+    <polygon points="207,190 393,190 486,350 114,350" fill="#2D365B"></polygon>
+    <polygon points="114,370 486,370 580,530 20,530" fill="url(#mpM)"></polygon>
+    <text x="300" y="130" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="24" letter-spacing="4" fill="#101010">EVOLUÇÃO</text>
+    <text x="300" y="280" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="24" letter-spacing="4" fill="#F5F5F5">CAMINHO</text>
+    <text x="300" y="460" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="24" letter-spacing="4" fill="#101010">RAIZ</text>
+  </svg>
+  <div style="display:flex;flex-direction:column;gap:18px;margin-top:26px">
+    <p style="margin:0;font-size:15px;color:#C9CBCE"><strong class="d" style="font-size:24px;color:#F5F5F5;display:block">Raiz</strong>Tudo começa pelo respeito à origem.</p>
+    <p style="margin:0;font-size:15px;color:#C9CBCE"><strong class="d" style="font-size:24px;color:#F5F5F5;display:block">Caminho</strong>A disciplina transforma conhecimento em evolução.</p>
+    <p style="margin:0;font-size:15px;color:#C9CBCE"><strong class="d" style="font-size:24px;color:#FFDF00;display:block">Evolução</strong>Cada desafio constrói uma nova versão de nós mesmos.</p>
+  </div>
+  <h2 class="d" style="font-size:52px;margin-top:40px">Três pilares.<br><span class="ol">Uma essência.</span></h2>
+</section>
+
+<!-- HISTÓRIA -->
+<section style="padding:80px 20px">
+  <p class="lbl" style="color:#A7A9AC">04 — Nossa história</p>
+  <h2 class="d" style="font-size:56px;margin-top:22px">Toda evolução tem uma <span style="color:#A7A9AC">origem.</span></h2>
+  <div style="display:flex;gap:12px;margin-top:34px;overflow:hidden">
+    <div style="flex:none;width:260px;border-top:2px solid #FFDF00;padding-top:16px"><p class="d ol" style="font-size:80px">2026</p><p class="d" style="font-size:26px;margin-top:10px">Fundação</p><p style="margin:8px 0 0;font-size:14px;color:#A7A9AC">Prof. Ginkles Lucas da Silva · primeira sede na Academia One Athletics</p></div>
+    <div style="flex:none;width:260px;border-top:2px solid #3a3d44;padding-top:16px;opacity:.55"><p class="d ol" style="font-size:80px">三角</p><p class="d" style="font-size:26px;margin-top:10px">Origem do nome</p><p style="margin:8px 0 0;font-size:14px;color:#A7A9AC">Triângulo: Raiz, Caminho e Evolução</p></div>
+  </div>
+  <p class="lbl" style="margin-top:20px;color:#A7A9AC">← Deslize a linha do tempo</p>
+</section>
+
+<!-- TATAME -->
+<section style="position:relative;height:620px;overflow:hidden;background:#17130f">
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;top:0;height:330px;background:#1d1712 repeating-linear-gradient(90deg,rgba(0,0,0,.45) 0 3px,transparent 3px 60px)"></div>
+  <div aria-hidden="true" style="position:absolute;left:70px;right:70px;top:50px;height:200px;background:#EDEBE5 repeating-linear-gradient(90deg,rgba(29,23,18,.9) 0 5px,transparent 5px 62px),repeating-linear-gradient(0deg,rgba(29,23,18,.9) 0 5px,transparent 5px 50px);opacity:.8;box-shadow:0 0 90px 20px rgba(237,235,229,.18)"></div>
+  <div aria-hidden="true" style="position:absolute;left:-60%;right:-60%;top:320px;height:600px;transform:perspective(420px) rotateX(58deg);transform-origin:50% 0;background:#2D365B repeating-linear-gradient(90deg,rgba(0,0,0,.6) 0 2px,transparent 2px 100px),repeating-linear-gradient(0deg,rgba(0,0,0,.6) 0 2px,transparent 2px 50px)"></div>
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;top:318px;height:4px;background:linear-gradient(90deg,#009739 50%,#FFDF00 50%)"></div>
+  <div style="position:absolute;left:20px;right:20px;bottom:50px;text-align:center">
+    <h2 class="d" style="font-size:50px;text-shadow:0 8px 30px rgba(0,0,0,.7)">O tatame ensina o que a vida exige.</h2>
+    <p style="margin:16px 0 0;font-size:14px;line-height:1.6;color:#E3E1DA">Disciplina para continuar. Humildade para aprender. Coragem para enfrentar desafios. Respeito para evoluir.</p>
+  </div>
+</section>
+
+<!-- ARTE -->
+<section style="background:#F5F5F5;color:#101010;padding:80px 20px">
+  <p class="lbl" style="color:#2D365B">06 — A arte suave</p>
+  <h2 class="d" style="font-size:52px;margin-top:22px">A força da técnica. A essência da arte.</h2>
+  <figure style="height:280px;margin:30px 0 0;position:relative;overflow:hidden"><img src="img/arquivo/jiu-jitsu-paris-1905-pegada.jpg" width="960" height="960" alt="Fotografia de 1905: dois praticantes de kimono em pegada" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%"><figcaption class="cap" style="position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;background:linear-gradient(0deg,rgba(11,12,16,.9),transparent);color:#D4D5D7">Estudo nº 01 — pegada · Paris, 1905 · Agence Rol / BnF</figcaption></figure>
+  <p style="margin:24px 0 0;font-size:15px;line-height:1.65;color:#24262B">Do jūjutsu japonês ao Jiu-Jitsu brasileiro: alavanca, estratégia e respeito. A técnica se aprende. O caráter se constrói.</p>
+  <a href="a-arte-mobile.html" class="btn btn-od" style="margin-top:24px">Conheça a arte →</a>
+</section>
+
+<!-- MODALIDADE -->
+<section style="padding:80px 20px">
+  <p class="lbl" style="color:#A7A9AC">07 — A modalidade</p>
+  <h2 class="d" style="font-size:54px;margin-top:22px">Um caminho.<br><span class="ol">Uma essência.</span></h2>
+  <article style="margin-top:80px;position:relative;background:#2D365B;padding:300px 20px 24px">
+    <div class="ph" style="overflow:hidden;position:absolute;left:20px;right:20px;top:-50px;height:330px;background-color:rgba(16,16,16,.4)"><img src="img/editorial/treino.jpg" alt="Dois atletas treinam jiu-jitsu enquanto colegas observam" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center"></div>
+    <h3 class="d" style="font-size:64px">Jiu-Jitsu</h3>
+    <p style="margin:12px 0 0;font-size:14px;line-height:1.55;color:#D4D7E3">Tradição, técnica, estratégia e evolução com kimono.</p>
+    <p class="lbl" style="margin-top:16px;color:#F5F5F5;line-height:1.7">A partir de 12 anos<br>Seg e qua · 8h–9h30 · 20h–21h30<br>Sáb · 10h30–12h</p>
+    <a href="jiu-jitsu-mobile.html#exp" class="btn btn-p" style="margin-top:20px">Aula experimental →</a>
+  </article>
+</section>
+
+<!-- FAIXAS -->
+<section id="jornada-faixas" style="background:var(--bg,#140c1e);padding:80px 20px;position:relative;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;left:-100px;right:-100px;top:200px;height:400px;background:radial-gradient(closest-side,var(--glow,rgba(91,42,134,.5)),transparent)"></div>
+  <p class="lbl" style="color:#A7A9AC;position:relative">08 — Jornada das faixas · <span data-step>03/05</span></p>
+  <h2 class="d" style="font-size:52px;margin-top:22px;position:relative">Cada faixa carrega uma história.</h2>
+  <svg viewBox="0 0 600 300" role="img" aria-label="Faixa roxa" style="width:100%;margin-top:30px;position:relative">
+    <ellipse cx="300" cy="280" rx="230" ry="12" fill="#000" opacity=".45"></ellipse>
+    <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="var(--color,#5B2A86)" stroke-width="44"></path>
+    <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="var(--stitch,#421e62)" stroke-width="34"></path>
+    <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="var(--color,#5B2A86)" stroke-width="32"></path>
+    <rect x="490" y="128" width="70" height="44" fill="var(--tip,#101010)" transform="rotate(3 525 150)"></rect>
+    <rect x="512" y="128" width="7" height="44" fill="#F5F5F5" transform="rotate(3 525 150)"></rect>
+  </svg>
+  <p class="lbl" style="color:var(--accent,#C6A3E8);margin-top:10px;position:relative" data-name>Faixa roxa</p>
+  <p class="d" style="font-size:40px;margin-top:10px;position:relative" data-phrase aria-live="polite">A construção da identidade.</p>
+  <div role="group" aria-label="Selecionar faixa" style="display:flex;gap:8px;margin-top:30px;position:relative">
+    <button aria-label="Faixa branca" aria-pressed="false" data-phrase="A humildade de começar." data-color="#EDEBE5" data-stitch="#bdb9ae" data-tip="#101010" data-bg="#121316" data-glow="rgba(237,235,229,.16)" data-accent="#EDEBE5" style="flex:1;height:44px;background:#EDEBE5;border:0"></button>
+    <button aria-label="Faixa azul" aria-pressed="false" data-phrase="A descoberta do caminho." data-color="#1F4FA8" data-stitch="#163a7d" data-tip="#101010" data-bg="#0c1328" data-glow="rgba(31,79,168,.45)" data-accent="#8FB2F0" style="flex:1;height:44px;background:#1F4FA8;border:0"></button>
+    <button aria-label="Faixa roxa" data-phrase="A construção da identidade." data-color="#5B2A86" data-stitch="#421e62" data-tip="#101010" data-bg="#140c1e" data-glow="rgba(91,42,134,.5)" data-accent="#C6A3E8" aria-pressed="true" style="flex:1;height:44px;background:#5B2A86;border:0"></button>
+    <button aria-label="Faixa marrom" aria-pressed="false" data-phrase="O refinamento da técnica." data-color="#6B3F22" data-stitch="#4d2d18" data-tip="#101010" data-bg="#170f0a" data-glow="rgba(107,63,34,.5)" data-accent="#E0B48F" style="flex:1;height:44px;background:#6B3F22;border:0"></button>
+    <button aria-label="Faixa preta" aria-pressed="false" data-phrase="A responsabilidade de compartilhar." data-color="#17171a" data-stitch="#2c2c31" data-tip="#B3261E" data-bg="#08080a" data-glow="rgba(167,169,172,.16)" data-accent="#A7A9AC" style="flex:1;height:44px;background:#17171a;border:1px solid #3a3d44"></button>
+  </div>
+  <p style="margin:30px 0 0;font-size:14px;color:#C9CBCE;position:relative">A faixa muda. A essência permanece.</p>
+</section>
+
+<script>
+  (() => {
+    const section = document.getElementById('jornada-faixas');
+    const buttons = Array.from(section.querySelectorAll('button'));
+    buttons.forEach((button, index) => {
+      button.addEventListener('click', () => {
+        const name = button.getAttribute('aria-label');
+        for (const key of ['color', 'stitch', 'tip', 'bg', 'glow', 'accent']) {
+          section.style.setProperty('--' + key, button.dataset[key]);
+        }
+        section.querySelector('svg').setAttribute('aria-label', name);
+        section.querySelector('[data-step]').textContent = String(index + 1).padStart(2, '0') + '/05';
+        section.querySelector('[data-name]').textContent = name;
+        section.querySelector('[data-phrase]').textContent = button.dataset.phrase;
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      });
+    });
+  })();
+</script>
+
+<!-- EQUIPE -->
+<section id="equipe" style="background:#EDEBE5;color:#101010;padding:80px 20px">
+  <p class="lbl" style="color:#2D365B">09 — Nossa equipe</p>
+  <h2 class="d" style="font-size:50px;margin-top:22px">Pessoas diferentes. Uma mesma essência.</h2>
+  <img src="img/ginkles.png" alt="Professor Ginkles Lucas da Silva, de kimono preto" style="display:block;width:100%;height:440px;margin-top:30px;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.15)">
+  <div style="background:#101010;color:#F5F5F5;padding:20px;margin:-50px 20px 0 40px;position:relative"><p class="lbl" style="color:#FFDF00">Fundador · Faixa-preta 4º grau</p><p class="d" style="font-size:32px;margin-top:8px">Ginkles Lucas da Silva</p></div>
+  <p style="margin:20px 0 0;font-size:14px;line-height:1.6;color:#24262B">Fundador e professor · Brasileiro de Jiu-Jitsu Profissional (2013) · personal fight</p>
+</section>
+
+<!-- CONQUISTAS -->
+<section id="conquistas" style="background:#0b0c10;padding:80px 20px">
+  <p class="lbl" style="color:#A7A9AC">10 — Conquistas</p>
+  <h2 class="d" style="font-size:50px;margin-top:22px">O resultado é consequência do caminho.</h2>
+  <div style="display:flex;margin-top:30px;border-top:1px solid #2b2d31">
+    <div hidden style="flex:1;padding-top:16px"><p class="d" style="font-size:48px">[00]</p><p class="lbl" style="margin-top:6px;color:#A7A9AC">Títulos</p></div>
+    <div style="flex:1;padding-top:16px"><p class="d" style="font-size:48px;color:#FFDF00">10</p><p class="lbl" style="margin-top:6px;color:#A7A9AC">Graduados · 2026</p></div>
+  </div>
+  <p style="margin:24px 0 0;font-size:14px;color:#A7A9AC">Nem toda vitória tem medalha. Toda evolução tem valor.</p>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria" style="background:#111827;padding:80px 20px">
+  <p class="lbl" style="color:#A7A9AC">11 — Galeria</p>
+  <h2 class="d" style="font-size:50px;margin-top:22px">Momentos que se tornam história.</h2>
+  <div style="position:relative;height:320px;margin-top:30px;perspective:800px">
+    <div class="ph" style="position:absolute;left:-10px;top:30px;width:120px;height:240px;transform:rotateY(24deg);opacity:.5"><img src="img/graduacao-2026/entrega-05-t.jpg" width="360" height="640" alt="" aria-hidden="true" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;"></div>
+    <div class="ph" style="position:absolute;right:-10px;top:30px;width:120px;height:240px;transform:rotateY(-24deg);opacity:.5"><img src="img/graduacao-2026/entrega-11-t.jpg" width="360" height="640" alt="" aria-hidden="true" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;"></div>
+    <a href="graduacao-2026-mobile.html" class="ph" style="position:absolute;left:60px;right:60px;top:0;height:320px;border:6px solid #F5F5F5;background-color:#252b3c;display:block;text-decoration:none;color:#F5F5F5" aria-label="Abrir álbum da Graduação 2026"><img src="img/graduacao-2026/turma-certificados.jpg" width="1280" height="720" alt="Graduados com seus certificados ao lado do professor" loading="lazy" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 72%"><div style="position:absolute;left:0;right:0;top:0;padding:14px;background:linear-gradient(180deg,rgba(11,12,16,.85),transparent)"><p class="lbl" style="color:#FFDF00">28.11.2026 · 10 graduados</p><p class="d" style="font-size:30px;margin-top:6px">Graduação 2026</p></div></a>
+  </div>
+  <a href="graduacao-2026-mobile.html" class="lbl" style="display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:20px;color:#F5F5F5;text-decoration:none">Abrir álbum →</a>
+</section>
+
+<!-- AGENDA -->
+<section id="agenda" style="background:#2D365B;padding:70px 20px">
+  <p class="lbl" style="color:#C9CBCE">12 — Agenda</p>
+  <h2 class="d" style="font-size:50px;margin-top:22px">Os próximos capítulos.</h2>
+  <p style="margin:16px 0 0;font-size:14px;line-height:1.6;color:#D4D7E3">Nenhum evento marcado no momento. Novidades no <a href="https://www.instagram.com/ginkles_lucas/" style="color:#F5F5F5">@ginkles_lucas</a>.</p>
+  <div style="margin-top:26px;background:#101010;padding:20px;display:flex;gap:18px;align-items:center">
+    <div><p class="lbl" style="color:#FFDF00">Último capítulo</p><p class="d" style="font-size:64px;margin-top:8px">28</p><p class="lbl" style="color:#A7A9AC">Nov 2026</p></div>
+    <div><p class="d" style="font-size:28px">Graduação 2026</p><p style="margin:8px 0 0;font-size:13px;color:#C9CBCE">10 alunos graduados.</p></div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section hidden class="paper" style="color:#101010;padding:70px 20px">
+  <p class="lbl" style="color:#2D365B">13 — Histórias</p>
+  <h2 class="d" style="font-size:40px;margin-top:20px">O que aprendemos no tatame levamos para a vida.</h2>
+  <p class="d" style="font-size:64px;color:#2D365B;margin-top:30px">Em breve.</p>
+  <p style="margin:12px 0 0;font-size:14px;line-height:1.6;color:#24262B">As histórias dos graduados de 2026.</p>
+</section>
+
+<!-- JORNADA -->
+<section style="position:relative;height:760px;background:#06070a;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;left:20px;right:20px;top:200px;height:400px;clip-path:polygon(50% 0,100% 100%,0 100%);background:linear-gradient(180deg,rgba(237,235,229,.22),rgba(45,54,91,.3) 60%,transparent)"></div>
+  <div class="ph" style="overflow:hidden;position:absolute;left:50%;transform:translateX(-50%);width:140px;top:330px;height:260px;clip-path:polygon(50% 0,100% 100%,0 100%);background-color:rgba(36,38,43,.6)"><img src="img/editorial/bastidores.jpg" alt="" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 68%"></div>
+  <div style="position:absolute;left:20px;right:20px;top:70px;text-align:center"><h2 class="d" style="font-size:56px">Todo faixa-preta <span class="ol">já foi um</span> faixa-branca.</h2></div>
+  <div style="position:absolute;left:20px;right:20px;bottom:40px">
+    <p style="margin:0 0 20px;font-size:14px;line-height:1.6;color:#D4D5D7;text-align:center">Toda grande jornada começa com o primeiro passo. O seu pode começar aqui.</p>
+    <a href="jiu-jitsu-mobile.html#exp" class="btn btn-p">Comece sua jornada →</a>
+    <a href="jiu-jitsu-mobile.html#exp" class="btn btn-g" style="margin-top:10px">Aula experimental</a>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer id="contato" style="padding:60px 20px 40px;background:#101010">
+  <p class="d" style="font-size:40px">Respeite a origem.<br><span style="color:#A7A9AC">Confie no caminho.</span><br>Nunca pare de evoluir.</p>
+  <div style="margin-top:34px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:#C9CBCE"><p style="margin:0">Academia One Athletics</p><p style="margin:0">R. 4 Norte, 3 — Águas Claras, Brasília — DF</p><p style="margin:0">Jiu-Jitsu · seg e qua 8h–9h30 e 20h–21h30 · sáb 10h30–12h</p><p style="margin:0"><a href="tel:+5561981277542" style="color:inherit">+55 (61) 98127-7542</a> · <a href="https://www.instagram.com/ginkles_lucas/" style="color:#C9CBCE">@ginkles_lucas</a></p></div>
+  <p style="margin:34px 0 0;font-size:12px;color:#A7A9AC">© 2026 Sankaku · <a href="privacidade-mobile.html" style="color:#A7A9AC">Política de privacidade</a></p>
+</footer>
+
+</div>
+
+</body>
+</html>
