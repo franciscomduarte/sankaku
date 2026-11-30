@@ -22,3 +22,6 @@ Fotos de jiu-jitsu sob a [licença do Pexels](https://www.pexels.com/license/), 
 - `treino.jpg` — [Gabii Fernandez, treino observado por colegas](https://www.pexels.com/photo/38785770/).
 - `bastidores.jpg` — [Mica Bassa, pausa no tatame](https://www.pexels.com/photo/38718039/).
 - `pegada-gola.jpg` — [RDNE Stock project, detalhe da pegada na gola](https://www.pexels.com/photo/man-people-woman-girl-7045658/).
+
+## Equipe (img/equipe/)
+Recortes do rosto a partir das carteirinhas CBJJ de cada atleta (`img/professores/`, `img/graduados/`). As carteirinhas originais trazem data de nascimento, número de registro e QR code: **não publicar os originais**. Fotos usadas com autorização dos retratados.
