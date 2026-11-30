@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Design System</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@800;900&amp;family=Noto+Serif+JP:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.9;margin:0}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin:0}
+.h{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:#A7A9AC;margin:0 0 26px;display:flex;gap:14px;align-items:center}
+.h::after{content:"";flex:1;height:1px;background:#2b2d31}
+.sw{display:flex;flex-direction:column;gap:10px}
+.sw div{height:120px}
+.sw p{margin:0;font-size:13px;color:#C9CBCE;line-height:1.5}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 24px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.fld{display:flex;flex-direction:column;gap:8px}
+.fld label{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C9CBCE}
+.fld input,.fld select,.fld textarea{height:52px;background:transparent;border:0;border-bottom:1.5px solid #6d7075;color:#F5F5F5;font:16px 'Inter',sans-serif;padding:0 2px}
+.tex{height:150px}
+a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+</style>
+</head>
+<body>
+
+
+<div style="width:1440px;height:2600px;background:#101010;color:#F5F5F5;font-family:'Inter',sans-serif;padding:80px;display:flex;flex-direction:column;gap:80px;overflow:hidden">
+
+  <div style="display:flex;justify-content:space-between;align-items:flex-end">
+    <div><p class="lbl" style="color:#A7A9AC">Sankaku · Beyond the Tatami</p><h1 class="d" style="font-size:120px;margin-top:20px">Design system</h1></div>
+    <p style="max-width:380px;margin:0;font-size:15px;line-height:1.6;color:#C9CBCE">Linhas retas, recortes geométricos e o triângulo facetado da marca como assinatura. Azul profundo, preto, branco e prata predominam; verde e amarelo são pontuais.</p>
+  </div>
+
+  <!-- LOGO + CORES -->
+  <div style="display:flex;gap:60px">
+    <div style="width:520px">
+      <p class="h">Logotipo</p>
+      <div style="display:flex;gap:16px">
+        <div style="flex:1;height:250px;background:#2D365B;display:flex;align-items:center;justify-content:center">
+          <svg width="200" height="137" viewBox="0 0 340 232" role="img" aria-label="Logotipo Sankaku sobre azul">
+            <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+            <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+            <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+            <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+            <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+            <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+            <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+            <text x="0" y="228" textLength="334" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="800" font-size="19" fill="#F5F5F5">JIU-JITSU • DEFESA PESSOAL • NOGI</text>
+          </svg>
+        </div>
+        <div style="flex:1;height:250px;background:#EDEBE5;display:flex;align-items:center;justify-content:center">
+          <svg width="200" height="137" viewBox="0 0 340 232" role="img" aria-label="Logotipo Sankaku sobre branco quente">
+            <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#101010">S</text>
+            <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#6d7075"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#24262B"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#101010"></polygon><polygon points="40,76 50,58 60,76" fill="#2D365B"></polygon></g>
+            <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#101010">N</text>
+            <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#101010">K</text>
+            <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#6d7075"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#24262B"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#101010"></polygon><polygon points="40,76 50,58 60,76" fill="#2D365B"></polygon></g>
+            <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#101010">K</text>
+            <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+            <text x="0" y="228" textLength="334" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="800" font-size="19" fill="#101010">JIU-JITSU • DEFESA PESSOAL • NOGI</text>
+          </svg>
+        </div>
+      </div>
+      <p style="margin:16px 0 0;font-size:13px;line-height:1.6;color:#A7A9AC">Reconstrução vetorial a partir da arte enviada. O selo “Graduação 2026” é exclusivo do evento e não integra o logotipo. Área de proteção mínima: a altura de um triângulo-A ao redor.</p>
+    </div>
+    <div style="flex:1">
+      <p class="h">Cores</p>
+      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px">
+        <div class="sw"><div style="background:#2D365B"></div><p><strong style="color:#F5F5F5">Azul profundo</strong><br>#2D365B · marca, fundos</p></div>
+        <div class="sw"><div style="background:#101010;outline:1px solid #2b2d31"></div><p><strong style="color:#F5F5F5">Preto intenso</strong><br>#101010 · base escura</p></div>
+        <div class="sw"><div style="background:#F5F5F5"></div><p><strong style="color:#F5F5F5">Branco</strong><br>#F5F5F5 · texto, superfícies</p></div>
+        <div class="sw"><div style="background:#A7A9AC"></div><p><strong style="color:#F5F5F5">Prata metálico</strong><br>#A7A9AC · metal, apoio</p></div>
+        <div class="sw"><div style="background:#009739;height:60px"></div><p><strong style="color:#F5F5F5">Verde Brasil</strong><br>#009739 · pontual</p></div>
+        <div class="sw"><div style="background:#FFDF00;height:60px"></div><p><strong style="color:#F5F5F5">Amarelo Brasil</strong><br>#FFDF00 · CTA, destaque</p></div>
+        <div class="sw"><div style="background:#111827;height:60px;outline:1px solid #2b2d31"></div><p><strong style="color:#F5F5F5">Azul noturno</strong><br>#111827</p></div>
+        <div class="sw"><div style="background:#EDEBE5;height:60px"></div><p><strong style="color:#F5F5F5">Branco quente</strong><br>#EDEBE5 · papel</p></div>
+      </div>
+      <p style="margin:18px 0 0;font-size:13px;color:#A7A9AC">Proporção de uso: 70% neutros escuros · 20% azul/prata · 10% branco quente · verde e amarelo &lt; 3% da tela.</p>
+    </div>
+  </div>
+
+  <!-- TIPOGRAFIA -->
+  <div>
+    <p class="h">Tipografia — Barlow Condensed (títulos) · Inter (texto) · Montserrat Black (apenas logotipo)</p>
+    <div style="display:flex;gap:60px;align-items:flex-end">
+      <div style="flex:1.4;display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;gap:24px;align-items:baseline"><span class="lbl" style="width:110px;color:#A7A9AC">Display</span><p class="d" style="font-size:140px">Evolução</p></div>
+        <div style="display:flex;gap:24px;align-items:baseline"><span class="lbl" style="width:110px;color:#A7A9AC">H1 · 112</span><p class="d" style="font-size:96px;color:transparent;-webkit-text-stroke:1.5px #A7A9AC">Raízes fortes.</p></div>
+        <div style="display:flex;gap:24px;align-items:baseline"><span class="lbl" style="width:110px;color:#A7A9AC">H2 · 64</span><p class="d" style="font-size:64px">A faixa muda.</p></div>
+        <div style="display:flex;gap:24px;align-items:baseline"><span class="lbl" style="width:110px;color:#A7A9AC">H3 · 38</span><p class="d" style="font-size:38px">O tatame ensina</p></div>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column;gap:22px">
+        <div><span class="lbl" style="color:#A7A9AC">Lead · Inter 18/1.65</span><p style="margin:8px 0 0;font-size:18px;line-height:1.65">Mais do que uma arte marcial. Um caminho de disciplina, respeito, superação e transformação.</p></div>
+        <div><span class="lbl" style="color:#A7A9AC">Corpo · Inter 16/1.7</span><p style="margin:8px 0 0;font-size:16px;line-height:1.7;color:#C9CBCE">O Jiu-Jitsu nos ensina que a verdadeira transformação acontece quando aprendemos a superar nossos próprios limites.</p></div>
+        <div><span class="lbl" style="color:#A7A9AC">Rótulo · Barlow 600 · 14 · +0.22em</span><p class="lbl" style="margin-top:8px;font-size:14px">08 — Jornada das faixas</p></div>
+        <div><span class="lbl" style="color:#A7A9AC">Acento japonês · Noto Serif JP</span><p style="margin:8px 0 0;font-family:'Noto Serif JP',serif;font-size:22px;letter-spacing:.4em">三角 · 柔術 · 道場</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPONENTES -->
+  <div style="display:flex;gap:60px">
+    <div style="flex:1">
+      <p class="h">Botões &amp; estados</p>
+      <div style="display:grid;grid-template-columns:120px repeat(3,minmax(0,1fr));gap:18px;align-items:center">
+        <span></span><span class="lbl" style="color:#A7A9AC">Primário</span><span class="lbl" style="color:#A7A9AC">Secundário</span><span class="lbl" style="color:#A7A9AC">Link</span>
+        <span class="lbl" style="color:#A7A9AC">Padrão</span>
+        <a href="#b" class="btn" style="background:#FFDF00;color:#101010">Comece →</a>
+        <a href="#b" class="btn" style="border:1.5px solid #A7A9AC;color:#F5F5F5">Conheça</a>
+        <a href="#b" class="lbl" style="color:#F5F5F5;text-decoration:none;font-size:15px;font-weight:700">Ver perfil →</a>
+        <span class="lbl" style="color:#A7A9AC">Hover</span>
+        <a href="#b" class="btn" style="background:#FFDF00;color:#101010;transform:translateY(-2px);box-shadow:0 10px 0 -4px #2D365B">Comece →</a>
+        <a href="#b" class="btn" style="background:#F5F5F5;color:#101010">Conheça</a>
+        <a href="#b" class="lbl" style="color:#FFDF00;text-decoration:none;font-size:15px;font-weight:700">Ver perfil ⟶</a>
+        <span class="lbl" style="color:#A7A9AC">Foco</span>
+        <a href="#b" class="btn" style="background:#FFDF00;color:#101010;outline:3px solid #F5F5F5;outline-offset:4px">Comece →</a>
+        <a href="#b" class="btn" style="border:1.5px solid #A7A9AC;color:#F5F5F5;outline:3px solid #FFDF00;outline-offset:4px">Conheça</a>
+        <a href="#b" class="lbl" style="color:#F5F5F5;text-decoration:none;font-size:15px;font-weight:700;outline:3px solid #FFDF00;outline-offset:4px;justify-self:start">Ver perfil →</a>
+        <span class="lbl" style="color:#A7A9AC">Inativo</span>
+        <span class="btn" aria-disabled="true" style="background:#3a3d44;color:#A7A9AC">Comece →</span>
+        <span class="btn" aria-disabled="true" style="border:1.5px solid #3a3d44;color:#6d7075">Conheça</span>
+        <span class="lbl" style="color:#6d7075;font-size:15px">Ver perfil →</span>
+      </div>
+      <p style="margin:20px 0 0;font-size:13px;color:#A7A9AC">Cantos retos em todo o sistema. Altura mínima de toque 44 px (botões 52 px). Foco sempre visível em amarelo.</p>
+    </div>
+    <div style="width:520px">
+      <p class="h">Formulários</p>
+      <form style="display:flex;flex-direction:column;gap:26px">
+        <div class="fld"><label for="f1">Nome</label><input id="f1" value="Seu nome completo"></div>
+        <div class="fld"><label for="f2">Modalidade de interesse</label><select id="f2" style="border-bottom-color:#FFDF00"><option>Jiu-Jitsu</option><option>No-Gi</option><option>Defesa pessoal</option></select><span style="font-size:12px;color:#FFDF00">Estado de foco</span></div>
+        <div class="fld"><label for="f3">WhatsApp</label><input id="f3" value="(00) 0000-000" aria-invalid="true" style="border-bottom-color:#F08A80"><span style="font-size:13px;color:#F08A80">Confira o número com DDD.</span></div>
+        <button type="button" class="btn" style="background:#FFDF00;color:#101010;border:0;align-self:flex-start">Agendar aula experimental</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- GRID / ELEMENTOS / TEXTURAS / MOTION -->
+  <div style="display:flex;gap:60px">
+    <div style="flex:1">
+      <p class="h">Grid &amp; espaçamento</p>
+      <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;height:110px;padding:0 20px;border:1px dashed #3a3d44">
+        <div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div><div style="background:rgba(45,54,91,.5)"></div>
+      </div>
+      <p style="margin:14px 0 0;font-size:13px;line-height:1.6;color:#C9CBCE">Desktop 1440: 12 colunas · margem 56 · gutter 24. Tablet 768: 8 col · margem 32. Mobile 390: 4 col · margem 20.<br>Escala de espaço: 4 · 8 · 16 · 24 · 40 · 56 · 80 · 120 · 150 (respiro entre seções).</p>
+    </div>
+    <div style="width:520px">
+      <p class="h">Elementos geométricos</p>
+      <div style="display:flex;gap:24px;align-items:flex-end">
+        <svg width="110" height="100" viewBox="0 0 100 100" role="img" aria-label="Triângulo facetado"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></svg>
+        <svg width="60" height="54" viewBox="0 0 60 54" role="img" aria-label="Marcador ativo"><polygon points="30,0 60,54 0,54" fill="#FFDF00"></polygon></svg>
+        <svg width="140" height="54" viewBox="0 0 140 54" role="img" aria-label="Divisor"><line x1="0" y1="40" x2="140" y2="40" stroke="#A7A9AC"></line><polygon points="62,40 70,26 78,40" fill="#A7A9AC"></polygon></svg>
+        <div style="width:110px;height:100px;background:#2D365B;clip-path:polygon(50% 0,100% 100%,0 100%)" role="img" aria-label="Máscara triangular"></div>
+      </div>
+      <p style="margin:14px 0 0;font-size:13px;color:#A7A9AC">Facetado · marcador · divisor · máscara de imagem.</p>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:60px">
+    <div style="flex:1">
+      <p class="h">Materiais &amp; texturas</p>
+      <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px">
+        <div><div class="tex" style="background:linear-gradient(135deg,#F5F5F5,#A7A9AC 30%,#4a4d53 55%,#C9CBCE 75%,#6d7075),repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 1px,transparent 1px 3px);background-blend-mode:overlay"></div><p class="lbl" style="margin-top:10px;color:#C9CBCE">Metal escovado</p></div>
+        <div><div class="tex" style="background:#EDEBE5 radial-gradient(rgba(36,38,43,.07) 1px,transparent 1.2px) 0 0/7px 7px"></div><p class="lbl" style="margin-top:10px;color:#C9CBCE">Papel japonês</p></div>
+        <div><div class="tex" style="background:#2D365B repeating-linear-gradient(90deg,rgba(0,0,0,.6) 0 2px,transparent 2px 60px),repeating-linear-gradient(0deg,rgba(0,0,0,.6) 0 2px,transparent 2px 30px)"></div><p class="lbl" style="margin-top:10px;color:#C9CBCE">Tatame</p></div>
+        <div><div class="tex" style="background:#2a2018 repeating-linear-gradient(90deg,rgba(0,0,0,.45) 0 3px,transparent 3px 36px)"></div><p class="lbl" style="margin-top:10px;color:#C9CBCE">Madeira escura</p></div>
+        <div><div class="tex" style="background:#F5F5F5 repeating-linear-gradient(45deg,rgba(16,16,16,.05) 0 2px,transparent 2px 5px)"></div><p class="lbl" style="margin-top:10px;color:#C9CBCE">Algodão de kimono</p></div>
+      </div>
+    </div>
+    <div style="width:520px">
+      <p class="h">Fotografia &amp; motion</p>
+      <ul style="margin:0;padding:0 0 0 18px;font-size:14px;line-height:1.8;color:#C9CBCE">
+        <li>P&amp;B de alto contraste para retratos e manifesto; cor com grade fria (azul nos tons escuros) para ação.</li>
+        <li>Recortes que ultrapassam o painel; máscaras triangulares.</li>
+        <li>Durações: 200 ms (micro) · 500 ms (hover 3D) · 800 ms (cena). Curva: cubic-bezier(.2,.7,.2,1).</li>
+        <li>Rolagem nunca presa; com movimento reduzido, cada cena vira o estado final estático.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

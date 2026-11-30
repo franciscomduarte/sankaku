@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Menu mobile</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500&amp;family=Montserrat:wght@900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.mi{display:flex;align-items:baseline;gap:14px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:44px;line-height:1;text-transform:uppercase;color:#F5F5F5;padding:6px 0;min-height:48px}
+.mi span{font-size:12px;font-weight:600;letter-spacing:.2em;color:#A7A9AC}
+.sub{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:#C9CBCE;min-height:44px;display:flex;align-items:center}
+a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+
+
+<main style="width:390px;height:844px;position:relative;overflow:hidden;background:#0d0f16;color:#F5F5F5;font-family:'Inter',sans-serif">
+  <h1 class="sr">Menu</h1>
+  <svg aria-hidden="true" viewBox="0 0 390 844" style="position:absolute;inset:0;width:390px;height:844px">
+    <polygon points="390,250 390,844 40,844" fill="#2D365B" opacity=".55"></polygon>
+    <polyline points="390,180 10,844" fill="none" stroke="#A7A9AC" stroke-opacity=".25"></polyline>
+  </svg>
+  <header style="position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 20px">
+    <svg width="74" height="44" viewBox="0 0 340 202" role="img" aria-label="Sankaku">
+      <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+      <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+      <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+      <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+      <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+      <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+      <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+    </svg>
+    <a href="home-mobile.html" aria-label="Fechar menu" style="width:48px;height:48px;border:1px solid rgba(167,169,172,.5);display:flex;align-items:center;justify-content:center">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" stroke="#F5F5F5" stroke-width="2"><line x1="2" y1="2" x2="16" y2="16"></line><line x1="16" y1="2" x2="2" y2="16"></line></svg>
+    </a>
+  </header>
+  <nav aria-label="Menu principal" style="position:absolute;left:24px;right:24px;top:110px;display:flex;flex-direction:column;gap:2px">
+    <a href="home-mobile.html" class="mi" aria-current="page" style="color:#FFDF00"><span>01</span>Início</a>
+    <a href="a-sankaku-mobile.html" class="mi"><span>02</span>A Sankaku</a>
+    <div style="display:flex;gap:18px;padding-left:36px;margin:-4px 0 4px"><a href="a-sankaku-mobile.html" class="sub">História</a><a href="equipe-mobile.html" class="sub">Equipe</a><a href="conquistas-mobile.html" class="sub">Conquistas</a></div>
+    <a href="a-arte-mobile.html" class="mi"><span>03</span>A Arte</a>
+    <a href="jiu-jitsu-mobile.html" class="mi"><span>04</span>Jiu-Jitsu</a>
+    <a href="graduacoes-mobile.html" class="mi"><span>05</span>Graduações</a>
+    <a href="galeria-mobile.html" class="mi"><span>06</span>Galeria</a>
+    <a href="agenda-mobile.html" class="mi"><span>07</span>Agenda</a>
+    <a href="home-mobile.html#contato" class="mi"><span>08</span>Contato</a>
+  </nav>
+  <div style="position:absolute;left:24px;right:24px;bottom:28px;display:flex;flex-direction:column;gap:14px">
+    <a href="jiu-jitsu-mobile.html#exp" style="display:flex;align-items:center;justify-content:center;min-height:54px;background:#FFDF00;color:#101010;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em">COMECE SUA JORNADA →</a>
+    <div style="display:flex;justify-content:space-between;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em;color:#A7A9AC"><a href="https://www.instagram.com/ginkles_lucas/" style="color:#A7A9AC;text-decoration:none">@GINKLES_LUCAS</a><span>ONE ATHLETICS · ÁGUAS CLARAS</span></div>
+  </div>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Jiu-Jitsu</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@800;900&amp;family=Noto+Serif+JP:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#101010;color:#F5F5F5;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.88;margin:0}
+.jp{font-family:'Noto Serif JP',serif}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.22em;text-transform:uppercase;margin:0}
+.ol{color:transparent;-webkit-text-stroke:1.5px #A7A9AC}
+.ol-d{color:transparent;-webkit-text-stroke:1.5px #2D365B}
+.ph{position:relative;overflow:hidden;background:#1b1e25 repeating-linear-gradient(135deg,rgba(167,169,172,.08) 0 1px,transparent 1px 16px);display:flex;align-items:flex-end}
+.ph-l{position:relative;overflow:hidden;background:#d9d6cf repeating-linear-gradient(135deg,rgba(16,16,16,.08) 0 1px,transparent 1px 16px);display:flex;align-items:flex-end}
+.ph-cap{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:14px 16px;color:#A7A9AC}
+.ph-l .ph-cap{color:#24262B}
+.paper{background:#EDEBE5 radial-gradient(rgba(36,38,43,.05) 1px,transparent 1.2px) 0 0/7px 7px}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 26px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-p{background:#FFDF00;color:#101010}
+.btn-p:hover{color:#101010;transform:translateY(-2px);box-shadow:0 10px 0 -4px #2D365B}
+.btn-g{border:1.5px solid #A7A9AC;color:#F5F5F5;background:transparent}
+.btn-g:hover{background:#F5F5F5;color:#101010}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+.nav a{text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#F5F5F5;padding:10px 2px;border-bottom:1.5px solid transparent}
+.nav a:hover{color:#F5F5F5;border-bottom-color:#A7A9AC}
+.nav a.on{border-bottom-color:#FFDF00}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;text-transform:uppercase;line-height:1}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:32px;color:#2D365B}
+.faq details[open] summary::after{content:"–"}
+.faq details{border-bottom:1px solid #A7A9AC}
+.faq p{margin:0 0 26px;max-width:720px;font-size:16px;line-height:1.7;color:#24262B}
+.fld{display:flex;flex-direction:column;gap:8px}
+.fld label{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#C9CBCE}
+.fld input,.fld select{height:52px;background:transparent;border:0;border-bottom:1.5px solid #6d7075;color:#F5F5F5;font:16px 'Inter',sans-serif;padding:0 2px}
+.fld select option{color:#101010}
+.tilt{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+@media (hover:hover){.tilt:hover{transform:perspective(1200px) rotateY(-4deg) translateY(-6px)}}
+.tilt::after,.pil::after{content:"";position:absolute;left:-14px;right:-14px;top:100%;height:14px}
+.ph.tilt{overflow:visible}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+html{scroll-padding-top:70px}
+.site-h{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;transition:background .35s,box-shadow .35s,border-color .35s}
+.site-h nav{transition:padding .35s;gap:clamp(18px,2.2vw,36px)!important;flex-wrap:nowrap!important}
+.site-h nav>div{gap:clamp(14px,1.9vw,28px)!important;flex-wrap:nowrap!important}
+.site-h .btn{white-space:nowrap}
+.site-h svg{transition:width .35s,height .35s}
+.scrolled .site-h{background:#101010;border-bottom-color:#2b2d31;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.scrolled .site-h nav{padding-top:8px!important;padding-bottom:8px!important}
+.scrolled .site-h a[aria-label^="Sankaku"] svg{width:72px;height:43px}
+</style>
+</head>
+<body>
+
+
+
+<div style="width:100%;background:#101010;overflow:hidden">
+
+<!-- ============ ABERTURA ============ -->
+<section aria-label="Jiu-Jitsu" style="position:relative;background:#2D365B;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(245,245,245,.035) 0 2px,transparent 2px 6px)"></div>
+  <div aria-hidden="true" style="height:109px"></div>
+  <header class="site-h">
+    <nav aria-label="Principal" class="nav" style="max-width:1440px;margin:0 auto;padding:26px 56px;display:flex;align-items:center;gap:36px;flex-wrap:wrap">
+      <a href="index.html" aria-label="Sankaku — início" style="display:flex;align-items:center;border:0;padding:0">
+        <svg width="96" height="57" viewBox="0 0 340 202" aria-hidden="true">
+          <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+          <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+          <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+        </svg>
+      </a>
+      <div style="display:flex;gap:28px;flex-wrap:wrap;margin-left:auto;align-items:center">
+        <a href="index.html">Início</a>
+        <a href="a-sankaku.html">A Sankaku ▾</a>
+        <a href="a-arte.html">A Arte</a>
+        <a href="jiu-jitsu.html" class="on" aria-current="page">Jiu-Jitsu</a>
+        <a href="graduacoes.html">Graduações</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <a href="#experimental" class="btn btn-p" style="min-height:46px;padding:0 20px;font-size:15px;color:#101010">Comece sua jornada</a>
+    </nav>
+  </header>
+
+  <div style="position:relative;z-index:2;max-width:1440px;margin:0 auto;padding:90px 56px 0;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end">
+    <div style="flex:1 1 560px;padding-bottom:120px">
+      <nav aria-label="Trilha" class="lbl" style="font-size:12px;color:#C9CBCE;display:flex;gap:12px"><a href="index.html" style="color:#C9CBCE;text-decoration:none">Início</a><span aria-hidden="true">/</span><span style="color:#F5F5F5">Jiu-Jitsu</span></nav>
+      <p class="d" style="margin-top:50px;font-size:24px;color:#FFDF00">柔術 · Com kimono · Turma adulta</p>
+      <h1 class="d" style="font-size:clamp(110px,14vw,220px);margin-top:20px">Jiu-<br>Jitsu</h1>
+      <p style="margin:40px 0 0;max-width:480px;font-size:19px;line-height:1.65;color:#E3E5EC">Tradição, técnica, estratégia e evolução por meio do treinamento com kimono.</p>
+      <div style="margin-top:40px;display:flex;gap:16px;flex-wrap:wrap">
+        <a href="#experimental" class="btn btn-p">Agende uma aula experimental <span aria-hidden="true">→</span></a>
+        <a href="#horarios" class="btn btn-g">Ver horários</a>
+      </div>
+    </div>
+    <div class="ph" role="img" aria-label="Placeholder: praticante de kimono em pegada, recorte que ultrapassa o topo da composição" style="flex:1 1 480px;height:820px;background-color:rgba(16,16,16,.35);clip-path:polygon(22% 0,100% 0,100% 100%,0 100%,0 18%)"><span class="ph-cap" style="margin:0 0 30px 40px">RECORTE — praticante de kimono, luz lateral</span></div>
+  </div>
+  <dl style="position:relative;z-index:3;max-width:1440px;margin:0 auto;padding:0 56px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:transparent">
+    <div style="background:#101010;padding:28px 30px;border-right:1px solid #2b2d31"><dt class="lbl" style="font-size:12px;color:#A7A9AC">Turma</dt><dd class="d" style="margin:10px 0 0;font-size:34px">Adulta</dd></div>
+    <div style="background:#101010;padding:28px 30px;border-right:1px solid #2b2d31"><dt class="lbl" style="font-size:12px;color:#A7A9AC">Dias</dt><dd class="d" style="margin:10px 0 0;font-size:34px">Seg · Qua · Sáb</dd></div>
+    <div style="background:#101010;padding:28px 30px;border-right:1px solid #2b2d31"><dt class="lbl" style="font-size:12px;color:#A7A9AC">Duração</dt><dd class="d" style="margin:10px 0 0;font-size:34px">1h30</dd></div>
+    <div style="background:#101010;padding:28px 30px"><dt class="lbl" style="font-size:12px;color:#A7A9AC">Local</dt><dd class="d" style="margin:10px 0 0;font-size:34px">One Athletics</dd></div>
+  </dl>
+</section>
+
+<!-- ============ PARA QUEM É ============ -->
+<section aria-label="Para quem é" class="paper" style="color:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px;display:flex;flex-wrap:wrap;gap:80px;align-items:flex-start">
+    <div style="flex:1 1 420px;max-width:520px">
+      <p class="lbl" style="color:#2D365B">01 — Para quem é</p>
+      <h2 class="d" style="font-size:clamp(60px,6.6vw,100px);margin-top:30px">Todo faixa-preta<br><span class="ol-d">já foi um</span><br>faixa-branca.</h2>
+    </div>
+    <ul style="flex:1 1 520px;list-style:none;margin:0;padding:0;border-top:2px solid #101010">
+      <li style="display:flex;gap:26px;padding:30px 0;border-bottom:1px solid #A7A9AC"><span class="d" style="font-size:20px;color:#2D365B;width:36px">01</span><div><p class="d" style="font-size:36px">Iniciantes</p><p style="margin:10px 0 0;font-size:16px;line-height:1.65;color:#24262B">Para quem nunca pisou em um tatame. Toda grande jornada começa com o primeiro passo. [Política para iniciantes a confirmar]</p></div></li>
+      <li style="display:flex;gap:26px;padding:30px 0;border-bottom:1px solid #A7A9AC"><span class="d" style="font-size:20px;color:#2D365B;width:36px">02</span><div><p class="d" style="font-size:36px">Quem já treina</p><p style="margin:10px 0 0;font-size:16px;line-height:1.65;color:#24262B">Para quem quer refinar a técnica e seguir evoluindo de faixa.</p></div></li>
+      <li style="display:flex;gap:26px;padding:30px 0;border-bottom:1px solid #A7A9AC"><span class="d" style="font-size:20px;color:#2D365B;width:36px">03</span><div><p class="d" style="font-size:36px">Adultos</p><p style="margin:10px 0 0;font-size:16px;line-height:1.65;color:#24262B">A turma da Sankaku hoje é exclusivamente adulta. [Idade mínima a confirmar]</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BENEFÍCIOS ============ -->
+<section aria-label="Benefícios" style="background:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px">
+    <p class="lbl" style="color:#A7A9AC">02 — O que o tatame desenvolve</p>
+    <h2 class="d" style="font-size:clamp(60px,6.6vw,100px);margin-top:30px">Corpo. Técnica.<br><span class="ol">Mente.</span> <span style="color:#FFDF00">Caráter.</span></h2>
+    <div style="margin-top:90px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #3a3d44">
+      <article style="padding:34px 30px 0 0;border-right:1px solid #3a3d44">
+        <svg width="56" height="50" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="none" stroke="#A7A9AC" stroke-width="2"></polygon></svg>
+        <h3 class="d" style="font-size:38px;margin-top:24px">Condicionamento</h3>
+        <p style="margin:14px 0 0;font-size:15px;line-height:1.65;color:#C9CBCE">Força, mobilidade e resistência construídas treino após treino.</p>
+      </article>
+      <article style="padding:34px 30px 0;border-right:1px solid #3a3d44">
+        <svg width="56" height="50" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="#2D365B" stroke="#A7A9AC" stroke-width="2"></polygon></svg>
+        <h3 class="d" style="font-size:38px;margin-top:24px">Autoconfiança</h3>
+        <p style="margin:14px 0 0;font-size:15px;line-height:1.65;color:#C9CBCE">Conhecer o próprio corpo e saber reagir sob pressão.</p>
+      </article>
+      <article style="padding:34px 30px 0;border-right:1px solid #3a3d44">
+        <svg width="56" height="50" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="#A7A9AC"></polygon></svg>
+        <h3 class="d" style="font-size:38px;margin-top:24px">Disciplina</h3>
+        <p style="margin:14px 0 0;font-size:15px;line-height:1.65;color:#C9CBCE">Constância, paciência e foco que vão além do tatame.</p>
+      </article>
+      <article style="padding:34px 0 0 30px">
+        <svg width="56" height="50" viewBox="0 0 56 50" aria-hidden="true"><polygon points="28,2 54,48 2,48" fill="#FFDF00"></polygon></svg>
+        <h3 class="d" style="font-size:38px;margin-top:24px">Pertencimento</h3>
+        <p style="margin:14px 0 0;font-size:15px;line-height:1.65;color:#C9CBCE">Uma equipe que evolui junta. Quem treina com você faz você crescer.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROFESSOR ============ -->
+<section aria-label="Professor" style="background:#111827">
+  <div style="max-width:1440px;margin:0 auto;padding:130px 56px;display:flex;flex-wrap:wrap;gap:70px;align-items:center">
+    <img src="img/ginkles.png" alt="Professor Ginkles Lucas da Silva, de kimono preto" style="flex:0 1 420px;width:420px;max-width:100%;height:560px;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.15);box-shadow:24px 24px 0 #2D365B">
+    <div style="flex:1 1 420px;display:flex;flex-direction:column;gap:24px">
+      <p class="lbl" style="color:#A7A9AC">03 — Quem conduz o treino</p>
+      <h2 class="d" style="font-size:clamp(56px,6vw,92px)">Prof. Ginkles<br>Lucas da Silva</h2>
+      <p class="lbl" style="color:#FFDF00">Fundador · Faixa-preta 4º grau</p>
+      <p style="margin:0;max-width:520px;font-size:17px;line-height:1.7;color:#D4D5D7">Competidor de Jiu-Jitsu, com participação no Brasileiro de Jiu-Jitsu Profissional de 2013, e personal fight. Fundou a Sankaku em 2026.</p>
+      <a href="a-sankaku.html" class="btn btn-g" style="align-self:flex-start">Conheça o professor <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HORÁRIOS ============ -->
+<section id="horarios" aria-label="Horários" style="background:#F5F5F5;color:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px">
+    <div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:flex-end">
+      <div>
+        <p class="lbl" style="color:#2D365B">04 — Horários</p>
+        <h2 class="d" style="font-size:clamp(60px,6.6vw,100px);margin-top:30px">A semana<br><span class="ol-d">no tatame.</span></h2>
+      </div>
+      <p style="max-width:380px;margin:0;font-size:16px;line-height:1.7;color:#24262B">Academia One Athletics · R. 4 Norte, 3 — Águas Claras, Brasília — DF, 71907-540.</p>
+    </div>
+    <table style="width:100%;margin-top:80px;border-collapse:collapse;table-layout:fixed">
+      <caption class="lbl" style="text-align:left;caption-side:bottom;padding-top:20px;font-size:12px;color:#24262B">Jiu-Jitsu adulto · com kimono</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="lbl" style="text-align:left;padding:0 0 18px;font-size:12px;color:#6d7075;width:130px"><span style="position:absolute;left:-9999px">Turno</span></th>
+          <th scope="col" class="d" style="text-align:left;padding:0 0 18px;font-size:30px">Seg</th>
+          <th scope="col" class="d" style="text-align:left;padding:0 0 18px;font-size:30px;color:#A7A9AC">Ter</th>
+          <th scope="col" class="d" style="text-align:left;padding:0 0 18px;font-size:30px">Qua</th>
+          <th scope="col" class="d" style="text-align:left;padding:0 0 18px;font-size:30px;color:#A7A9AC">Qui</th>
+          <th scope="col" class="d" style="text-align:left;padding:0 0 18px;font-size:30px;color:#A7A9AC">Sex</th>
+          <th scope="col" class="d" style="text-align:left;padding:0 0 18px;font-size:30px">Sáb</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-top:2px solid #101010">
+          <th scope="row" class="lbl" style="text-align:left;padding:24px 0;font-size:13px;color:#2D365B">Manhã</th>
+          <td style="padding:12px 8px 12px 0"><div style="background:#2D365B;color:#F5F5F5;padding:18px"><p class="d" style="font-size:30px">8h–9h30</p></div></td>
+          <td></td>
+          <td style="padding:12px 8px 12px 0"><div style="background:#2D365B;color:#F5F5F5;padding:18px"><p class="d" style="font-size:30px">8h–9h30</p></div></td>
+          <td></td><td></td>
+          <td style="padding:12px 8px 12px 0"><div style="background:#FFDF00;color:#101010;padding:18px"><p class="d" style="font-size:30px">10h30–12h</p></div></td>
+        </tr>
+        <tr style="border-top:1px solid #A7A9AC;border-bottom:1px solid #A7A9AC">
+          <th scope="row" class="lbl" style="text-align:left;padding:24px 0;font-size:13px;color:#2D365B">Noite</th>
+          <td style="padding:12px 8px 12px 0"><div style="background:#101010;color:#F5F5F5;padding:18px"><p class="d" style="font-size:30px">20h–21h30</p></div></td>
+          <td></td>
+          <td style="padding:12px 8px 12px 0"><div style="background:#101010;color:#F5F5F5;padding:18px"><p class="d" style="font-size:30px">20h–21h30</p></div></td>
+          <td></td><td></td><td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ FOTOS ============ -->
+<section aria-label="Fotografias do treino" style="background:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:120px 56px">
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end">
+      <div class="ph tilt" role="img" aria-label="Placeholder: treino na One Athletics" style="flex:2 1 520px;height:440px"><span class="ph-cap">Treino · One Athletics</span></div>
+      <figure class="tilt" style="position:relative;flex:1 1 280px;height:340px;margin:0"><img src="img/arquivo/jiu-jitsu-paris-1905-pegada.jpg" width="960" height="960" alt="Fotografia de 1905: dois praticantes de kimono em pegada, um segurando o outro pela faixa" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%"><figcaption class="ph-cap" style="position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(0deg,rgba(11,12,16,.9),transparent);color:#D4D5D7">Detalhe · pegada · Paris, 1905 · Agence Rol / BnF</figcaption></figure>
+      <a href="graduacao-2026.html" class="tilt" style="display:block;position:relative;flex:1 1 280px;height:400px;border:4px solid #F5F5F5"><img src="img/graduacao-2026/turma-geral-vertical-t.jpg" width="360" height="640" alt="Turma completa da Graduação 2026 reunida no tatame" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 70%"></a>
+    </div>
+    <a href="galeria.html" class="btn btn-g" style="margin-top:40px">Ver galeria <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ============ PERGUNTAS FREQUENTES ============ -->
+<section aria-label="Perguntas frequentes" class="paper" style="color:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px;display:flex;flex-wrap:wrap;gap:80px">
+    <div style="flex:1 1 360px;max-width:420px">
+      <p class="lbl" style="color:#2D365B">05 — Perguntas frequentes</p>
+      <h2 class="d" style="font-size:clamp(56px,6vw,92px);margin-top:30px">Antes do<br>primeiro treino.</h2>
+    </div>
+    <div class="faq" style="flex:2 1 600px;border-top:2px solid #101010">
+      <details open><summary>Preciso ter experiência?</summary><p>[Resposta a confirmar com o professor — ex.: se iniciantes treinam junto com a turma.]</p></details>
+      <details><summary>Preciso de kimono na aula experimental?</summary><p>[A confirmar — se a academia empresta kimono ou se o aluno pode vir com roupa de treino.]</p></details>
+      <details><summary>Qual é a idade mínima?</summary><p>A turma é adulta. [Idade mínima a confirmar.]</p></details>
+      <details><summary>Onde ficam os treinos?</summary><p>Na Academia One Athletics: R. 4 Norte, 3 — Águas Claras, Brasília — DF, 71907-540.</p></details>
+      <details><summary>Como agendo a aula experimental?</summary><p>Pelo formulário abaixo, pelo Instagram <a href="https://www.instagram.com/ginkles_lucas/" style="color:#2D365B">@ginkles_lucas</a> ou pelo telefone da academia, (61) 99319-5617.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AULA EXPERIMENTAL ============ -->
+<section id="experimental" aria-label="Aula experimental" style="position:relative;background:#06070a;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;right:-120px;top:60px;width:720px;height:660px;clip-path:polygon(50% 0,100% 100%,0 100%);background:linear-gradient(180deg,rgba(45,54,91,.6),transparent)"></div>
+  <div style="position:relative;max-width:1440px;margin:0 auto;padding:150px 56px 140px;display:flex;flex-wrap:wrap;gap:80px;align-items:flex-start">
+    <div style="flex:1 1 440px">
+      <p class="lbl" style="color:#A7A9AC">06 — Aula experimental</p>
+      <h2 class="d" style="font-size:clamp(60px,7vw,108px);margin-top:30px">O seu primeiro<br>passo pode<br><span style="color:#FFDF00">começar aqui.</span></h2>
+    </div>
+    <form aria-label="Agendar aula experimental" style="flex:1 1 440px;display:flex;flex-direction:column;gap:28px;background:#101010;border:1px solid #2b2d31;padding:44px">
+      <div class="fld"><label for="jn">Nome</label><input id="jn" autocomplete="name" placeholder="Seu nome completo"></div>
+      <div class="fld"><label for="jt">Telefone</label><input id="jt" type="tel" autocomplete="tel" placeholder="(61) 00000-0000"></div>
+      <div class="fld"><label for="jh">Melhor horário</label><select id="jh"><option>Seg ou qua · 8h</option><option>Seg ou qua · 20h</option><option>Sáb · 10h30</option></select></div>
+      <div class="fld"><label for="je">Experiência</label><select id="je"><option>Nunca treinei</option><option>Já treinei — faixa branca</option><option>Já treinei — outra faixa</option></select></div>
+      <button type="button" class="btn btn-p" style="justify-content:center">Quero minha aula experimental <span aria-hidden="true">→</span></button>
+      <p style="margin:0;font-size:13px;line-height:1.6;color:#A7A9AC">Seus dados serão usados apenas para contato sobre a aula. <a href="privacidade.html" style="color:#C9CBCE">Política de privacidade</a></p>
+    </form>
+  </div>
+</section>
+
+<footer id="contato" style="background:#101010;border-top:1px solid #24262B">
+  <div style="max-width:1440px;margin:0 auto;padding:40px 56px;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:center;font-size:14px;color:#A7A9AC">
+    <p class="d" style="font-size:26px;color:#F5F5F5">Respeite a origem. Confie no caminho. Nunca pare de evoluir.</p>
+    <p style="margin:0">One Athletics · R. 4 Norte, 3 — Águas Claras, DF · <a href="https://www.instagram.com/ginkles_lucas/" style="color:#A7A9AC">@ginkles_lucas</a> · © 2026 Sankaku</p>
+  </div>
+</footer>
+
+</div>
+
+<script>(function(){var R=document.documentElement;function f(){R.classList.toggle('scrolled',scrollY>80)}addEventListener('scroll',f,{passive:true});f()})();</script>
+</body>
+</html>

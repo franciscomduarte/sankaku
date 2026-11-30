@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Estados das experiências 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.9;margin:0}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin:0}
+.h{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:#A7A9AC;margin:0 0 22px;display:flex;gap:14px;align-items:center}
+.h::after{content:"";flex:1;height:1px;background:#2b2d31}
+.fr{background:#0d0f16;border:1px solid #24262B;position:relative;overflow:hidden}
+.note{margin:10px 0 0;font-size:13px;line-height:1.5;color:#C9CBCE}
+</style>
+</head>
+<body>
+<template id="tpl">
+
+<div style="width:1440px;height:2500px;background:#101010;color:#F5F5F5;font-family:'Inter',sans-serif;padding:80px;display:flex;flex-direction:column;gap:70px;overflow:hidden">
+  <div><p class="lbl" style="color:#A7A9AC">Referência para implementação</p><h1 class="d" style="font-size:96px;margin-top:16px">Estados das experiências 3D</h1></div>
+
+  <!-- TRIÂNGULO -->
+  <div>
+    <p class="h">01 · Triângulo Sankaku — hero</p>
+    <div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px">
+      <sc-for list="{{tri}}" as="t" hint-placeholder-count="6">
+        <div>
+          <div class="fr" style="height:220px;display:flex;align-items:center;justify-content:center;perspective:600px">
+            <svg viewBox="0 0 520 480" aria-hidden="true" style="width:{{t.w}};transform:{{t.tf}};filter:drop-shadow(0 24px 20px rgba(0,0,0,.6))">
+              <polygon points="260,40 500,450 20,450" fill="#08090c" transform="translate(14,18)"></polygon>
+              <polygon points="20,450 260,40 260,180 140,385" fill="#E3E4E5"></polygon>
+              <polygon points="260,40 500,450 380,385 260,180" fill="#7d8086"></polygon>
+              <polygon points="20,450 140,385 380,385 500,450" fill="#3a3d44"></polygon>
+              <polygon points="260,180 380,385 140,385" fill="#2D365B"></polygon>
+              <polygon points="215,362 260,284 305,362" fill="#C9CBCE"></polygon>
+            </svg>
+            <sc-if value="{{t.cursor}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="22" viewBox="0 0 18 22" style="position:absolute;right:40px;bottom:46px"><path d="M1 1 L1 18 L6 13 L10 21 L13 19 L9 12 L16 12 Z" fill="#F5F5F5" stroke="#101010"></path></svg></sc-if>
+          </div>
+          <p class="lbl" style="margin-top:12px;color:#FFDF00">{{t.name}}</p>
+          <p class="note">{{t.note}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <!-- PILARES -->
+  <div>
+    <p class="h">02 · União dos três pilares — scroll</p>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+      <sc-for list="{{pil}}" as="p" hint-placeholder-count="3">
+        <div>
+          <div class="fr" style="height:300px;background:#111827;display:flex;align-items:center;justify-content:center">
+            <svg viewBox="0 0 600 600" aria-hidden="true" style="width:260px">
+              <g transform="{{p.top}}"><polygon points="300,40 393,200 207,200" fill="#E3E4E5"></polygon></g>
+              <g transform="{{p.mid}}"><polygon points="207,212 393,212 486,372 114,372" fill="#2D365B"></polygon></g>
+              <g transform="{{p.bot}}"><polygon points="114,384 486,384 580,544 20,544" fill="#A7A9AC"></polygon></g>
+            </svg>
+          </div>
+          <p class="lbl" style="margin-top:12px;color:#FFDF00">{{p.name}}</p>
+          <p class="note">{{p.note}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <!-- FAIXAS -->
+  <div>
+    <p class="h">03 · Transformação das faixas — scroll ou seleção</p>
+    <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px">
+      <sc-for list="{{belts}}" as="b" hint-placeholder-count="5">
+        <div>
+          <div class="fr" style="height:200px;background:{{b.bg}};display:flex;align-items:center;justify-content:center">
+            <svg viewBox="0 0 600 300" aria-hidden="true" style="width:90%">
+              <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="{{b.color}}" stroke-width="44"></path>
+              <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="34"></path>
+              <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="{{b.color}}" stroke-width="32"></path>
+              <rect x="490" y="128" width="70" height="44" fill="{{b.tip}}" transform="rotate(3 525 150)"></rect>
+            </svg>
+          </div>
+          <p class="lbl" style="margin-top:12px;color:#FFDF00">{{b.name}}</p>
+          <p class="note">{{b.phrase}}</p>
+        </div>
+      </sc-for>
+    </div>
+    <p class="note" style="margin-top:16px">Comportamento: cor do tecido, luz de fundo e halo mudam juntos em 800 ms; a câmera aproxima 6% e gira a faixa 8° a cada etapa. Mobile: faixa estática com troca por toque nos seletores; sem rotação.</p>
+  </div>
+
+  <!-- TATAME + TRANSIÇÕES -->
+  <div style="display:flex;gap:40px">
+    <div style="flex:1">
+      <p class="h">04 · Imersão no tatame — câmera</p>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+        <sc-for list="{{cam}}" as="c" hint-placeholder-count="3">
+          <div>
+            <div class="fr" style="height:190px;background:#17130f">
+              <div style="position:absolute;inset:0;transform:{{c.tf}};transform-origin:50% 45%">
+                <div style="position:absolute;left:0;right:0;top:0;height:90px;background:#1d1712 repeating-linear-gradient(90deg,rgba(0,0,0,.45) 0 2px,transparent 2px 26px)"></div>
+                <div style="position:absolute;left:35%;right:35%;top:16px;height:56px;background:#EDEBE5;opacity:.8"></div>
+                <div style="position:absolute;left:-50%;right:-50%;top:90px;height:200px;transform:perspective(200px) rotateX(55deg);transform-origin:50% 0;background:#2D365B repeating-linear-gradient(90deg,rgba(0,0,0,.6) 0 2px,transparent 2px 50px),repeating-linear-gradient(0deg,rgba(0,0,0,.6) 0 2px,transparent 2px 25px)"></div>
+              </div>
+            </div>
+            <p class="lbl" style="margin-top:12px;color:#FFDF00">{{c.name}}</p>
+            <p class="note">{{c.note}}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+    <div style="flex:1">
+      <p class="h">05 · Transição geométrica entre seções</p>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+        <sc-for list="{{mask}}" as="m" hint-placeholder-count="3">
+          <div>
+            <div class="fr" style="height:190px;background:#EDEBE5">
+              <div style="position:absolute;inset:0;background:#111827;clip-path:{{m.clip}}"></div>
+            </div>
+            <p class="lbl" style="margin-top:12px;color:#FFDF00">{{m.name}}</p>
+            <p class="note">{{m.note}}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <div>
+    <p class="h">06 · Menu — sobre a abertura × durante a rolagem</p>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="height:70px;background:linear-gradient(90deg,#0d0f16,#1a2140);display:flex;align-items:center;gap:30px;padding:0 30px;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.16em;font-size:14px">
+        <span class="lbl" style="color:#A7A9AC;width:150px">Transparente</span><span style="border-bottom:1.5px solid #FFDF00;padding:6px 0">INÍCIO</span><span>A SANKAKU ▾</span><span>A ARTE</span><span>MODALIDADES</span><span>GRADUAÇÕES</span><span style="margin-left:auto;background:#FFDF00;color:#101010;padding:10px 16px">COMECE SUA JORNADA</span>
+      </div>
+      <div style="height:60px;background:#101010;border-bottom:1px solid #2b2d31;display:flex;align-items:center;gap:30px;padding:0 30px;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.16em;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.5)">
+        <span class="lbl" style="color:#A7A9AC;width:150px">Sólido · 60 px</span><span>INÍCIO</span><span>A SANKAKU ▾</span><span style="border-bottom:1.5px solid #FFDF00;padding:6px 0">A ARTE</span><span>MODALIDADES</span><span>GRADUAÇÕES</span><span style="margin-left:auto;background:#FFDF00;color:#101010;padding:10px 16px">COMECE SUA JORNADA</span>
+      </div>
+      <p class="note">Após 80 px de rolagem o menu ganha fundo #101010 e reduz de 96 para 60 px. O indicador amarelo segue a seção ativa. Submenus abrem por clique/Enter, nunca só por hover.</p>
+    </div>
+  </div>
+</div>
+</template>
+<div id="app"></div>
+
+<script>
+class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(s){Object.assign(this.state,s);__render()}forceUpdate(){__render()}}
+function __get(c,p){p=p.trim();if(p==='true')return true;if(p==='false')return false;if(/^-?\d+(\.\d+)?$/.test(p))return +p;return p.split('.').reduce((o,k)=>o==null?undefined:o[k],c)}
+function __str(s,c){return s.replace(/\{\{([^}]+)\}\}/g,(_,p)=>{const v=__get(c,p);return v==null?'':v})}
+function __raw(s,c){const m=s.match(/^\s*\{\{([^}]+)\}\}\s*$/);return m?{v:__get(c,m[1])}:null}
+function __build(n,c,out){
+  if(n.nodeType===3){out.appendChild(document.createTextNode(__str(n.nodeValue,c)));return}
+  if(n.nodeType!==1)return;
+  const t=n.localName;
+  if(t==='sc-for'){const l=__get(c,(n.getAttribute('list')||'').replace(/[{}]/g,''))||[];const as=n.getAttribute('as')||'item';
+    l.forEach((it,i)=>{const cc=Object.create(c);cc[as]=it;cc.$index=i;n.childNodes.forEach(ch=>__build(ch,cc,out))});return}
+  if(t==='sc-if'){const v=__get(c,(n.getAttribute('value')||'').replace(/[{}]/g,''));if(v)n.childNodes.forEach(ch=>__build(ch,c,out));return}
+  const el=n.namespaceURI==='http://www.w3.org/2000/svg'?document.createElementNS(n.namespaceURI,n.tagName):document.createElement(t);
+  for(const a of n.attributes){
+    if(a.name.startsWith('hint-'))continue;
+    const r=__raw(a.value,c);
+    if(/^on[a-z]+$/i.test(a.name)){if(r&&typeof r.v==='function'){const ty=a.name.slice(2).toLowerCase();(el._ev=el._ev||{})[ty]=r.v;el.addEventListener(ty,r.v)}continue}
+    el.setAttribute(a.name,r?String(r.v??''):__str(a.value,c));
+  }
+  (n.content||n).childNodes.forEach(ch=>__build(ch,c,el.content||el));
+  out.appendChild(el);
+}
+function __kids(o,n){
+  const oc=[...o.childNodes],nc=[...n.childNodes];
+  nc.forEach((c,i)=>{const x=oc[i];if(!x){o.appendChild(c);return}__morph(x,c)});
+  oc.slice(nc.length).forEach(c=>c.remove());
+}
+function __morph(o,n){
+  if(o.nodeType!==n.nodeType||o.nodeName!==n.nodeName){o.replaceWith(n);return}
+  if(n.nodeType===3){if(o.nodeValue!==n.nodeValue)o.nodeValue=n.nodeValue;return}
+  for(const a of [...o.attributes])if(!n.hasAttribute(a.name))o.removeAttribute(a.name);
+  for(const a of n.attributes)if(o.getAttribute(a.name)!==a.value)o.setAttribute(a.name,a.value);
+  if(o._ev)for(const k in o._ev)o.removeEventListener(k,o._ev[k]);
+  o._ev=n._ev;if(n._ev)for(const k in n._ev)o.addEventListener(k,n._ev[k]);
+  __kids(o,n);
+}
+function __render(){const app=document.getElementById('app');const tmp=document.createElement('div');
+  document.getElementById('tpl').content.childNodes.forEach(n=>__build(n,__comp.renderVals(),tmp));
+  __kids(app,tmp)}
+</script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      tri: [
+        { name: 'Inicial', w: '120px', tf: 'rotateY(-35deg) rotateX(8deg)', note: 'Entra de perfil, 70% da escala, ao carregar.' },
+        { name: 'Intermediário', w: '140px', tf: 'rotateY(-12deg) rotateX(4deg)', note: 'Gira para a frente em 1,6 s.' },
+        { name: 'Final', w: '150px', tf: 'none', note: 'Frontal; flutua 16 px e oscila ±14° em 9 s.' },
+        { name: 'Interação', w: '150px', tf: 'rotateY(14deg) rotateX(-8deg)', cursor: true, note: 'Segue o cursor até ±14°; reflexo desloca na faceta clara.' },
+        { name: 'Rolagem', w: '190px', tf: 'translateY(-10px) rotateX(18deg)', note: 'Aproxima da câmera e inclina; sai por cima da seção 02.' },
+        { name: 'Mobile', w: '100px', tf: 'none', note: 'Estático com leve flutuação; sem cursor; inclina pelo giroscópio só se permitido.' }
+      ],
+      pil: [
+        { name: 'Inicial — separados', top: 'translate(-60,-60) rotate(-12 300 120)', mid: 'translate(70,0) rotate(6 300 290)', bot: 'translate(-40,50) rotate(-4 300 460)', note: 'Peças afastadas, flutuando; RAIZ em destaque.' },
+        { name: 'Intermediário — aproximação', top: 'translate(-20,-28) rotate(-5 300 120)', mid: 'translate(24,0) rotate(2 300 290)', bot: 'translate(0,18)', note: 'Rolagem 50%: CAMINHO acende; peças giram ao eixo.' },
+        { name: 'Final — triângulo formado', top: 'translate(0,0)', mid: 'translate(0,0)', bot: 'translate(0,0)', note: 'Encaixe com flash de luz na aresta; surge “Três pilares. Uma essência.”' }
+      ],
+      belts: [
+        { name: 'Branca', color: '#EDEBE5', tip: '#101010', bg: '#121316', phrase: 'A humildade de começar.' },
+        { name: 'Azul', color: '#1F4FA8', tip: '#101010', bg: '#0c1328', phrase: 'A descoberta do caminho.' },
+        { name: 'Roxa', color: '#5B2A86', tip: '#101010', bg: '#140c1e', phrase: 'A construção da identidade.' },
+        { name: 'Marrom', color: '#6B3F22', tip: '#101010', bg: '#170f0a', phrase: 'O refinamento da técnica.' },
+        { name: 'Preta', color: '#17171a', tip: '#B3261E', bg: '#08080a', phrase: 'A responsabilidade de compartilhar.' }
+      ],
+      cam: [
+        { name: 'Entrada', tf: 'scale(1)', note: 'Plano aberto do dojo.' },
+        { name: 'Avanço', tf: 'scale(1.25)', note: 'Câmera avança; luz da janela cresce.' },
+        { name: 'No tatame', tf: 'scale(1.6) translateY(14px)', note: 'Frase revelada sobre o tatame.' }
+      ],
+      mask: [
+        { name: 'Início', clip: 'polygon(50% 100%,50% 100%,50% 100%)', note: 'Seção clara visível.' },
+        { name: 'Revelação', clip: 'polygon(50% 20%,90% 100%,10% 100%)', note: 'Triângulo cresce da base.' },
+        { name: 'Completa', clip: 'polygon(50% -120%,220% 100%,-120% 100%)', note: 'Triângulo cobre a tela: próxima seção.' }
+      ]
+    };
+  }
+}
+
+const __comp=new Component({});__render();</script>
+</body>
+</html>

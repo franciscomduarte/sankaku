@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="pt-BR" data-sec="inicio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sankaku — Home desktop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@800;900&amp;family=Noto+Serif+JP:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#101010;color:#F5F5F5;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#F5F5F5}a:hover{color:#FFDF00}
+*{box-sizing:border-box}
+.d{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:800;line-height:.86;letter-spacing:-.005em;margin:0}
+.jp{font-family:'Noto Serif JP',serif}
+.lbl{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.22em;text-transform:uppercase}
+.ol{color:transparent;-webkit-text-stroke:1.5px #A7A9AC}
+.ol-d{color:transparent;-webkit-text-stroke:1.5px #2D365B}
+.ph{position:relative;overflow:hidden;background:#1b1e25 repeating-linear-gradient(135deg,rgba(167,169,172,.08) 0 1px,transparent 1px 16px);display:flex;align-items:flex-end}
+.ph-l{position:relative;overflow:hidden;background:#d9d6cf repeating-linear-gradient(135deg,rgba(16,16,16,.08) 0 1px,transparent 1px 16px);display:flex;align-items:flex-end}
+.ph-cap{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:14px 16px;color:#A7A9AC}
+.ph-l .ph-cap{color:#24262B}
+.paper{background:#EDEBE5 radial-gradient(rgba(36,38,43,.05) 1px,transparent 1.2px) 0 0/7px 7px}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 26px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;position:relative;transition:transform .25s ease,box-shadow .25s ease,background .25s}
+.btn-p{background:#FFDF00;color:#101010}
+.btn-p:hover{color:#101010;transform:translateY(-2px);box-shadow:0 10px 0 -4px #2D365B}
+.btn-g{border:1.5px solid #A7A9AC;color:#F5F5F5}
+.btn-g:hover{background:#F5F5F5;color:#101010}
+.btn-dk{background:#101010;color:#F5F5F5}
+.btn-dk:hover{color:#FFDF00;transform:translateY(-2px)}
+.btn-od{border:1.5px solid #101010;color:#101010}
+.btn-od:hover{background:#101010;color:#F5F5F5}
+a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+.nav a{text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#F5F5F5;padding:10px 2px;border-bottom:1.5px solid transparent;transition:border-color .2s,color .2s}
+.nav a:hover{color:#F5F5F5;border-bottom-color:#A7A9AC}
+.nav a.on{border-bottom-color:#FFDF00}
+.tilt{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+@media (hover:hover){.tilt:hover{transform:perspective(1200px) rotateY(-6deg) rotateX(3deg) translateY(-8px);box-shadow:30px 40px 60px -20px rgba(0,0,0,.7)}}
+.tilt::after,.pil::after{content:"";position:absolute;left:-14px;right:-14px;top:100%;height:14px}
+
+.card-link{text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:15px;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.prof{transition:filter .4s,transform .4s}
+.prof:hover{filter:none;transform:translateY(-6px)}
+.flt{animation:flt 9s ease-in-out infinite;transform-origin:50% 60%;will-change:transform}
+.flt.off,.bob.off{animation-play-state:paused}
+@keyframes flt{0%,100%{transform:translateY(0) rotateY(-16deg) rotateX(6deg)}50%{transform:translateY(-16px) rotateY(12deg) rotateX(2deg)}}
+.bob{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+.beltbtn{cursor:pointer;background:none;border:0;padding:0;display:flex;flex-direction:column;gap:10px;align-items:flex-start;min-height:44px;font:inherit;color:inherit;text-align:left}
+
+html{scroll-padding-top:70px}
+.site-h{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;transition:background .35s,box-shadow .35s,border-color .35s}
+.site-h nav{transition:padding .35s;gap:clamp(18px,2.2vw,36px)!important;flex-wrap:nowrap!important}
+.site-h nav>div{gap:clamp(14px,1.9vw,28px)!important;flex-wrap:nowrap!important}
+.site-h .btn{white-space:nowrap}
+.site-h svg{transition:width .35s,height .35s}
+.scrolled .site-h{background:#101010;border-bottom-color:#2b2d31;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.scrolled .site-h nav{padding-top:8px!important;padding-bottom:8px!important}
+.scrolled .site-h a[aria-label^="Sankaku"] svg{width:72px;height:43px}
+html[data-sec="inicio"] .nav a[data-s="inicio"],html[data-sec="historia"] .nav a[data-s="historia"],html[data-sec="arte"] .nav a[data-s="arte"],html[data-sec="modalidades"] .nav a[data-s="modalidades"],html[data-sec="faixas"] .nav a[data-s="faixas"],html[data-sec="galeria"] .nav a[data-s="galeria"],html[data-sec="agenda"] .nav a[data-s="agenda"],html[data-sec="contato"] .nav a[data-s="contato"]{border-bottom-color:#FFDF00}
+.js3d .flt{animation:none}
+.edge-flash{opacity:0}
+html.flash .edge-flash{animation:edge 1.1s ease-out}
+@keyframes edge{0%{opacity:1;stroke-width:2}40%{opacity:.95;stroke-width:7}100%{opacity:0;stroke-width:2}}
+.pil-i{display:flex;gap:22px;border-left:2px solid var(--b,transparent);padding-left:20px;margin-left:-22px;transition:opacity .45s,border-color .45s}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<template id="tpl">
+
+
+<div style="width:100%;background:#101010;overflow:hidden">
+
+<!-- ============ 01 HERO ============ -->
+<section id="inicio" aria-label="Abertura" style="position:relative;min-height:920px;background:#0d0f16;overflow:hidden">
+  <!-- fundo: feixe de luz -->
+  <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(167,169,172,.10) 48%,transparent 60%)"></div>
+  <!-- tatame em perspectiva -->
+  <div aria-hidden="true" style="position:absolute;left:-20%;right:-20%;bottom:-160px;height:520px;transform:perspective(900px) rotateX(64deg);transform-origin:50% 100%;background:#1a2140 repeating-linear-gradient(90deg,rgba(0,0,0,.55) 0 2px,transparent 2px 160px),repeating-linear-gradient(0deg,rgba(0,0,0,.55) 0 2px,transparent 2px 80px);opacity:.85"></div>
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(0deg,#0d0f16 10%,transparent)"></div>
+  <!-- linhas gráficas -->
+  <svg aria-hidden="true" viewBox="0 0 1440 920" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%">
+    <polyline points="860,60 1300,820 420,820 860,60" fill="none" stroke="rgba(167,169,172,.14)" stroke-width="1"></polyline>
+    <polyline points="980,140 1380,860 580,860" fill="none" stroke="rgba(167,169,172,.07)" stroke-width="1"></polyline>
+    <circle cx="300" cy="210" r="1.5" fill="#A7A9AC"></circle><circle cx="640" cy="120" r="1" fill="#A7A9AC"></circle><circle cx="1210" cy="300" r="1.5" fill="#A7A9AC"></circle><circle cx="1050" cy="520" r="1" fill="#F5F5F5"></circle><circle cx="180" cy="560" r="1" fill="#F5F5F5"></circle>
+  </svg>
+
+  <!-- NAV -->
+  <header class="site-h">
+    <nav aria-label="Principal" class="nav" style="max-width:1440px;margin:0 auto;padding:26px 56px;display:flex;align-items:center;gap:36px;flex-wrap:wrap">
+      <a href="#inicio" aria-label="Sankaku — início" style="display:flex;align-items:center;border:0;padding:0">
+        <svg width="96" height="57" viewBox="0 0 340 202" aria-hidden="true">
+          <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+          <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+          <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+        </svg>
+      </a>
+      <div style="display:flex;gap:28px;flex-wrap:wrap;margin-left:auto;align-items:center">
+        <a data-s="inicio" href="#inicio" aria-current="page">Início</a>
+        <a data-s="historia" href="a-sankaku.html">A Sankaku ▾</a>
+        <a data-s="arte" href="a-arte.html">A Arte</a>
+        <a data-s="modalidades" href="jiu-jitsu.html">Jiu-Jitsu</a>
+        <a data-s="faixas" href="graduacoes.html">Graduações</a>
+        <a data-s="galeria" href="galeria.html">Galeria</a>
+        <a data-s="agenda" href="agenda.html">Agenda</a>
+        <a data-s="contato" href="#contato">Contato</a>
+      </div>
+      <a href="#jornada" class="btn btn-p" style="min-height:46px;padding:0 20px;font-size:15px;border:0;color:#101010">Comece sua jornada</a>
+    </nav>
+  </header>
+
+  <div style="position:relative;max-width:1440px;margin:0 auto;padding:180px 56px 80px;min-height:920px">
+    <p class="lbl" style="margin:0 0 30px;color:#A7A9AC;display:flex;gap:14px;align-items:center"><span style="width:40px;height:1px;background:#A7A9AC"></span>Jiu-Jitsu · Águas Claras, DF <span class="jp" style="letter-spacing:.3em;font-weight:400">三角</span></p>
+    <h1 class="d" style="font-size:clamp(76px,11.4vw,172px);position:relative;z-index:6">
+      <span class="ol" style="display:block">Raízes fortes.</span>
+      <span style="display:block;color:#F5F5F5;position:relative">Evolução<span aria-hidden="true" style="display:inline-block;width:.32em;height:.28em;margin-left:.08em;background:#FFDF00;clip-path:polygon(50% 0,100% 100%,0 100%)"></span></span>
+      <span style="display:block;color:#A7A9AC">Constante.</span>
+    </h1>
+
+    <!-- atletas recortados: ultrapassam a composição -->
+    <div class="ph" role="img" aria-label="Placeholder: dupla de atletas de kimono em pegada, recorte em alta qualidade" style="position:absolute;z-index:3;right:40px;top:96px;width:44%;height:860px;background-color:#20252f;clip-path:polygon(18% 0,100% 0,100% 100%,0 100%,0 22%)">
+      <span class="ph-cap" style="margin:0 0 120px 40px;max-width:300px">FOTO RECORTADA — atletas de kimono em pegada, luz lateral, ultrapassando o topo da composição</span>
+    </div>
+
+    <!-- triângulo 3D -->
+    <div aria-hidden="true" style="position:absolute;z-index:4;right:11%;top:430px;width:300px;perspective:900px">
+      <div class="flt">
+        <svg viewBox="0 0 520 480" style="width:100%;height:auto;display:block;filter:drop-shadow(0 50px 40px rgba(0,0,0,.65));transform:translateY(var(--tri-y,0px)) rotateY(var(--tri-ry,0deg)) rotateX(var(--tri-rx,0deg)) scale(var(--tri-s,1));opacity:var(--tri-o,1);will-change:transform">
+          <defs>
+            <linearGradient id="hM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F5F5"></stop><stop offset=".26" stop-color="#A7A9AC"></stop><stop offset=".5" stop-color="#45484f"></stop><stop offset=".7" stop-color="#C9CBCE"></stop><stop offset="1" stop-color="#5d6066"></stop></linearGradient>
+            <linearGradient id="hS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3d44"></stop><stop offset="1" stop-color="#08090c"></stop></linearGradient>
+            <linearGradient id="hB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d4878"></stop><stop offset="1" stop-color="#181d38"></stop></linearGradient>
+            <pattern id="hBr" width="5" height="3" patternUnits="userSpaceOnUse"><rect width="5" height="1" fill="rgba(255,255,255,.07)"></rect></pattern>
+            <clipPath id="hFacet"><polygon points="20,450 260,40 260,180 140,385"></polygon></clipPath>
+            <linearGradient id="hSheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".5" stop-color="#fff" stop-opacity=".55"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient>
+          </defs>
+          <polygon points="260,40 500,450 20,450" fill="url(#hS)" transform="translate(16,22)"></polygon>
+          <polygon points="20,450 260,40 260,180 140,385" fill="url(#hM)"></polygon>
+          <polygon points="260,40 500,450 380,385 260,180" fill="#7d8086"></polygon>
+          <polygon points="20,450 140,385 380,385 500,450" fill="url(#hS)"></polygon>
+          <polygon points="20,450 260,40 500,450" fill="url(#hBr)"></polygon>
+          <polygon points="260,180 380,385 140,385" fill="url(#hB)"></polygon>
+          <polygon points="215,362 260,284 305,362" fill="url(#hM)"></polygon>
+          <g clip-path="url(#hFacet)"><rect x="-80" y="0" width="90" height="480" fill="url(#hSheen)" style="transform:translateX(var(--sheen,150px)) skewX(-18deg)"></rect></g>
+          <line x1="260" y1="40" x2="20" y2="450" stroke="#fff" stroke-opacity=".6" stroke-width="2"></line>
+          <line x1="260" y1="40" x2="260" y2="180" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"></line>
+        </svg>
+      </div>
+    </div>
+
+    <div style="position:relative;z-index:5;margin-top:56px;max-width:440px">
+      <p style="margin:0 0 34px;font-size:18px;line-height:1.6;color:#D4D5D7">Mais do que uma arte marcial. Um caminho de disciplina, respeito, superação e transformação.</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="a-sankaku.html" class="btn btn-g">Conheça nossa história</a>
+        <a href="#jornada" class="btn btn-p">Comece sua jornada <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <!-- indicador de rolagem -->
+    <div style="position:absolute;z-index:5;left:56px;bottom:40px;display:flex;align-items:center;gap:16px">
+      <div aria-hidden="true" style="width:22px;height:38px;border:1.5px solid #A7A9AC;display:flex;justify-content:center;padding-top:7px"><span class="bob" style="width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:7px solid #FFDF00"></span></div>
+      <span class="lbl" style="font-size:12px;color:#A7A9AC">Role · Beyond the Tatami</span>
+    </div>
+    <div class="lbl" style="position:absolute;z-index:5;right:56px;bottom:40px;font-size:12px;color:#A7A9AC">01 / 15</div>
+  </div>
+</section>
+
+<!-- ============ 02 MANIFESTO ============ -->
+<section aria-label="Manifesto" class="paper" style="color:#101010;position:relative">
+  <svg aria-hidden="true" viewBox="0 0 900 200" style="position:absolute;right:-40px;top:90px;width:760px;opacity:.9">
+    <path d="M20 120 C 180 40, 360 170, 520 90 S 800 60, 880 110" fill="none" stroke="#101010" stroke-width="26" stroke-linecap="round" opacity=".07"></path>
+    <path d="M60 150 C 260 110, 420 150, 700 120" fill="none" stroke="#2D365B" stroke-width="6" stroke-linecap="round" opacity=".16"></path>
+  </svg>
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px 160px;display:flex;flex-wrap:wrap;gap:80px;align-items:flex-start;position:relative">
+    <div style="flex:1 1 380px;max-width:500px;display:flex;flex-direction:column;gap:22px">
+      <div class="ph-l" role="img" aria-label="Placeholder: atleta amarrando a faixa, preto e branco" style="height:640px;filter:grayscale(1)">
+        <span class="ph-cap">FOTO P&amp;B — atleta amarrando a faixa, enquadramento fechado nas mãos</span>
+      </div>
+      <p class="lbl" style="margin:0;font-size:12px;color:#24262B">Fig. 02 — O primeiro gesto de todo treino.</p>
+    </div>
+    <div style="flex:1 1 520px;padding-top:120px">
+      <p class="lbl" style="margin:0 0 40px;color:#2D365B">02 — Manifesto Sankaku</p>
+      <h2 class="d" style="font-size:clamp(64px,7.6vw,118px);color:#101010">O respeito<br>é a primeira<br><span style="color:#2D365B">técnica.</span></h2>
+      <div style="margin-top:70px;display:flex;gap:56px;flex-wrap:wrap">
+        <div style="flex:1 1 240px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:28px;line-height:1.25;text-transform:uppercase;letter-spacing:.02em">
+          <p style="margin:0">Antes da força, a técnica.</p>
+          <p style="margin:0">Antes da vitória, o respeito.</p>
+          <p style="margin:0;color:#2D365B">Antes da evolução, a humildade para aprender.</p>
+        </div>
+        <p style="flex:1 1 240px;margin:0;font-size:17px;line-height:1.7;color:#24262B">O Jiu-Jitsu nos ensina que a verdadeira transformação acontece quando aprendemos a superar nossos próprios limites.</p>
+      </div>
+      <p class="jp" aria-hidden="true" style="margin:80px 0 0;font-size:16px;letter-spacing:.6em;color:#24262B;opacity:.6">礼 · 道 · 進</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 TRIÂNGULO DA EVOLUÇÃO ============ -->
+<section aria-label="O triângulo da evolução" style="background:#111827;position:relative;overflow:hidden">
+  <div aria-hidden="true" class="paper" style="position:absolute;left:0;right:0;top:0;height:100vh;z-index:2;pointer-events:none;clip-path:var(--wipe,polygon(0 0,0 0,0 0))"></div>
+  <div aria-hidden="true" style="position:absolute;left:50%;top:40px;transform:translateX(-50%);width:900px;height:900px;background:radial-gradient(closest-side,rgba(45,54,91,.55),transparent)"></div>
+  <div style="max-width:1440px;margin:0 auto;padding:140px 56px;display:flex;flex-wrap:wrap;gap:60px;align-items:center;position:relative">
+    <div style="flex:1 1 360px;max-width:420px;display:flex;flex-direction:column;gap:56px">
+      <p class="lbl" style="margin:0;color:#A7A9AC">03 — O triângulo da evolução</p>
+      <div class="pil-i" style="--b:var(--b1,transparent);opacity:var(--o1,.38)">
+        <span class="d" style="font-size:22px;color:var(--c1,#A7A9AC);width:34px">01</span>
+        <div><h3 class="d" style="font-size:48px">Raiz</h3><p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#C9CBCE">Tudo começa pelo respeito à origem.</p></div>
+      </div>
+      <div class="pil-i" style="--b:var(--b2,transparent);opacity:var(--o2,.38)">
+        <span class="d" style="font-size:22px;color:var(--c2,#A7A9AC);width:34px">02</span>
+        <div><h3 class="d" style="font-size:48px">Caminho</h3><p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#C9CBCE">A disciplina transforma conhecimento em evolução.</p></div>
+      </div>
+      <div class="pil-i" style="--b:var(--b3,#FFDF00);opacity:var(--o3,1)">
+        <span class="d" style="font-size:22px;color:var(--c3,#FFDF00);width:34px">03</span>
+        <div><h3 class="d" style="font-size:48px">Evolução</h3><p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#E3E4E5">Cada desafio constrói uma nova versão de nós mesmos.</p></div>
+      </div>
+    </div>
+    <div style="flex:1 1 560px;display:flex;flex-direction:column;align-items:center;gap:40px">
+      <svg viewBox="0 0 600 600" role="img" aria-label="Três peças metálicas — Raiz na base, Caminho ao centro, Evolução no topo — encaixando-se em um único triângulo" style="width:100%;max-width:640px;height:auto;filter:drop-shadow(0 50px 50px rgba(0,0,0,.6))">
+        <defs>
+          <linearGradient id="pM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F5F5"></stop><stop offset=".35" stop-color="#A7A9AC"></stop><stop offset=".6" stop-color="#4a4d53"></stop><stop offset="1" stop-color="#B8BABD"></stop></linearGradient>
+          <linearGradient id="pB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a568c"></stop><stop offset="1" stop-color="#1c2242"></stop></linearGradient>
+        </defs>
+        <g style="transform-origin:300px 120px;transform:translate(var(--p1x,0px),var(--p1y,0px)) rotate(var(--p1r,0deg))">
+          <polygon points="300,40 393,200 207,200" fill="#0b0c10" transform="translate(10,14)"></polygon>
+          <polygon points="300,40 393,200 207,200" fill="url(#pM)"></polygon>
+          <text x="300" y="155" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="20" letter-spacing="4" fill="#101010">EVOLUÇÃO</text>
+        </g>
+        <g style="transform-origin:300px 290px;transform:translate(var(--p2x,0px),var(--p2y,0px)) rotate(var(--p2r,0deg))">
+          <polygon points="207,212 393,212 486,372 114,372" fill="#0b0c10" transform="translate(10,14)"></polygon>
+          <polygon points="207,212 393,212 486,372 114,372" fill="url(#pB)"></polygon>
+          <line x1="207" y1="212" x2="393" y2="212" stroke="#C9CBCE" stroke-opacity=".6" stroke-width="1.5"></line>
+          <text x="300" y="306" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="20" letter-spacing="4" fill="#F5F5F5">CAMINHO</text>
+        </g>
+        <g style="transform-origin:300px 460px;transform:translate(var(--p3x,0px),var(--p3y,0px)) rotate(var(--p3r,0deg))">
+          <polygon points="114,384 486,384 580,544 20,544" fill="#0b0c10" transform="translate(10,14)"></polygon>
+          <polygon points="114,384 486,384 580,544 20,544" fill="url(#pM)" opacity=".92"></polygon>
+          <text x="300" y="490" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" font-size="20" letter-spacing="4" fill="#101010">RAIZ</text>
+        </g>
+        <polygon class="edge-flash" points="300,40 580,544 20,544" fill="none" stroke="#fff" stroke-linejoin="round"></polygon>
+      </svg>
+      <div aria-hidden="true" style="display:flex;gap:10px;align-items:center"><span style="width:60px;height:2px;background:#A7A9AC"></span><span style="width:60px;height:2px;background:#A7A9AC"></span><span style="width:60px;height:2px;background:#FFDF00"></span><span class="lbl" style="font-size:12px;color:#A7A9AC;margin-left:10px">Montagem 92%</span></div>
+      <h2 class="d" style="font-size:clamp(54px,6vw,92px);text-align:center;opacity:var(--pil-h,1);transform:translateY(var(--pil-hy,0px));transition:opacity .5s,transform .5s">Três pilares.<br><span class="ol">Uma essência.</span></h2>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 NOSSA HISTÓRIA ============ -->
+<section id="historia" aria-label="Nossa história" style="background:#101010;position:relative">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px 140px">
+    <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+      <div>
+        <p class="lbl" style="margin:0 0 30px;color:#A7A9AC">04 — Nossa história</p>
+        <h2 class="d" style="font-size:clamp(60px,7.4vw,112px)">Toda evolução<br>tem uma <span style="color:#A7A9AC">origem.</span></h2>
+      </div>
+      <p style="max-width:360px;margin:0;font-size:16px;line-height:1.7;color:#C9CBCE">Fundada em 2026 pelo professor Ginkles Lucas da Silva, a Sankaku nasce com raízes fortes e o compromisso de evoluir todos os dias.</p>
+    </div>
+
+    <div style="margin-top:100px;display:flex;flex-wrap:wrap;gap:40px;align-items:stretch">
+      <div style="flex:2 1 560px;position:relative;min-height:520px">
+        <div class="ph" role="img" aria-label="Placeholder: fotografia histórica da fundação" style="position:absolute;left:0;top:0;width:62%;height:400px;filter:sepia(.5) grayscale(.6)"><span class="ph-cap">FOTO HISTÓRICA — fundação / primeiros treinos</span></div>
+        <div class="ph" role="img" aria-label="Placeholder: fotografia contemporânea da equipe" style="position:absolute;right:0;bottom:0;width:56%;height:360px;background-color:#252b3c;box-shadow:-30px -30px 0 #101010"><span class="ph-cap">FOTO ATUAL — equipe hoje, mesmo enquadramento</span></div>
+        <div class="d ol" aria-hidden="true" style="position:absolute;left:30%;top:310px;font-size:150px;z-index:2">2026</div>
+      </div>
+      <ol style="flex:1 1 340px;list-style:none;margin:0;padding:0;border-left:1px solid #3a3d44">
+        <li style="padding:0 0 34px 34px;position:relative"><span aria-hidden="true" style="position:absolute;left:-7px;top:6px;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:12px solid #FFDF00"></span><p class="d" style="font-size:30px">2026 · Fundação</p><p style="margin:8px 0 0;color:#A7A9AC;font-size:15px;line-height:1.6">Fundada pelo professor Ginkles Lucas da Silva.</p></li>
+        <li style="padding:0 0 34px 34px;position:relative"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #A7A9AC"></span><p class="d" style="font-size:30px">2026 · Primeira sede</p><p style="margin:8px 0 0;color:#A7A9AC;font-size:15px;line-height:1.6">Academia One Athletics, em Águas Claras (DF) — o primeiro tatame da Sankaku.</p></li>
+        <li style="padding:0 0 34px 34px;position:relative"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #A7A9AC"></span><p class="d" style="font-size:30px">A origem do nome</p><p style="margin:8px 0 0;color:#A7A9AC;font-size:15px;line-height:1.6">Sankaku (三角) significa “triângulo” em japonês: três lados, três pilares — Raiz, Caminho e Evolução — que sustentam a formação de cada praticante.</p></li>
+        <li style="padding:0 0 34px 34px;position:relative"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #A7A9AC"></span><p class="d" style="font-size:30px">Mestres &amp; linhagem</p><p style="margin:8px 0 0;color:#A7A9AC;font-size:15px;line-height:1.6">[Árvore de linhagem a confirmar]</p></li>
+        <li style="padding:0 0 34px 34px;position:relative"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #A7A9AC"></span><p class="d" style="font-size:30px">28.11.2026 · Graduação 2026</p><p style="margin:8px 0 0;color:#A7A9AC;font-size:15px;line-height:1.6">Cerimônia de graduação com 10 alunos graduados.</p></li>
+        <li style="padding:0 0 0 34px;position:relative"><span aria-hidden="true" style="position:absolute;left:-6px;top:6px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #A7A9AC"></span><p class="d" style="font-size:30px">Legado</p><p style="margin:8px 0 14px;color:#A7A9AC;font-size:15px;line-height:1.6">O legado se constrói todos os dias.</p><a href="a-sankaku.html" class="card-link" style="color:#F5F5F5">Linha do tempo completa <span aria-hidden="true">→</span></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 IMERSÃO NO TATAME ============ -->
+<section aria-label="Imersão no tatame" style="position:relative;height:960px;overflow:hidden;background:#17130f">
+  <div aria-hidden="true" style="position:absolute;inset:0;transform:scale(var(--cam,1)) translateY(var(--camy,0px));transform-origin:50% 45%;will-change:transform">
+  <!-- parede de madeira -->
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;top:0;height:520px;background:#1d1712 repeating-linear-gradient(90deg,rgba(0,0,0,.45) 0 3px,transparent 3px 92px),linear-gradient(180deg,#120e0b,#2a2018)"></div>
+  <!-- janelas shoji / luz natural -->
+  <div aria-hidden="true" style="position:absolute;left:50%;top:70px;transform:translateX(-50%);width:520px;height:330px;background:#EDEBE5 repeating-linear-gradient(90deg,rgba(29,23,18,.9) 0 6px,transparent 6px 104px),repeating-linear-gradient(0deg,rgba(29,23,18,.9) 0 6px,transparent 6px 82px);opacity:.82;box-shadow:0 0 140px 40px rgba(237,235,229,.18)"></div>
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;top:300px;height:700px;background:linear-gradient(180deg,rgba(237,235,229,.16),transparent 70%);clip-path:polygon(40% 0,60% 0,95% 100%,5% 100%)"></div>
+  <!-- tatame em profundidade -->
+  <div aria-hidden="true" style="position:absolute;left:-30%;right:-30%;top:500px;height:900px;transform:perspective(700px) rotateX(58deg);transform-origin:50% 0;background:#2D365B repeating-linear-gradient(90deg,rgba(0,0,0,.6) 0 3px,transparent 3px 180px),repeating-linear-gradient(0deg,rgba(0,0,0,.6) 0 3px,transparent 3px 90px)"></div>
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;top:498px;height:5px;background:linear-gradient(90deg,#009739 0 50%,#FFDF00 50% 100%);opacity:.75"></div>
+  </div>
+  <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,transparent 30%,rgba(10,8,6,.75))"></div>
+  <div style="position:relative;max-width:1440px;margin:0 auto;padding:0 56px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:110px;text-align:center;align-items:center;opacity:var(--cam-t,1);transform:translateY(var(--cam-ty,0px))">
+    <p class="lbl" style="margin:0 0 28px;color:#EDEBE5">05 — Imersão no tatame <span class="jp" style="letter-spacing:.2em;font-weight:400">道場</span></p>
+    <h2 class="d" style="font-size:clamp(60px,8vw,124px);text-shadow:0 10px 60px rgba(0,0,0,.6)">O tatame ensina<br>o que a vida exige.</h2>
+    <p style="margin:34px 0 0;max-width:640px;font-size:18px;line-height:1.7;color:#E3E1DA">Disciplina para continuar. Humildade para aprender. Coragem para enfrentar desafios. Respeito para evoluir.</p>
+  </div>
+</section>
+
+<!-- ============ 06 A ARTE SUAVE ============ -->
+<section id="arte" aria-label="A arte suave" style="background:#F5F5F5;color:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px">
+    <div style="display:flex;flex-wrap:wrap;gap:60px;justify-content:space-between;align-items:flex-end">
+      <div>
+        <p class="lbl" style="margin:0 0 30px;color:#2D365B">06 — A arte suave · <span class="jp" style="letter-spacing:.1em;font-weight:400">柔術</span></p>
+        <h2 class="d" style="font-size:clamp(58px,7vw,108px)">A força da técnica.<br><span class="ol-d">A essência da arte.</span></h2>
+      </div>
+      <a href="a-arte.html" class="btn btn-od">Conheça a arte <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div style="margin-top:90px;display:flex;flex-wrap:wrap;gap:28px">
+      <div class="ph-l" role="img" aria-label="Placeholder: mãos segurando a gola do kimono, com linhas de estudo de movimento" style="flex:2 1 520px;height:560px;filter:grayscale(1)">
+        <svg aria-hidden="true" viewBox="0 0 600 560" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%">
+          <circle cx="250" cy="200" r="44" fill="none" stroke="#2D365B" stroke-width="1.5"></circle>
+          <circle cx="380" cy="300" r="28" fill="none" stroke="#2D365B" stroke-width="1.5"></circle>
+          <path d="M250 200 Q 330 220 380 300" fill="none" stroke="#2D365B" stroke-width="1.5" stroke-dasharray="6 6"></path>
+          <path d="M120 470 C 220 380, 300 420, 380 300" fill="none" stroke="#009739" stroke-width="1.5"></path>
+          <polygon points="380,300 368,316 388,318" fill="#009739"></polygon>
+        </svg>
+        <span class="ph-cap" style="position:relative">Estudo nº 01 — pegada na gola · foto P&amp;B de detalhe</span>
+        <span class="lbl" style="position:absolute;left:290px;top:180px;font-size:11px;color:#2D365B">A · pegada</span>
+        <span class="lbl" style="position:absolute;left:420px;top:290px;font-size:11px;color:#2D365B">B · alavanca</span>
+      </div>
+      <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:28px">
+        <div class="ph-l" role="img" aria-label="Placeholder: cumprimento antes do treino" style="height:266px;filter:grayscale(1)"><span class="ph-cap">Cumprimento · antes do treino</span></div>
+        <div class="ph-l" role="img" aria-label="Placeholder: concentração" style="height:266px;filter:grayscale(1)"><span class="ph-cap">Concentração · respiração</span></div>
+      </div>
+    </div>
+
+    <div style="margin-top:90px;display:flex;flex-wrap:wrap;gap:0;border-top:1.5px solid #101010">
+      <article style="flex:1 1 300px;padding:34px 40px 0 0">
+        <p class="d" style="font-size:20px;color:#2D365B">I — Origens</p>
+        <h3 class="d" style="font-size:38px;margin-top:14px">Do Japão</h3>
+        <p style="margin:18px 0 0;font-size:16px;line-height:1.7;color:#24262B">O jūjutsu nasceu no Japão como um conjunto de técnicas de domínio sem armas, baseado em alavanca, equilíbrio e uso da força do oponente.</p>
+      </article>
+      <article style="flex:1 1 300px;padding:34px 40px 0 0">
+        <p class="d" style="font-size:20px;color:#2D365B">II — Brasil</p>
+        <h3 class="d" style="font-size:38px;margin-top:14px">Ao tatame brasileiro</h3>
+        <p style="margin:18px 0 0;font-size:16px;line-height:1.7;color:#24262B">Trazida ao Brasil no início do século XX, a arte foi adaptada por gerações de praticantes até se tornar o Jiu-Jitsu brasileiro, com ênfase no solo e na técnica sobre a força.</p>
+      </article>
+      <article style="flex:1 1 300px;padding:34px 0 0 0">
+        <p class="d" style="font-size:20px;color:#2D365B">III — Filosofia</p>
+        <h3 class="d" style="font-size:38px;margin-top:14px">Ao caminho</h3>
+        <p style="margin:18px 0 0;font-size:16px;line-height:1.7;color:#24262B">Estratégia, paciência e respeito. A técnica se aprende. O caráter se constrói.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 MODALIDADE ============ -->
+<section id="modalidades" aria-label="Jiu-Jitsu" style="background:#101010">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px 160px">
+    <p class="lbl" style="margin:0 0 30px;color:#A7A9AC">07 — A modalidade</p>
+    <h2 class="d" style="font-size:clamp(60px,7.4vw,112px)">Um caminho.<br><span class="ol">Uma essência.</span></h2>
+    <article class="tilt" style="margin-top:150px;position:relative;display:flex;flex-wrap:wrap;background:#2D365B repeating-linear-gradient(45deg,rgba(245,245,245,.04) 0 2px,transparent 2px 6px)">
+      <div class="ph" role="img" aria-label="Placeholder: alunos de kimono em treino, recorte que ultrapassa o painel" style="flex:1 1 480px;margin:-100px 0 0 40px;height:760px;background-color:rgba(16,16,16,.4)"><span class="ph-cap">RECORTE — alunos de kimono em treino, ultrapassa o topo</span></div>
+      <div style="flex:1 1 440px;padding:64px 56px;display:flex;flex-direction:column;justify-content:flex-end;gap:22px">
+        <p class="d" aria-hidden="true" style="font-size:24px;color:#FFDF00">柔術 · Com kimono</p>
+        <h3 class="d" style="font-size:clamp(80px,8vw,128px)">Jiu-Jitsu</h3>
+        <p style="margin:0;font-size:17px;line-height:1.65;color:#D4D7E3;max-width:440px">Tradição, técnica, estratégia e evolução por meio do treinamento com kimono.</p>
+        <dl style="margin:10px 0 0;display:flex;flex-direction:column;border-top:1px solid rgba(245,245,245,.3)">
+          <div style="display:flex;gap:20px;padding:14px 0;border-bottom:1px solid rgba(245,245,245,.3)"><dt class="lbl" style="width:120px;font-size:12px;color:#C9CBCE;padding-top:3px">Turma</dt><dd style="margin:0;font-size:16px">Adulta</dd></div>
+          <div style="display:flex;gap:20px;padding:14px 0;border-bottom:1px solid rgba(245,245,245,.3)"><dt class="lbl" style="width:120px;font-size:12px;color:#C9CBCE;padding-top:3px">Seg e qua</dt><dd style="margin:0;font-size:16px">8h–9h30 · 20h–21h30</dd></div>
+          <div style="display:flex;gap:20px;padding:14px 0;border-bottom:1px solid rgba(245,245,245,.3)"><dt class="lbl" style="width:120px;font-size:12px;color:#C9CBCE;padding-top:3px">Sábado</dt><dd style="margin:0;font-size:16px">10h30–12h</dd></div>
+          <div style="display:flex;gap:20px;padding:14px 0;border-bottom:1px solid rgba(245,245,245,.3)"><dt class="lbl" style="width:120px;font-size:12px;color:#C9CBCE;padding-top:3px">Local</dt><dd style="margin:0;font-size:16px">One Athletics · Águas Claras</dd></div>
+        </dl>
+        <a href="#jornada" class="btn btn-p" style="align-self:flex-start;margin-top:10px">Agende uma aula experimental <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 08 JORNADA DAS FAIXAS (interativa) ============ -->
+<section id="faixas" aria-label="Jornada das faixas" style="background:{{belt.bg}};transition:background .8s ease;position:relative;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;left:50%;top:180px;transform:translateX(-50%);width:1100px;height:700px;background:radial-gradient(closest-side,{{belt.glow}},transparent);transition:background .8s"></div>
+  <div style="max-width:1440px;margin:0 auto;padding:140px 56px 130px;position:relative">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;align-items:flex-end">
+      <div>
+        <p class="lbl" style="margin:0 0 30px;color:#A7A9AC">08 — Jornada das faixas</p>
+        <h2 class="d" style="font-size:clamp(56px,6.6vw,100px)">Cada faixa carrega<br>uma história.</h2>
+      </div>
+      <p class="lbl" style="margin:0;color:#A7A9AC;font-size:13px">Role ou selecione · {{belt.num}} / 05</p>
+    </div>
+
+    <div style="position:relative;margin-top:30px;height:520px">
+      <p class="d" aria-hidden="true" style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:260px;color:transparent;-webkit-text-stroke:1px rgba(245,245,245,.12)">{{belt.short}}</p>
+      <svg viewBox="0 0 1180 460" role="img" aria-label="Faixa de Jiu-Jitsu tridimensional — {{belt.name}}" style="position:absolute;left:0;right:0;top:30px;width:100%;height:460px;transform:{{belt.cam}};transform-origin:50% 55%;transition:transform .8s cubic-bezier(.2,.7,.2,1)">
+        <defs>
+          <linearGradient id="bShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"></stop><stop offset=".5" stop-color="#fff" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".35"></stop></linearGradient>
+        </defs>
+        <ellipse cx="600" cy="420" rx="460" ry="22" fill="#000" opacity=".45"></ellipse>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.color}}" stroke-width="62" stroke-linecap="butt" style="transition:stroke .8s"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.stitch}}" stroke-width="50"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.color}}" stroke-width="48" style="transition:stroke .8s"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.stitch}}" stroke-width="34"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.color}}" stroke-width="32" style="transition:stroke .8s"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.stitch}}" stroke-width="18"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="{{belt.color}}" stroke-width="16" style="transition:stroke .8s"></path>
+        <path d="M80 300 C 260 130, 420 430, 640 250 S 900 200, 1100 228" fill="none" stroke="url(#bShade)" stroke-width="62"></path>
+        <rect x="960" y="198" width="110" height="60" fill="{{belt.tip}}" transform="rotate(4 1015 228)"></rect>
+        <rect x="1000" y="198" width="9" height="60" fill="#F5F5F5" transform="rotate(4 1015 228)"></rect>
+        <rect x="1020" y="198" width="9" height="60" fill="#F5F5F5" transform="rotate(4 1015 228)"></rect>
+      </svg>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:60px;align-items:flex-end;justify-content:space-between">
+      <div style="max-width:560px">
+        <p class="lbl" style="margin:0 0 12px;color:{{belt.accent}}">{{belt.name}}</p>
+        <p class="d" style="font-size:clamp(44px,4.6vw,70px)">{{belt.phrase}}</p>
+      </div>
+      <div role="group" aria-label="Selecionar faixa" style="display:flex;gap:18px;flex:1 1 520px;max-width:640px">
+        <sc-for list="{{belts}}" as="b" hint-placeholder-count="5">
+          <button class="beltbtn" onClick="{{b.pick}}" aria-pressed="{{b.pressed}}" aria-label="{{b.name}}" style="flex:1">
+            <span style="display:block;width:100%;height:{{b.h}};background:{{b.color}};outline:1px solid rgba(245,245,245,.25);transition:height .3s"></span>
+            <span class="lbl" style="font-size:12px;color:{{b.labelColor}}">{{b.short}}</span>
+          </button>
+        </sc-for>
+      </div>
+    </div>
+
+    <div style="margin-top:120px;padding-top:60px;border-top:1px solid rgba(167,169,172,.3);display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:center">
+      <div>
+        <h3 class="d" style="font-size:clamp(40px,4.4vw,66px)">A faixa muda.<br><span style="color:#A7A9AC">A essência permanece.</span></h3>
+        <p style="margin:20px 0 0;font-size:17px;color:#D4D5D7">A graduação representa uma etapa. A evolução não tem fim.</p>
+      </div>
+      <a href="graduacoes.html" class="btn btn-g">Todas as graduações <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 09 NOSSA EQUIPE ============ -->
+<section aria-label="Nossa equipe" style="background:#EDEBE5;color:#101010;position:relative;overflow:hidden">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px">
+    <p class="lbl" style="margin:0 0 30px;color:#2D365B">09 — Nossa equipe</p>
+    <h2 class="d" style="font-size:clamp(56px,6.8vw,104px)">Pessoas diferentes.<br><span class="ol-d">Uma mesma essência.</span></h2>
+    <div style="margin-top:90px;display:flex;flex-wrap:wrap;gap:50px;align-items:stretch">
+      <div style="flex:1 1 520px;position:relative;min-height:680px">
+        <p class="d" aria-hidden="true" style="position:absolute;left:-10px;top:40px;font-size:190px;color:#2D365B;opacity:.12;line-height:.8">Ginkles</p>
+        <img src="img/ginkles.png" alt="Professor Ginkles Lucas da Silva, de kimono preto, segurando a faixa" style="position:absolute;left:12%;top:0;width:62%;height:680px;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.15);box-shadow:30px 30px 0 #2D365B">
+        <div style="position:absolute;right:0;bottom:40px;background:#101010;color:#F5F5F5;padding:28px 30px;width:320px">
+          <p class="lbl" style="margin:0;color:#FFDF00;font-size:12px">Fundador · Professor · Faixa-preta 4º grau</p>
+          <p class="d" style="font-size:42px;margin-top:10px">Ginkles Lucas da Silva</p>
+          <p style="margin:14px 0 0;font-size:14px;line-height:1.6;color:#C9CBCE">Competidor de Jiu-Jitsu, com participação no Brasileiro de Jiu-Jitsu Profissional (2013), e personal fight. [Especialidades a confirmar]</p>
+          <a href="equipe.html" class="card-link" style="color:#F5F5F5;margin-top:10px">Ver perfil <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div style="flex:1 1 400px;display:flex;flex-direction:column;justify-content:flex-end;gap:16px">
+        <dl style="margin:0;display:flex;flex-direction:column">
+          <div style="display:flex;gap:24px;padding:20px 0;border-top:1px solid #101010"><dt class="lbl" style="width:130px;font-size:12px;color:#2D365B;padding-top:6px">Graduação</dt><dd class="d" style="margin:0;font-size:32px">Faixa-preta 4º grau</dd></div>
+          <div style="display:flex;gap:24px;padding:20px 0;border-top:1px solid #101010"><dt class="lbl" style="width:130px;font-size:12px;color:#2D365B;padding-top:6px">Função</dt><dd class="d" style="margin:0;font-size:32px">Fundador e professor</dd></div>
+          <div style="display:flex;gap:24px;padding:20px 0;border-top:1px solid #101010"><dt class="lbl" style="width:130px;font-size:12px;color:#2D365B;padding-top:6px">Trajetória</dt><dd style="margin:0;font-size:16px;line-height:1.6;color:#24262B">Brasileiro de Jiu-Jitsu Profissional (2013) · personal fight</dd></div>
+          <div style="display:flex;gap:24px;padding:20px 0;border-top:1px solid #101010;border-bottom:1px solid #101010"><dt class="lbl" style="width:130px;font-size:12px;color:#2D365B;padding-top:6px">Linhagem</dt><dd style="margin:0;font-size:16px;line-height:1.6;color:#24262B">[A confirmar]</dd></div>
+        </dl>
+        <a href="https://www.instagram.com/ginkles_lucas/" class="card-link" style="color:#101010">@ginkles_lucas <span aria-hidden="true">↗</span></a>
+        <a href="equipe.html" class="btn btn-od" style="align-self:flex-start;margin-top:10px">Ver perfil completo <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 CONQUISTAS ============ -->
+<section aria-label="Conquistas e legado" style="background:#0b0c10;position:relative;overflow:hidden">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px">
+    <div style="display:flex;flex-wrap:wrap;gap:60px;align-items:center">
+      <div style="flex:1 1 520px">
+        <p class="lbl" style="margin:0 0 30px;color:#A7A9AC">10 — Conquistas e legado</p>
+        <h2 class="d" style="font-size:clamp(56px,6.4vw,98px)">O resultado é<br>consequência<br><span style="color:#A7A9AC">do caminho.</span></h2>
+        <div style="margin-top:60px;display:flex;flex-wrap:wrap;gap:0;border-top:1px solid #2b2d31">
+          <div style="flex:1 1 150px;padding:24px 20px 0 0"><p class="d" style="font-size:72px;color:#F5F5F5">[00]</p><p class="lbl" style="margin:8px 0 0;font-size:12px;color:#A7A9AC">Campeonatos</p></div>
+          <div style="flex:1 1 150px;padding:24px 20px 0 0"><p class="d" style="font-size:72px;color:#F5F5F5">[00]</p><p class="lbl" style="margin:8px 0 0;font-size:12px;color:#A7A9AC">Medalhas</p></div>
+          <div style="flex:1 1 150px;padding:24px 0 0 0"><p class="d" style="font-size:72px;color:#FFDF00">10</p><p class="lbl" style="margin:8px 0 0;font-size:12px;color:#A7A9AC">Alunos graduados · 2026</p></div>
+        </div>
+        <p style="margin:22px 0 0;font-size:13px;color:#A7A9AC">Contadores animados entram apenas com dados reais confirmados pela equipe.</p>
+      </div>
+      <div style="flex:1 1 520px;position:relative;height:560px" aria-hidden="true">
+        <svg viewBox="0 0 560 560" style="width:100%;height:100%">
+          <defs>
+            <radialGradient id="mG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF2B0"></stop><stop offset=".45" stop-color="#D4A92B"></stop><stop offset="1" stop-color="#6E520F"></stop></radialGradient>
+            <radialGradient id="mS" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset=".45" stop-color="#A7A9AC"></stop><stop offset="1" stop-color="#45484f"></stop></radialGradient>
+            <radialGradient id="mBz" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#F3C7A0"></stop><stop offset=".45" stop-color="#A86A3C"></stop><stop offset="1" stop-color="#4c2c15"></stop></radialGradient>
+          </defs>
+          <polygon points="250,0 290,0 300,200 240,200" fill="#2D365B"></polygon><polygon points="262,0 278,0 274,200 266,200" fill="#FFDF00"></polygon>
+          <circle cx="278" cy="290" r="112" fill="#000" opacity=".5" transform="translate(14,18)"></circle>
+          <circle cx="270" cy="280" r="112" fill="url(#mG)"></circle>
+          <circle cx="270" cy="280" r="84" fill="none" stroke="#6E520F" stroke-width="3" opacity=".6"></circle>
+          <polygon points="270,226 318,312 222,312" fill="none" stroke="#6E520F" stroke-width="5"></polygon>
+          <g transform="translate(60,300) rotate(-14)"><circle cx="0" cy="80" r="72" fill="url(#mS)"></circle><circle cx="0" cy="80" r="54" fill="none" stroke="#45484f" stroke-width="2"></circle></g>
+          <g transform="translate(470,330) rotate(12)"><circle cx="0" cy="80" r="64" fill="url(#mBz)"></circle><circle cx="0" cy="80" r="48" fill="none" stroke="#4c2c15" stroke-width="2"></circle></g>
+        </svg>
+      </div>
+    </div>
+    <div style="margin-top:80px;display:flex;flex-wrap:wrap;gap:24px">
+      <div class="ph" role="img" aria-label="Placeholder: fotografia documental de competição" style="flex:2 1 520px;height:340px"><span class="ph-cap">FOTO DOCUMENTAL — pódio / competição [a confirmar]</span></div>
+      <div style="flex:1 1 320px;border:1px solid #2b2d31;padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:20px">
+        <p class="lbl" style="margin:0;color:#009739">Evolução fora do pódio</p>
+        <p class="d" style="font-size:36px;line-height:1">Nem toda vitória tem medalha. Toda evolução tem valor.</p>
+        <a href="conquistas.html" class="card-link" style="color:#F5F5F5">Todas as conquistas <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11 GALERIA ESPACIAL ============ -->
+<section id="galeria" aria-label="Galeria de memórias" style="background:#111827;overflow:hidden">
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px">
+    <div style="display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:flex-end">
+      <div>
+        <p class="lbl" style="margin:0 0 30px;color:#A7A9AC">11 — Galeria espacial de memórias</p>
+        <h2 class="d" style="font-size:clamp(56px,6.6vw,100px)">Momentos que se<br>tornam história.</h2>
+      </div>
+      <div role="group" aria-label="Modo de visualização" style="display:flex;border:1px solid #A7A9AC">
+        <button style="min-height:44px;padding:0 20px;background:#F5F5F5;color:#101010;border:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.14em;font-size:14px" aria-pressed="true">ESPACIAL</button>
+        <button style="min-height:44px;padding:0 20px;background:transparent;color:#F5F5F5;border:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.14em;font-size:14px" aria-pressed="false">MOSAICO</button>
+      </div>
+    </div>
+    <div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:10px">
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #FFDF00;color:#FFDF00">Todos</a>
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #3a3d44">Treinamentos</a>
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #3a3d44">Competições</a>
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #3a3d44">Graduações</a>
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #3a3d44">Seminários</a>
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #3a3d44">Eventos</a>
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #3a3d44">Bastidores</a>
+      <a href="galeria.html" class="card-link" style="min-height:44px;padding:0 16px;border:1px solid #3a3d44">História</a>
+    </div>
+    <div style="position:relative;height:640px;margin-top:60px;perspective:1400px">
+      <div style="position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(8deg)">
+        <div class="ph" style="position:absolute;left:2%;top:60px;width:22%;height:260px;transform:translateZ(-260px) rotateY(18deg);opacity:.55;border:6px solid #1c2130"><span class="ph-cap">Treino</span></div>
+        <div class="ph" style="position:absolute;left:10%;top:360px;width:18%;height:220px;transform:translateZ(-120px) rotateY(14deg);opacity:.7;border:6px solid #1c2130"><span class="ph-cap">Seminário</span></div>
+        <div class="ph" style="position:absolute;right:3%;top:40px;width:22%;height:300px;transform:translateZ(-300px) rotateY(-18deg);opacity:.5;border:6px solid #1c2130"><span class="ph-cap">Competição</span></div>
+        <div class="ph" style="position:absolute;right:9%;top:380px;width:19%;height:220px;transform:translateZ(-140px) rotateY(-14deg);opacity:.7;border:6px solid #1c2130"><span class="ph-cap">Bastidores</span></div>
+        <div class="ph" role="img" aria-label="Fotografia selecionada em posição frontal: álbum Graduação 2026" style="position:absolute;left:30%;top:20px;width:40%;height:560px;transform:translateZ(60px);border:10px solid #F5F5F5;box-shadow:0 60px 80px -20px rgba(0,0,0,.8);background-color:#252b3c">
+          <img src="img/graduacao-2026/turma-geral-vertical.jpg" width="720" height="1280" alt="Turma completa da Graduação 2026 reunida no tatame da One Athletics" loading="lazy" style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 72%">
+          <div style="position:absolute;left:0;right:0;bottom:0;padding:24px;background:linear-gradient(0deg,rgba(11,12,16,.92),transparent)">
+            <p class="lbl" style="margin:0;color:#FFDF00;font-size:12px">Álbum em destaque · 28.11.2026</p>
+            <p class="d" style="font-size:46px;margin-top:8px">Graduação 2026</p>
+            <p style="margin:6px 0 4px;font-size:14px;color:#D4D5D7">10 alunos graduados</p>
+            <a href="graduacao-2026.html" class="card-link" style="color:#F5F5F5">Abrir álbum <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="margin:30px 0 0;text-align:center;font-size:14px;color:#A7A9AC">União · Amizade · Esforço · Disciplina · Superação · Pertencimento · Evolução</p>
+  </div>
+</section>
+
+<!-- ============ 13 AGENDA ============ -->
+<section id="agenda" aria-label="Agenda" style="background:#2D365B">
+  <div style="max-width:1440px;margin:0 auto;padding:140px 56px;display:flex;flex-wrap:wrap;gap:60px;align-items:flex-end">
+    <div style="flex:1 1 460px">
+      <p class="lbl" style="margin:0 0 24px;color:#C9CBCE">12 — Agenda</p>
+      <h2 class="d" style="font-size:clamp(56px,6.6vw,100px)">Os próximos<br>capítulos.</h2>
+      <p style="margin:30px 0 0;max-width:420px;font-size:17px;line-height:1.65;color:#D4D7E3">Nenhum evento marcado no momento. Novas datas de treinos especiais, seminários e graduações serão anunciadas no Instagram.</p>
+      <a href="https://www.instagram.com/ginkles_lucas/" class="btn btn-g" style="margin-top:30px">Acompanhe @ginkles_lucas <span aria-hidden="true">↗</span></a>
+    </div>
+    <article style="flex:1 1 560px;background:#101010;display:flex;flex-wrap:wrap;position:relative;overflow:hidden">
+      <div style="flex:none;width:220px;padding:40px;border-right:1px solid #2b2d31;display:flex;flex-direction:column;justify-content:space-between;gap:20px">
+        <p class="lbl" style="margin:0;font-size:12px;color:#FFDF00;display:flex;gap:10px;align-items:center"><span aria-hidden="true" style="width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #FFDF00"></span>Último capítulo</p>
+        <div><p class="d" style="font-size:130px">28</p><p class="d" style="font-size:30px;color:#A7A9AC;margin-top:8px">Nov 2026</p></div>
+      </div>
+      <div style="flex:1 1 280px;padding:40px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px">
+        <p class="lbl" style="margin:0;font-size:12px;color:#A7A9AC">Graduação · One Athletics</p>
+        <h3 class="d" style="font-size:56px">Graduação 2026</h3>
+        <p style="margin:0;font-size:16px;line-height:1.6;color:#C9CBCE">Não é apenas uma nova faixa. É um novo capítulo. Dez alunos graduados na primeira cerimônia registrada da Sankaku.</p>
+        <a href="graduacao-2026.html" class="card-link" style="color:#F5F5F5">Ver álbum da cerimônia <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 14 HISTÓRIAS DE TRANSFORMAÇÃO ============ -->
+<section aria-label="Histórias de transformação" class="paper" style="color:#101010;position:relative;overflow:hidden">
+  <svg aria-hidden="true" viewBox="0 0 520 480" style="position:absolute;right:-80px;bottom:-60px;width:560px;opacity:.07"><polygon points="20,450 260,40 500,450" fill="#101010"></polygon></svg>
+  <div style="max-width:1440px;margin:0 auto;padding:150px 56px;position:relative">
+    <p class="lbl" style="margin:0 0 30px;color:#2D365B">13 — Histórias de transformação</p>
+    <h2 class="d" style="font-size:clamp(50px,5.8vw,88px);max-width:1000px">O que aprendemos no tatame levamos para a vida.</h2>
+    <div style="margin-top:90px;display:flex;flex-wrap:wrap;gap:60px;align-items:flex-end">
+      <div style="flex:1 1 600px">
+        <p class="d" aria-hidden="true" style="font-size:160px;color:#2D365B;line-height:.6">“</p>
+        <p class="d" style="font-size:clamp(56px,6vw,96px);color:#2D365B">Em breve.</p>
+        <p style="margin:24px 0 0;max-width:520px;font-size:18px;line-height:1.65;color:#24262B">As histórias de quem vive o tatame Sankaku — a começar pelos graduados de 2026.</p>
+      </div>
+      <div style="flex:1 1 320px;display:flex;flex-wrap:wrap;gap:10px">
+        <span class="lbl" style="font-size:12px;padding:10px 14px;border:1px solid #24262B">Superação</span><span class="lbl" style="font-size:12px;padding:10px 14px;border:1px solid #24262B">Autoconfiança</span><span class="lbl" style="font-size:12px;padding:10px 14px;border:1px solid #24262B">Disciplina</span><span class="lbl" style="font-size:12px;padding:10px 14px;border:1px solid #24262B">Pertencimento</span><span class="lbl" style="font-size:12px;padding:10px 14px;border:1px solid #24262B">Família</span><span class="lbl" style="font-size:12px;padding:10px 14px;border:1px solid #24262B">Amizade</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 15 COMECE SUA JORNADA ============ -->
+<section id="jornada" aria-label="Comece sua jornada" style="position:relative;background:#06070a;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;left:50%;top:80px;transform:translateX(-50%);width:820px;height:760px;clip-path:polygon(50% 0,100% 100%,0 100%);background:linear-gradient(180deg,rgba(237,235,229,.22),rgba(45,54,91,.3) 60%,transparent)"></div>
+  <div class="ph" role="img" aria-label="Placeholder: iniciante de faixa branca entrando no tatame, contraluz" style="position:absolute;left:50%;top:260px;transform:translateX(-50%);width:300px;height:560px;background-color:rgba(36,38,43,.55);clip-path:polygon(50% 0,100% 100%,0 100%)"><span class="ph-cap" style="width:100%;text-align:center">INICIANTE — contraluz</span></div>
+  <div aria-hidden="true" style="position:absolute;left:-20%;right:-20%;bottom:-200px;height:420px;transform:perspective(800px) rotateX(64deg);transform-origin:50% 100%;background:#141a30 repeating-linear-gradient(90deg,rgba(0,0,0,.6) 0 2px,transparent 2px 160px),repeating-linear-gradient(0deg,rgba(0,0,0,.6) 0 2px,transparent 2px 80px)"></div>
+  <div style="position:relative;max-width:1440px;margin:0 auto;padding:150px 56px 120px;text-align:center;display:flex;flex-direction:column;align-items:center">
+    <p class="lbl" style="margin:0 0 30px;color:#A7A9AC">14 — Comece sua jornada</p>
+    <h2 class="d" style="font-size:clamp(64px,9vw,140px)"><span style="display:block">Todo faixa-preta</span><span class="ol" style="display:block">já foi um</span><span style="display:block">faixa-branca.</span></h2>
+    <div style="margin-top:420px;max-width:560px">
+      <p style="margin:0;font-size:18px;line-height:1.7;color:#D4D5D7">Não importa de onde você vem ou qual é o seu nível de experiência. Toda grande jornada começa com o primeiro passo. <strong style="color:#F5F5F5;font-weight:600">O seu pode começar aqui.</strong></p>
+      <div style="margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;justify-content:center">
+        <a href="#contato" class="btn btn-p">Comece sua jornada <span aria-hidden="true">→</span></a>
+        <a href="#contato" class="btn btn-g">Agende uma aula experimental</a>
+      </div>
+      <div style="margin-top:44px;display:flex;gap:34px;flex-wrap:wrap;justify-content:center">
+        <a href="#contato" class="card-link" style="color:#F5F5F5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A7A9AC" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Seg e qua · Sáb</a>
+        <a href="#contato" class="card-link" style="color:#F5F5F5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A7A9AC" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>One Athletics · Águas Claras</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 16 RODAPÉ ============ -->
+<footer id="contato" style="background:#101010;border-top:1px solid #24262B">
+  <div style="max-width:1440px;margin:0 auto;padding:100px 56px 40px">
+    <div style="display:flex;flex-wrap:wrap;gap:60px">
+      <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:24px">
+        <svg width="220" height="150" viewBox="0 0 340 232" role="img" aria-label="Sankaku — Jiu-Jitsu, Defesa Pessoal, No-Gi">
+          <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+          <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+          <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+          <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+          <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+          <text x="0" y="228" textLength="334" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="800" font-size="19" fill="#F5F5F5">JIU-JITSU • DEFESA PESSOAL • NOGI</text>
+        </svg>
+        <p class="lbl" style="margin:0;color:#A7A9AC;font-size:13px">A arte de evoluir · Beyond the Tatami</p>
+        <div style="display:flex;gap:12px">
+          <a href="https://www.instagram.com/ginkles_lucas/" aria-label="Instagram @ginkles_lucas" style="width:46px;height:46px;border:1px solid #3a3d44;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></a>
+        </div>
+      </div>
+      <nav aria-label="Rodapé" style="flex:1 1 180px;display:flex;flex-direction:column;gap:12px;font-size:15px">
+        <p class="lbl" style="margin:0 0 8px;color:#A7A9AC;font-size:12px">Navegação</p>
+        <a href="a-sankaku.html" style="text-decoration:none">A Sankaku</a><a href="a-arte.html" style="text-decoration:none">A Arte</a><a href="equipe.html" style="text-decoration:none">Nossa Equipe</a><a href="graduacoes.html" style="text-decoration:none">Graduações</a><a href="galeria.html" style="text-decoration:none">Galeria</a><a href="agenda.html" style="text-decoration:none">Agenda</a>
+      </nav>
+      <div style="flex:1 1 180px;display:flex;flex-direction:column;gap:12px;font-size:15px">
+        <p class="lbl" style="margin:0 0 8px;color:#A7A9AC;font-size:12px">Treinos</p>
+        <a href="jiu-jitsu.html" style="text-decoration:none">Jiu-Jitsu adulto</a><a href="#jornada" style="text-decoration:none">Aula experimental</a>
+      </div>
+      <div style="flex:1 1 240px;display:flex;flex-direction:column;gap:12px;font-size:15px;color:#C9CBCE">
+        <p class="lbl" style="margin:0 0 8px;color:#A7A9AC;font-size:12px">Contato &amp; horários</p>
+        <p style="margin:0">Academia One Athletics<br>R. 4 Norte, 3 — Águas Claras<br>Brasília — DF, 71907-540</p><p style="margin:0">Jiu-Jitsu adulto<br>Seg e qua · 8h–9h30 e 20h–21h30<br>Sáb · 10h30–12h</p><p style="margin:0">Academia: (61) 99319-5617</p><a href="https://www.instagram.com/ginkles_lucas/" style="color:#C9CBCE">@ginkles_lucas</a>
+      </div>
+    </div>
+    <div style="margin-top:110px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+      <p class="d" style="font-size:clamp(44px,5.6vw,84px)">Respeite a origem.<br><span style="color:#A7A9AC">Confie no caminho.</span><br>Nunca pare de evoluir.</p>
+      <svg aria-hidden="true" width="150" height="136" viewBox="0 0 520 480" style="filter:drop-shadow(0 20px 20px rgba(0,0,0,.6))"><defs><linearGradient id="fM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F5F5"></stop><stop offset=".5" stop-color="#4a4d53"></stop><stop offset="1" stop-color="#A7A9AC"></stop></linearGradient></defs><polygon points="260,40 500,450 20,450" fill="#08090c" transform="translate(12,16)"></polygon><polygon points="20,450 260,40 260,180 140,385" fill="url(#fM)"></polygon><polygon points="260,40 500,450 380,385 260,180" fill="#7d8086"></polygon><polygon points="20,450 140,385 380,385 500,450" fill="#3a3d44"></polygon><polygon points="260,180 380,385 140,385" fill="#2D365B"></polygon><polygon points="215,362 260,284 305,362" fill="#C9CBCE"></polygon></svg>
+    </div>
+    <div style="margin-top:60px;padding-top:24px;border-top:1px solid #24262B;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;font-size:13px;color:#A7A9AC">
+      <span>© 2026 Sankaku. Todos os direitos reservados.</span>
+      <a href="privacidade.html" style="color:#A7A9AC">Política de privacidade</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+</template>
+<div id="app"></div>
+
+<script>
+class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(s){Object.assign(this.state,s);__render()}forceUpdate(){__render()}}
+function __get(c,p){p=p.trim();if(p==='true')return true;if(p==='false')return false;if(/^-?\d+(\.\d+)?$/.test(p))return +p;return p.split('.').reduce((o,k)=>o==null?undefined:o[k],c)}
+function __str(s,c){return s.replace(/\{\{([^}]+)\}\}/g,(_,p)=>{const v=__get(c,p);return v==null?'':v})}
+function __raw(s,c){const m=s.match(/^\s*\{\{([^}]+)\}\}\s*$/);return m?{v:__get(c,m[1])}:null}
+function __build(n,c,out){
+  if(n.nodeType===3){out.appendChild(document.createTextNode(__str(n.nodeValue,c)));return}
+  if(n.nodeType!==1)return;
+  const t=n.localName;
+  if(t==='sc-for'){const l=__get(c,(n.getAttribute('list')||'').replace(/[{}]/g,''))||[];const as=n.getAttribute('as')||'item';
+    l.forEach((it,i)=>{const cc=Object.create(c);cc[as]=it;cc.$index=i;n.childNodes.forEach(ch=>__build(ch,cc,out))});return}
+  if(t==='sc-if'){const v=__get(c,(n.getAttribute('value')||'').replace(/[{}]/g,''));if(v)n.childNodes.forEach(ch=>__build(ch,c,out));return}
+  const el=n.namespaceURI==='http://www.w3.org/2000/svg'?document.createElementNS(n.namespaceURI,n.tagName):document.createElement(t);
+  for(const a of n.attributes){
+    if(a.name.startsWith('hint-'))continue;
+    const r=__raw(a.value,c);
+    if(/^on[a-z]+$/i.test(a.name)){if(r&&typeof r.v==='function'){const ty=a.name.slice(2).toLowerCase();(el._ev=el._ev||{})[ty]=r.v;el.addEventListener(ty,r.v)}continue}
+    el.setAttribute(a.name,r?String(r.v??''):__str(a.value,c));
+  }
+  (n.content||n).childNodes.forEach(ch=>__build(ch,c,el.content||el));
+  out.appendChild(el);
+}
+function __kids(o,n){
+  const oc=[...o.childNodes],nc=[...n.childNodes];
+  nc.forEach((c,i)=>{const x=oc[i];if(!x){o.appendChild(c);return}__morph(x,c)});
+  oc.slice(nc.length).forEach(c=>c.remove());
+}
+function __morph(o,n){
+  if(o.nodeType!==n.nodeType||o.nodeName!==n.nodeName){o.replaceWith(n);return}
+  if(n.nodeType===3){if(o.nodeValue!==n.nodeValue)o.nodeValue=n.nodeValue;return}
+  for(const a of [...o.attributes])if(!n.hasAttribute(a.name))o.removeAttribute(a.name);
+  for(const a of n.attributes)if(o.getAttribute(a.name)!==a.value)o.setAttribute(a.name,a.value);
+  if(o._ev)for(const k in o._ev)o.removeEventListener(k,o._ev[k]);
+  o._ev=n._ev;if(n._ev)for(const k in n._ev)o.addEventListener(k,n._ev[k]);
+  __kids(o,n);
+}
+function __render(){const app=document.getElementById('app');const tmp=document.createElement('div');
+  document.getElementById('tpl').content.childNodes.forEach(n=>__build(n,__comp.renderVals(),tmp));
+  __kids(app,tmp)}
+</script>
+<script>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { belt: 4 }; }
+  renderVals() {
+    const B = [
+      { name: 'Faixa branca', short: 'Branca', phrase: 'A humildade de começar.', color: '#EDEBE5', stitch: '#bdb9ae', tip: '#101010', bg: '#121316', glow: 'rgba(237,235,229,.16)', accent: '#EDEBE5' },
+      { name: 'Faixa azul', short: 'Azul', phrase: 'A descoberta do caminho.', color: '#1F4FA8', stitch: '#163a7d', tip: '#101010', bg: '#0c1328', glow: 'rgba(31,79,168,.45)', accent: '#8FB2F0' },
+      { name: 'Faixa roxa', short: 'Roxa', phrase: 'A construção da identidade.', color: '#5B2A86', stitch: '#421e62', tip: '#101010', bg: '#140c1e', glow: 'rgba(91,42,134,.5)', accent: '#C6A3E8' },
+      { name: 'Faixa marrom', short: 'Marrom', phrase: 'O refinamento da técnica.', color: '#6B3F22', stitch: '#4d2d18', tip: '#101010', bg: '#170f0a', glow: 'rgba(107,63,34,.5)', accent: '#E0B48F' },
+      { name: 'Faixa preta', short: 'Preta', phrase: 'A responsabilidade de compartilhar.', color: '#17171a', stitch: '#2c2c31', tip: '#B3261E', bg: '#08080a', glow: 'rgba(167,169,172,.16)', accent: '#A7A9AC' }
+    ];
+    const i = this.state.belt;
+    const belt = Object.assign({ num: '0' + (i + 1), cam: 'perspective(1400px) rotateY(' + ((i - 2) * 8) + 'deg) scale(' + (1 + 0.06 * i).toFixed(2) + ')' }, B[i]);
+    const belts = B.map((b, k) => ({
+      name: b.name, short: b.short, color: b.color,
+      h: k === i ? '22px' : '10px',
+      pressed: k === i ? 'true' : 'false',
+      labelColor: k === i ? '#F5F5F5' : '#A7A9AC',
+      pick: () => this.setState({ belt: k })
+    }));
+    return { belt, belts };
+  }
+}
+
+const __comp=new Component({});__render();</script>
+<script>
+(function(){if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('off',!e.isIntersecting)})},{rootMargin:'80px'});
+document.querySelectorAll('.flt,.bob').forEach(function(el){io.observe(el)})})();
+</script>
+<script>
+/* Experiências 3D da home — segue estados-3d.html.
+   Escreve só em variáveis CSS no <html>; o markup lê com var(). Assim o render do template (belt) não desfaz nada.
+   Com prefers-reduced-motion o script nem inicia: valem os estados finais padrão das variáveis. */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var R=document.documentElement,M=Math,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  R.classList.add('js3d');
+  var clamp=function(v,a,b){return M.max(a,M.min(b,v))},lerp=function(a,b,t){return a+(b-a)*t},
+      ease=function(t){return 1-M.pow(1-t,3)},smooth=function(t){return t*t*(3-2*t)};
+  var cache={};function q(s){var e=cache[s];if(!e||!e.isConnected)e=cache[s]=document.querySelector(s);return e}
+  function sv(k,v){R.style.setProperty(k,v)}
+  var SEL={hero:'#inicio',pil:'section[aria-label="O triângulo da evolução"]',cam:'section[aria-label="Imersão no tatame"]',belt:'#faixas'};
+
+  /* ---- 1. Triângulo do hero: entrada de perfil → frente em 1,6 s → flutua 16 px / ±14° em 9 s;
+         segue o cursor até ±14°; na rolagem aproxima, inclina e sai ---- */
+  var t0=0,px=0,py=0,pw=0,tx=0,ty=0,tw=0,heroOn=true,looping=false;
+  function heroFrame(now){
+    looping=false;if(!heroOn)return;
+    if(!t0)t0=now;
+    var t=(now-t0)/1000,intro=ease(clamp(t/1.6,0,1)),ph=t*2*M.PI/9;
+    var p=clamp(scrollY/(innerHeight*.75),0,1);
+    px+=(tx-px)*.09;py+=(ty-py)*.09;pw+=(tw-pw)*.06;
+    var osc=M.sin(ph)*14*intro,ry=lerp(osc,px*14,pw);
+    ry=lerp(-35,ry,intro);
+    var rx=lerp(8,3,intro)+(-py*8)*pw+p*18;
+    var y=M.sin(ph+1.1)*8*intro-p*130;
+    var s=lerp(.7,1,intro)*(1+p*.27);
+    sv('--tri-ry',ry.toFixed(2)+'deg');sv('--tri-rx',rx.toFixed(2)+'deg');
+    sv('--tri-y',y.toFixed(1)+'px');sv('--tri-s',s.toFixed(3));
+    sv('--tri-o',(1-clamp((p-.6)/.4,0,1)).toFixed(3));
+    sv('--sheen',(ry/14*70+150).toFixed(1)+'px');
+    looping=true;requestAnimationFrame(heroFrame);
+  }
+  function startHero(){if(!looping&&heroOn){looping=true;requestAnimationFrame(heroFrame)}}
+  var hero=q(SEL.hero);
+  if(hero&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){heroOn=es[0].isIntersecting;if(heroOn)startHero()},{rootMargin:'120px'}).observe(hero);
+  }
+  if(hero&&fine){
+    hero.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var r=hero.getBoundingClientRect();
+      tx=clamp((e.clientX-(r.left+r.width*.62))/(r.width*.5),-1,1);ty=clamp((e.clientY-(r.top+r.height*.55))/(r.height*.5),-1,1);tw=1});
+    hero.addEventListener('pointerleave',function(){tw=0});
+  }
+  startHero();
+
+  /* ---- 2. Menu, seção ativa, pilares, transição geométrica, câmera do tatame, faixas ---- */
+  var ORDER=[['#inicio','inicio'],['section[aria-label="Manifesto"]','inicio'],['section[aria-label="O triângulo da evolução"]','inicio'],['#historia','historia'],
+    ['section[aria-label="Imersão no tatame"]','arte'],['#arte','arte'],['#modalidades','modalidades'],['#faixas','faixas'],
+    ['section[aria-label="Nossa equipe"]','historia'],['section[aria-label="Conquistas e legado"]','historia'],['#galeria','galeria'],['#agenda','agenda'],
+    ['section[aria-label="Histórias de transformação"]','agenda'],['#jornada','contato'],['footer','contato']];
+  function activeSection(){
+    var k='inicio',lim=innerHeight*.4;
+    for(var i=0;i<ORDER.length;i++){var e=q(ORDER[i][0]);if(e&&e.getBoundingClientRect().top<=lim)k=ORDER[i][1]}
+    if(R.getAttribute('data-sec')!==k)R.setAttribute('data-sec',k);
+  }
+  // pilares: [x,y,rot] de RAIZ→ separados / aproximação / formado
+  var K=[[-60,-60,-12,70,0,6,-40,50,-4],[-20,-28,-5,24,0,2,0,18,0],[0,0,0,0,0,0,0,0,0]],flashed=false;
+  function pilares(){
+    var s=q(SEL.pil);if(!s)return;var svg=s.querySelector('svg[role=img]');if(!svg)return;
+    var r=svg.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)return;
+    var p=clamp((innerHeight*.95-(r.top+r.height/2))/(innerHeight*.5),0,1),a,b,t;
+    if(p<.5){a=K[0];b=K[1];t=p/.5}else{a=K[1];b=K[2];t=(p-.5)/.5}t=smooth(t);
+    // ordem das variáveis: peça de cima (p1) = Evolução, meio (p2) = Caminho, base (p3) = Raiz
+    var n=['p1','p2','p3'];
+    for(var i=0;i<3;i++){sv('--'+n[i]+'x',lerp(a[i*3],b[i*3],t).toFixed(1)+'px');sv('--'+n[i]+'y',lerp(a[i*3+1],b[i*3+1],t).toFixed(1)+'px');sv('--'+n[i]+'r',lerp(a[i*3+2],b[i*3+2],t).toFixed(2)+'deg')}
+    // destaque da lista: Raiz → Caminho → Evolução (01/02/03 na lista; 03 = Evolução, topo)
+    var idx=p<.34?1:p<.67?2:3;
+    for(var j=1;j<=3;j++){var on=j===idx;sv('--o'+j,on?'1':'.38');sv('--b'+j,on?'#FFDF00':'transparent');sv('--c'+j,on?'#FFDF00':'#A7A9AC')}
+    var h=clamp((p-.8)/.2,0,1);sv('--pil-h',lerp(.12,1,h).toFixed(2));sv('--pil-hy',lerp(18,0,h).toFixed(1)+'px');
+    if(p>=.97&&!flashed){flashed=true;R.classList.remove('flash');void R.offsetWidth;R.classList.add('flash')}
+    if(p<.8)flashed=false;
+  }
+  // transição geométrica: o triângulo cresce da base e cobre a tela → próxima seção
+  var W=[[50,100,50,100,50,100],[50,20,90,100,10,100],[50,-120,220,100,-120,100]];
+  function wipe(){
+    var s=q(SEL.pil);if(!s)return;var top=s.getBoundingClientRect().top;if(top>innerHeight+50||top<-innerHeight)return;
+    var p=clamp((innerHeight-top)/(innerHeight*.9),0,1),a,b,t;
+    if(p<.5){a=W[0];b=W[1];t=p/.5}else{a=W[1];b=W[2];t=(p-.5)/.5}t=smooth(t);
+    var v=a.map(function(x,i){return lerp(x,b[i],t).toFixed(1)+'%'});
+    // moldura inteira menos o triângulo (evenodd): o triângulo "abre" a seção escura por baixo da folha clara
+    sv('--wipe','polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,'+v[0]+' '+v[1]+','+v[2]+' '+v[3]+','+v[4]+' '+v[5]+','+v[0]+' '+v[1]+',0 0)');
+  }
+  // imersão no tatame: entrada 1× → avanço 1,25× → no tatame 1,6× (+14 px); frase revelada no fim
+  function camera(){
+    var s=q(SEL.cam);if(!s)return;var r=s.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=clamp((innerHeight*.85-r.top)/(innerHeight*.85+r.height*.35),0,1),sc,ty;
+    if(p<.5){sc=lerp(1,1.25,smooth(p/.5));ty=0}else{var t=smooth((p-.5)/.5);sc=lerp(1.25,1.6,t);ty=lerp(0,14,t)}
+    sv('--cam',sc.toFixed(3));sv('--camy',ty.toFixed(1)+'px');
+    var tx_=clamp((p-.45)/.3,0,1);sv('--cam-t',lerp(.0,1,tx_).toFixed(2));sv('--cam-ty',lerp(24,0,tx_).toFixed(1)+'px');
+  }
+  // faixas: rolar também troca a faixa (até o usuário escolher uma)
+  var manual=false;
+  document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.beltbtn'))manual=true});
+  function faixas(){
+    if(manual||typeof __comp==='undefined')return;var s=q(SEL.belt);if(!s)return;var r=s.getBoundingClientRect();
+    if(r.bottom<0||r.top>innerHeight)return;
+    var p=clamp((innerHeight*.6-r.top)/(r.height-innerHeight*.15),0,1),k=M.min(4,M.floor(p*5));
+    if(__comp.state.belt!==k)__comp.setState({belt:k});
+  }
+
+  var queued=false;
+  function onScroll(){if(queued)return;queued=true;requestAnimationFrame(function(){queued=false;
+    R.classList.toggle('scrolled',scrollY>80);activeSection();pilares();wipe();camera();faixas();startHero()})}
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+  onScroll();
+})();
+</script>
+</body>
+</html>
