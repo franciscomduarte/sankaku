@@ -25,4 +25,4 @@ Protótipo visual (pt-BR) do site da Sankaku, academia de jiu-jitsu. É um conju
 - Tema escuro: fundo `#101010`, texto `#F5F5F5`, cinza `#A7A9AC`/`#C9CBCE`, destaque amarelo `#FFDF00` (hover/focus de links), azul-marinho `#2D365B`, off-white `#EDEBE5`.
 - Fontes (Google Fonts): Barlow Condensed (títulos, classes `.d` caixa-alta e `.lbl` rótulos), Inter (corpo), Montserrat (900), Noto Serif JP (`.jp`, texto em japonês). Texto vazado via `.ol`/`.ol-d` (`-webkit-text-stroke`).
 - Alvos clicáveis com mín. 44px e `:focus-visible` com borda amarela; navegação com `aria-label`.
-- `index.html` usa âncoras internas (`#historia`, `#faixas`, `#jornada`, `#galeria`, `#contato`…) e links externos para o Instagram `ginkles_lucas`.
+- `index.html` usa âncoras internas (`#historia`, `#faixas`, `#jornada`, `#galeria`, `#contato`…) e links externos para o Instagram `one_escola_sankakudejiujitsu`.
