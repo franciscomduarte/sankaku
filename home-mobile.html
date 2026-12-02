@@ -25,6 +25,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:3p
 .mflt{animation:mflt 7s ease-in-out infinite}
 @keyframes mflt{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+#jornada-faixas .belt-outline{display:none}
+#jornada-faixas svg[aria-label="Faixa preta"] .belt-outline{display:inline}
 #jornada-faixas button[aria-pressed="true"]{outline:2px solid #F5F5F5;outline-offset:3px}
 </style>
 </head>
@@ -147,6 +149,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:3p
   <h2 class="d" style="font-size:52px;margin-top:22px;position:relative">Cada faixa carrega uma história.</h2>
   <svg viewBox="0 0 600 300" role="img" aria-label="Faixa roxa" style="width:100%;margin-top:30px;position:relative">
     <ellipse cx="300" cy="280" rx="230" ry="12" fill="#000" opacity=".45"></ellipse>
+    <path class="belt-outline" d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="#85888C" stroke-width="48"></path>
     <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="var(--color,#5B2A86)" stroke-width="44"></path>
     <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="var(--stitch,#421e62)" stroke-width="34"></path>
     <path d="M30 200 C 140 80, 220 280, 340 170 S 500 140, 570 150" fill="none" stroke="var(--color,#5B2A86)" stroke-width="32"></path>
@@ -189,6 +192,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #FFDF00;outline-offset:3p
 <section id="equipe" style="background:#EDEBE5;color:#101010;padding:80px 20px">
   <p class="lbl" style="color:#2D365B">09 — Nossa equipe</p>
   <h2 class="d" style="font-size:50px;margin-top:22px">Pessoas diferentes. Uma mesma essência.</h2>
+  <article style="margin-top:30px"><div style="aspect-ratio:4/5;overflow:hidden;background:#1b1e25"><img src="img/professores/sensei-foto.jpg" alt="Sensei Humberto Assunção Barbosa Junior" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.12)"></div>
+  <div style="background:#101010;color:#F5F5F5;padding:20px;margin:-40px 16px 0 32px;position:relative"><p class="lbl" style="color:#FFDF00">Sensei da equipe · Faixa vermelha e branca 8º grau</p><p class="d" style="font-size:30px;margin-top:8px;line-height:1.05">Humberto Assunção Barbosa Junior</p></div>
+  <a href="equipe-mobile.html#sensei" class="card-link" style="color:#101010;margin-top:8px">Ver perfil <span aria-hidden="true">→</span></a> <a href="https://www.instagram.com/cthbj_jiujitsu/" class="card-link" style="color:#101010;margin-top:8px;margin-left:16px">@cthbj_jiujitsu ↗</a></article>
   <article style="margin-top:30px"><div style="aspect-ratio:4/5;overflow:hidden;background:#1b1e25"><img src="img/equipe/prof-francisco.jpg" alt="Professor Francisco Carvalho de Souza Junior" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1) contrast(1.12)"></div>
   <div style="background:#101010;color:#F5F5F5;padding:20px;margin:-40px 16px 0 32px;position:relative"><p class="lbl" style="color:#FFDF00">Fundador · Professor · Faixa-preta 5º grau</p><p class="d" style="font-size:30px;margin-top:8px;line-height:1.05">Francisco Carvalho de Souza Junior</p></div>
   <a href="equipe-mobile.html#francisco" class="card-link" style="color:#101010;margin-top:8px">Ver perfil <span aria-hidden="true">→</span></a></article>
