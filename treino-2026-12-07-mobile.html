@@ -27,6 +27,23 @@ dialog#lb::backdrop{background:#06070a}
 .gph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 @media (hover:hover){.gph:hover img{transform:scale(1.04)}}
 .gph:focus-visible{outline:3px solid #FFDF00;outline-offset:4px}
+
+.ham-btn{background:transparent;cursor:pointer}
+.ham-overlay{position:fixed;inset:0;z-index:100;display:none;justify-content:center;background:rgba(0,0,0,.45)}
+.ham-overlay.open{display:flex}
+.ham-panel{width:100%;max-width:480px;min-height:100svh;max-height:100svh;overflow-y:auto;position:relative;background:#0d0f16;color:#F5F5F5;font-family:'Inter',sans-serif;display:flex;flex-direction:column}
+.ham-panel>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ham-head{position:relative;display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+.ham-close{width:48px;height:48px;border:1px solid rgba(167,169,172,.5);display:flex;align-items:center;justify-content:center;background:transparent;cursor:pointer}
+.ham-nav{position:relative;display:flex;flex-direction:column;gap:2px;padding:10px 24px 0;flex:1}
+.ham-mi{display:flex;align-items:baseline;gap:14px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:44px;line-height:1;text-transform:uppercase;color:#F5F5F5;padding:6px 0;min-height:48px}
+.ham-mi span{font-size:12px;font-weight:600;letter-spacing:.2em;color:#A7A9AC}
+.ham-subs{display:flex;gap:18px;padding-left:36px;margin:-4px 0 4px}
+.ham-sub{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:#C9CBCE;min-height:44px;display:flex;align-items:center}
+.ham-foot{position:relative;padding:20px 24px 28px;display:flex;flex-direction:column;gap:14px}
+.ham-cta{display:flex;align-items:center;justify-content:center;min-height:54px;background:#FFDF00;color:#101010;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em}
+.ham-meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 14px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.16em;color:#A7A9AC}
+.ham-meta a{color:#A7A9AC;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
@@ -44,7 +61,7 @@ dialog#lb::backdrop{background:#06070a}
         <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
       </svg>
     </a>
-    <a href="menu-mobile.html" aria-label="Abrir menu" style="width:48px;height:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:7px;border:1px solid rgba(167,169,172,.5);padding:0 12px"><span style="width:22px;height:2px;background:#F5F5F5"></span><span style="width:14px;height:2px;background:#FFDF00"></span></a>
+    <button type="button" class="ham-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="ham-overlay" style="width:48px;height:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:7px;border:1px solid rgba(167,169,172,.5);padding:0 12px;background:transparent;cursor:pointer"><span style="width:22px;height:2px;background:#F5F5F5"></span><span style="width:14px;height:2px;background:#FFDF00"></span></button>
   </header>
   <p class="lbl" style="margin-top:34px;color:#A7A9AC"><a href="home-mobile.html" style="color:#A7A9AC;text-decoration:none">Início</a> / <a href="galeria-mobile.html" style="color:#A7A9AC;text-decoration:none">Galeria</a> / <span style="color:#F5F5F5">Treino 07.12.2026</span></p>
   <p class="lbl" style="margin-top:34px;color:#FFDF00">07.12.2026 · One Athletics</p>
@@ -92,5 +109,43 @@ dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1);if
 dlg.addEventListener('close',function(){img.removeAttribute('src');if(last)last.focus()});
 })();
 </script>
+<div class="ham-overlay" id="ham-overlay" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="ham-panel">
+  <svg aria-hidden="true" viewBox="0 0 390 844" preserveAspectRatio="xMaxYMax slice" style="position:absolute;inset:0;width:100%;height:100%">
+    <polygon points="390,250 390,844 40,844" fill="#2D365B" opacity=".55"></polygon>
+    <polyline points="390,180 10,844" fill="none" stroke="#A7A9AC" stroke-opacity=".25"></polyline>
+  </svg>
+  <header class="ham-head">
+    <svg width="74" height="44" viewBox="0 0 340 202" role="img" aria-label="Sankaku">
+      <text x="0" y="92" textLength="72" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">S</text>
+      <g transform="translate(82,9) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+      <text x="186" y="92" textLength="90" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">N</text>
+      <text x="0" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+      <g transform="translate(86,113) scale(.94,.83)"><polygon points="0,100 50,0 50,38 25,82" fill="#F5F5F5"></polygon><polygon points="50,0 100,100 75,82 50,38" fill="#A7A9AC"></polygon><polygon points="0,100 25,82 75,82 100,100" fill="#6d7075"></polygon><polygon points="40,76 50,58 60,76" fill="#D9DADC"></polygon></g>
+      <text x="188" y="196" textLength="78" lengthAdjust="spacingAndGlyphs" font-family="Montserrat" font-weight="900" font-size="118" fill="#F5F5F5">K</text>
+      <g transform="translate(274,113)"><path d="M0 0 H17 V52 Q17 64 30 64 Q43 64 43 52 V0 H60 V54 Q60 83 30 83 Q0 83 0 54 Z" fill="#009739"></path><polygon points="30,30 64,50 30,70 -4,50" fill="#FFDF00"></polygon><circle cx="30" cy="50" r="11" fill="#002776"></circle></g>
+    </svg>
+    <button type="button" class="ham-close" data-ham-close aria-label="Fechar menu">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" stroke="#F5F5F5" stroke-width="2"><line x1="2" y1="2" x2="16" y2="16"></line><line x1="16" y1="2" x2="2" y2="16"></line></svg>
+    </button>
+  </header>
+  <nav class="ham-nav" aria-label="Menu principal">
+    <a href="home-mobile.html" class="ham-mi"><span>01</span>Início</a>
+    <a href="a-sankaku-mobile.html" class="ham-mi"><span>02</span>A Sankaku</a>
+    <div class="ham-subs"><a href="a-sankaku-mobile.html" class="ham-sub">História</a><a href="equipe-mobile.html" class="ham-sub">Equipe</a><a href="conquistas-mobile.html" class="ham-sub">Conquistas</a></div>
+    <a href="a-arte-mobile.html" class="ham-mi"><span>03</span>A Arte</a>
+    <a href="jiu-jitsu-mobile.html" class="ham-mi"><span>04</span>Jiu-Jitsu</a>
+    <a href="graduacoes-mobile.html" class="ham-mi"><span>05</span>Graduações</a>
+    <a href="galeria-mobile.html" class="ham-mi" aria-current="page" style="color:#FFDF00"><span>06</span>Galeria</a>
+    <a href="agenda-mobile.html" class="ham-mi"><span>07</span>Agenda</a>
+    <a href="contato-mobile.html" class="ham-mi"><span>08</span>Contato</a>
+  </nav>
+  <div class="ham-foot">
+    <a href="jiu-jitsu-mobile.html#exp" class="ham-cta">COMECE SUA JORNADA →</a>
+    <div class="ham-meta"><a href="https://www.instagram.com/one_escola_sankakudejiujitsu/">@GINKLES_LUCAS</a><span>ONE ATHLETICS · ÁGUAS CLARAS</span></div>
+  </div>
+  </div>
+</div>
+<script>(function(){var b=document.querySelector('.ham-btn'),o=document.getElementById('ham-overlay');if(!b||!o)return;function set(open){o.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false');b.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');document.body.style.overflow=open?'hidden':'';}b.addEventListener('click',function(){set(!o.classList.contains('open'));});o.querySelectorAll('[data-ham-close]').forEach(function(el){el.addEventListener('click',function(){set(false);});});o.addEventListener('click',function(e){if(e.target===o)set(false);});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});})();</script>
 </body>
 </html>
