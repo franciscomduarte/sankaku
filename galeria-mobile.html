@@ -23,6 +23,7 @@ a:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
 .chip:hover{border-color:#A7A9AC}
 .chip[aria-pressed="true"]{border-color:#FFDF00;color:#FFDF00}
 .chip:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
+[data-cat][hidden]{display:none!important}
 .alb{display:block;position:relative;overflow:hidden;text-decoration:none;color:#F5F5F5;background:#0b0c10;border:1px solid #2b2d31}
 .alb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 @media (hover:hover){.alb:hover img{transform:scale(1.04)}}
@@ -106,7 +107,10 @@ a:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
 <script>
 (function(){var chips=[].slice.call(document.querySelectorAll('.chip')),cards=[].slice.call(document.querySelectorAll('[data-cat]')),empty=document.getElementById('vazio');
 function set(c){chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===c?'true':'false')});var n=0;cards.forEach(function(el){var ok=c==='Todos'||el.dataset.cat===c;el.hidden=!ok;if(ok)n++});empty.hidden=n>0;document.getElementById('vazio-c').textContent=c}
-chips.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.c)})});
+chips.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.c);try{var u=new URL(location.href);if(b.dataset.c==='Todos')u.searchParams.delete('filtro');else u.searchParams.set('filtro',slug(b.dataset.c));history.replaceState(null,'',u)}catch(e){}})});
+function slug(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+var q=new URLSearchParams(location.search).get('filtro');
+if(q){var m=chips.filter(function(b){return slug(b.dataset.c)===slug(q)})[0];if(m)set(m.dataset.c)}
 })();
 </script>
 <div class="ham-overlay" id="ham-overlay" role="dialog" aria-modal="true" aria-label="Menu">
