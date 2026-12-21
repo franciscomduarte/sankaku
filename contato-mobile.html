@@ -111,6 +111,25 @@ a:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
     <div style="border-bottom:1px solid #2b2d31"><dt>Horários · Jiu-Jitsu</dt><dd>Seg e qua · 8h–9h30 e 20h–21h30<br>Sáb · 10h30–12h<br>A partir de 12 anos</dd></div>
   </dl>
 </section>
+
+<section aria-label="Fale conosco" style="padding:50px 20px 60px;border-top:1px solid #24262B">
+  <p class="lbl" style="color:#A7A9AC">02 — Fale conosco</p>
+  <h2 class="d" style="font-size:52px;margin-top:16px">Mande sua <span class="ol">mensagem.</span></h2>
+  <p style="margin:18px 0 0;font-size:15px;line-height:1.7;color:#D4D5D7">Dúvidas, produtos, parcerias ou qualquer outro assunto: preencha o formulário e a equipe Sankaku recebe no e-mail e responde para o endereço que você informar.</p>
+  <div style="margin-top:30px;background:#0b0c10;border:1px solid #2b2d31;padding:24px 20px">
+    <form id="fale-conosco-form" novalidate aria-label="Fale conosco" action="https://formsubmit.co/ajax/fourgraficaeagencia@gmail.com" method="POST" style="display:flex;flex-direction:column;gap:22px">
+      <div class="fld"><label for="fc-nome">Nome completo</label><input id="fc-nome" name="nome" required autocomplete="name" placeholder="Seu nome" aria-describedby="efc-nome" maxlength="80"><p class="err" id="efc-nome" role="alert" hidden></p></div>
+      <div class="fld"><label for="fc-email">E-mail</label><input id="fc-email" name="email" required type="email" autocomplete="email" placeholder="voce@email.com" aria-describedby="efc-email" maxlength="120"><p class="err" id="efc-email" role="alert" hidden></p></div>
+      <div class="fld"><label for="fc-tel">Telefone / WhatsApp (opcional)</label><input id="fc-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(61) 90000-0000" aria-describedby="efc-tel" maxlength="16"><p class="err" id="efc-tel" role="alert" hidden></p></div>
+      <div class="fld"><label for="fc-assunto">Assunto</label><input id="fc-assunto" name="assunto" required placeholder="Sobre o que você quer falar?" aria-describedby="efc-assunto" maxlength="120"><p class="err" id="efc-assunto" role="alert" hidden></p></div>
+      <div class="fld"><label for="fc-msg">Mensagem</label><textarea id="fc-msg" name="mensagem" required maxlength="2000" placeholder="Escreva sua mensagem" aria-describedby="efc-msg"></textarea><p class="err" id="efc-msg" role="alert" hidden></p></div>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+
+      <button type="submit" id="fc-enviar" class="btn" style="background:#FFDF00;color:#101010;border:0;cursor:pointer;justify-content:center">Enviar mensagem <span aria-hidden="true">→</span></button>
+      <div id="fc-status" class="stat" role="status" aria-live="polite" hidden></div>
+    </form>
+  </div>
+</section>
 <section style="padding:0 20px 50px"><p style="margin:40px 0 0;font-size:12px;line-height:1.8;color:#A7A9AC">© 2026 Sankaku · <a href="https://www.instagram.com/one_escola_sankakudejiujitsu/" style="color:#A7A9AC">@one_escola_sankakudejiujitsu</a> · <a href="privacidade-mobile.html" style="color:#A7A9AC">Privacidade</a></p></section>
 </div>
 
@@ -206,5 +225,63 @@ a:focus-visible{outline:3px solid #FFDF00;outline-offset:3px}
   </div>
 </div>
 <script>(function(){var b=document.querySelector('.ham-btn'),o=document.getElementById('ham-overlay');if(!b||!o)return;function set(open){o.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false');b.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');document.body.style.overflow=open?'hidden':'';}b.addEventListener('click',function(){set(!o.classList.contains('open'));});o.querySelectorAll('[data-ham-close]').forEach(function(el){el.addEventListener('click',function(){set(false);});});o.addEventListener('click',function(e){if(e.target===o)set(false);});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});})();</script>
+
+<script>
+(function () {
+  var f = document.getElementById('fale-conosco-form'); if (!f) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var status = $('fc-status'), btn = $('fc-enviar');
+  function clean(v, max) { return String(v).replace(/\s+/g, ' ').trim().slice(0, max); }
+  var rules = [
+    ['nome', function () { return clean($('fc-nome').value, 80).length >= 3 ? '' : 'Informe seu nome completo.'; }],
+    ['email', function () { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean($('fc-email').value, 120)) ? '' : 'Informe um e-mail válido.'; }],
+    ['tel', function () { var n = $('fc-tel').value.replace(/\D/g, '').length; return (n === 0 || n === 10 || n === 11) ? '' : 'Informe o telefone com DDD, por exemplo (61) 98127-7542.'; }],
+    ['assunto', function () { return clean($('fc-assunto').value, 120).length >= 3 ? '' : 'Informe o assunto.'; }],
+    ['msg', function () { return clean($('fc-msg').value, 2000).length >= 10 ? '' : 'Escreva sua mensagem (mínimo de 10 caracteres).'; }]
+  ];
+  function show(id, msg) {
+    var e = $('efc-' + id), i = $('fc-' + id);
+    e.textContent = msg; e.hidden = !msg;
+    if (msg) i.setAttribute('aria-invalid', 'true'); else i.removeAttribute('aria-invalid');
+  }
+  rules.forEach(function (r) { $('fc-' + r[0]).addEventListener('blur', function () { show(r[0], r[1]()); }); });
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var first = null;
+    rules.forEach(function (r) { var m = r[1](); show(r[0], m); if (m && !first) first = $('fc-' + r[0]); });
+    if (first) { first.focus(); status.hidden = true; return; }
+    if (f.elements['_honey'].value) return;
+    btn.disabled = true; btn.textContent = 'Enviando...';
+    status.hidden = true;
+    fetch(f.action, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        nome: clean($('fc-nome').value, 80),
+        email: clean($('fc-email').value, 120),
+        telefone: clean($('fc-tel').value, 16),
+        assunto: clean($('fc-assunto').value, 120),
+        mensagem: $('fc-msg').value.trim().slice(0, 2000),
+        _cc: 'fcojrbjj@gmail.com,crayonartesdesign@gmail.com,escolasankakudejiujitsu@gmail.com,tjimiltonsousa@gmail.com',
+        _subject: 'Fale Conosco Sankaku — ' + clean($('fc-assunto').value, 120),
+        _captcha: 'false',
+        _template: 'table'
+      })
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        status.hidden = false;
+        if (res.ok && String(res.j.success) === 'true') {
+          status.textContent = 'Mensagem enviada. Obrigado pelo contato, retornaremos em breve.';
+          f.reset();
+        } else {
+          status.textContent = 'Não foi possível enviar agora. Tente novamente ou fale com a gente pelo WhatsApp.';
+        }
+      }).catch(function () {
+        status.hidden = false;
+        status.textContent = 'Não foi possível enviar agora. Verifique sua conexão ou fale com a gente pelo WhatsApp.';
+      }).then(function () { btn.disabled = false; btn.innerHTML = 'Enviar mensagem <span aria-hidden="true">\u2192</span>'; });
+  });
+})();
+</script>
 </body>
 </html>
